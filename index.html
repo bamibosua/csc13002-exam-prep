@@ -1,0 +1,1106 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CSC13002 · Sổ tay ôn thi HCMUS</title><style>:root{--bg:#f8fafc;--panel:#fff;--soft:#f1f5f9;--line:#e2e8f0;--ink:#0f172a;--muted:#475569;--accent:#1d4ed8;--tint:#eaf1ff;--ok:#0f766e;--warn:#b45309;--error:#b91c1c;--side:286px;--text-heading:22px;--text-body:16px;--text-sm:14px;color-scheme:light}
+:root.dark{--bg:#0b1120;--panel:#111827;--soft:#1e293b;--line:#334155;--ink:#f1f5f9;--muted:#94a3b8;--accent:#60a5fa;--tint:#162d50;--ok:#2dd4bf;--warn:#fbbf24;--error:#fca5a5;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:var(--text-body)/1.7 "Be Vietnam Pro","Segoe UI",sans-serif;font-variant-numeric:tabular-nums}a,button{color:var(--accent);text-decoration:none;cursor:pointer;transition:color .16s,background-color .16s,border-color .16s}a:hover{text-decoration:underline}button,input,select{font:inherit;color:inherit;min-width:0}button,select{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:var(--text-sm);font-weight:600}button,a,.row,.brand,.search,.meta,footer,.bar,.check{display:inline-flex;align-items:center;gap:9px}button:hover:not(:disabled),nav a:hover,.result:hover{background:var(--soft);color:var(--accent);text-decoration:none}button:disabled{opacity:.6;cursor:default}.icon{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}small,kbd,.hint,.meta,aside,.bar,figcaption,.token,#rates,.check{font-size:var(--text-sm);color:var(--muted)}small{display:block;font-size:13px;font-weight:400}kbd,.num,code,.formula{font-family:"JetBrains Mono",Consolas,monospace}aside{display:flex;flex-direction:column;position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--panel);border-right:1px solid var(--line);z-index:5;line-height:1.45}.brand{padding:23px 22px 20px;color:var(--ink);font-weight:750;font-size:20px;line-height:1.32;gap:12px}.brand>span{display:grid;place-items:center;background:#1d4ed8;color:white;width:42px;height:42px;border-radius:12px}.brand .icon{width:25px;height:25px}.brand small{font-size:14px;font-weight:500}.search{margin:0 19px;padding:8px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg)}.search:focus-within{border-color:var(--accent)}.search input{width:100%;outline:none;background:none;border:none;color:var(--ink)}.search input::placeholder{color:var(--muted)}kbd{border:1px solid var(--line);padding:0 6px;background:var(--panel);border-radius:5px}.progress{padding:20px 23px 18px;font-weight:600;color:var(--ink)}.progress span{font-size:13px;font-weight:400;color:var(--muted)}.track{background:var(--line);height:6px;border-radius:6px;margin:9px 0 5px}#fill{height:100%;background:var(--ok);border-radius:inherit}#percent{color:var(--accent)}nav{padding:0 14px 18px;overflow:auto;flex:1;scrollbar-width:thin}nav a{display:flex;color:var(--muted);padding:8px 11px;font-weight:500;gap:12px;border-radius:8px}nav a.active{background:var(--tint);color:var(--accent);font-weight:650}nav h3{font-size:var(--text-sm);color:var(--ink);margin:19px 11px 6px}.num{width:20px;font-size:14px;font-weight:500;color:var(--muted)}nav a.done .num{color:var(--ok)}footer{justify-content:space-around;border-top:1px solid var(--line);padding:12px 5px}footer button,.mobile{border:0;padding:8px}.workspace{margin-left:var(--side)}.bar{display:flex;border-bottom:1px solid var(--line);height:64px;padding:0 4.5%;background:var(--panel);gap:13px}.bar a{font-weight:650;color:var(--ink)}.bar a svg{color:var(--accent);width:23px;height:23px}.bar>.icon{width:15px}#view{margin-left:auto;white-space:nowrap;padding:6px 13px}#crumb{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}main{max-width:960px;width:90%;margin:0 auto;padding:36px 0 90px}section+section{margin-top:54px;border-top:1px solid var(--line);padding-top:40px}section[hidden]+section{margin-top:0;border:0;padding-top:0}[hidden],.mobile,#deck{display:none!important}h1,h2,h3{line-height:1.32;letter-spacing:-.025em}h1{font-size:clamp(30px,3vw,40px);margin:0 0 18px;letter-spacing:-.04em}h2{font-size:var(--text-heading);margin:35px 0 16px}h2 .icon{color:var(--accent);vertical-align:-4px;margin-right:11px;width:23px;height:23px}h3{font-size:var(--text-body)}.intro{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:0 0 27px;margin-bottom:27px}.art{width:230px;margin-right:2%;color:var(--accent)}.intro h1{margin:0}.intro p{margin:5px 0 16px;color:var(--muted)}.meta{display:flex;gap:7px;flex-wrap:wrap}.meta svg{color:var(--accent);width:17px;height:17px}.meta svg:not(:first-child){margin-left:13px}.row{display:flex;justify-content:space-between;flex-wrap:wrap}.row h2,.row h1{margin:0}.quick{font-size:var(--text-sm);font-weight:600;gap:5px}.scroll{overflow:auto;border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--panel)}table{border-collapse:collapse;width:100%;text-align:left;line-height:1.55}td,th{padding:15px 18px;vertical-align:top;border-bottom:1px solid var(--line)}th{background:var(--soft);color:var(--muted);font-size:var(--text-sm);font-weight:650}tr:last-child td{border:0}td:first-child{font-weight:600}td :first-child{margin-top:0}td :last-child{margin-bottom:0}td ul,td ol{padding-left:20px}#c2 table{min-width:870px}#c2 td:nth-child(2){width:34%}.matrix .scroll{margin:18px 0 10px;box-shadow:0 3px 8px #0f172a04}.matrix td,.matrix th{vertical-align:middle;text-align:center;padding:12px 7px}.matrix td{height:55px}.matrix th:first-child,.matrix td:first-child{text-align:left;padding-left:22px;width:44%}.matrix th:last-child,.matrix td:last-child{width:10%}.matrix tr:hover td{background:var(--bg)}.chapter{color:var(--ink);display:flex;gap:16px;font-weight:600}.chapter:hover{color:var(--accent)}.chapter .num{color:var(--accent);font-weight:600}.jump{background:var(--tint);font-weight:600;font-size:14px;gap:4px;border-radius:6px;padding:3px 9px}.jump:hover{background:var(--accent);color:var(--panel);text-decoration:none}.jump svg{width:14px;height:14px}.dash{color:var(--muted)}.check{cursor:pointer;font-weight:500}.check input{appearance:none;width:19px;height:19px;margin:0;border:1.6px solid #94a3b8;border-radius:50%;cursor:pointer;display:grid;place-items:center}.check input:checked{background:var(--ok);border-color:var(--ok)}.check input:checked:after{content:"";width:8px;height:4px;border-left:2px solid var(--panel);border-bottom:2px solid var(--panel);transform:translateY(-1px) rotate(-45deg)}.matrix .check{display:flex;justify-content:center}.formula,blockquote{padding:17px 21px;background:var(--tint);border-left:3px solid var(--accent);margin:19px 0;color:var(--accent);font-weight:600}blockquote{background:var(--soft);border-color:var(--warn);font-weight:400;color:var(--ink)}blockquote strong:first-child{color:var(--warn)}p,li{max-width:68ch;overflow-wrap:anywhere}li{margin:8px 0}li::marker{color:var(--accent)}ul,ol{padding-left:25px}code{color:var(--accent);font-size:var(--text-sm)}hr{display:none}figure{margin:28px 0}figcaption{font-weight:600}figure .scroll{margin-top:10px}.diagram{display:block;width:100%;min-width:790px;padding:10px}.diagram rect,.diagram ellipse,.diagram circle{stroke:var(--accent);fill:var(--tint);stroke-width:1.5}.diagram text{text-anchor:middle;fill:var(--ink);font-size:15px}.diagram .bold{font-weight:650}.diagram path{fill:none;stroke:var(--muted);stroke-width:1.6}.diagram .boundary{fill:var(--panel);stroke:var(--muted)}.diagram .inherit{marker-end:url(#tri)}.diagram .arr,.diagram .dashline{stroke:var(--accent);marker-end:url(#tip)}.diagram .dashline{stroke-dasharray:6 4}article,.end{border-top:1px solid var(--line);padding:19px 0}article>p:first-child{margin-top:0}.controls,.end{margin:18px 0}.toggle,.all{color:var(--accent)}.answer{padding:8px 0 0}.answer table td:first-child{width:22%}.primary,button.primary:hover:not(:disabled){background:#1d4ed8;color:white;border-color:#1d4ed8}.phone,dialog{max-width:min(100%,440px);margin:24px auto;padding:22px;border:1px solid var(--line);border-radius:22px;background:var(--panel);color:var(--ink)}dialog{margin:auto;width:90%}dialog::backdrop{background:#02061799}.token{padding:14px;background:var(--soft);border-radius:12px;margin:12px 0}.token input{width:30%;flex:1;background:none;border:0;font-size:18px}.token .row{margin:7px 0}.token output{font-size:18px;color:var(--ink)}#reverse{display:block;margin:auto}#swap{width:100%;justify-content:center;margin-top:16px}#rates .row{border-bottom:1px solid var(--line);padding:6px 0}#status,.good{color:var(--ok)}#status.bad,.bad{color:var(--error)}dialog .row{margin-top:20px}#card{margin:28px 0;background:var(--panel);padding:36px;min-height:330px;border:1px solid var(--line);border-radius:18px;text-align:center;display:flex;flex-direction:column;justify-content:space-evenly;cursor:pointer}#card.back{background:var(--tint)}#card h2{margin:12px 0}#quiz button[data-opt]{display:flex;width:100%;text-align:left;margin:8px 0;padding:14px;font-size:var(--text-body)}#quiz button:disabled{opacity:1}#quiz .good,#quiz .bad{border-color:currentColor}.score{position:sticky;top:0;background:var(--bg);padding:12px 0}.result{display:block;border-bottom:1px solid var(--line);padding:16px 0;overflow-wrap:anywhere}.result span{display:block;color:var(--muted)}mark{background:#fde68a;color:#0f172a}section,article,h2,[id]{scroll-margin-top:18px}
+@media(max-height:880px){nav a{padding-block:6px}nav h3{margin-top:13px}.progress{padding-block:14px}.brand{padding-block:16px}}
+@media(max-width:1100px){:root{--side:254px}main{width:94%}.matrix td,.matrix th{padding-inline:4px}.jump{padding-inline:6px}.art{width:180px}.chapter{gap:8px}}
+@media(max-width:940px){.mobile{display:flex!important}aside{display:none;width:min(320px,90vw)}body.open aside{display:flex}body.open #shade{position:fixed;inset:0;background:#02061777;z-index:4}body.open{overflow:hidden}.workspace{margin:0}.bar{position:sticky;top:0;z-index:3;padding:0 3%;gap:8px;height:58px}#close{margin-left:auto}main{width:92%;padding-top:24px}[id]{scroll-margin-top:72px}.score{top:58px}}
+@media(max-width:690px){:root{--text-heading:19px;--text-sm:13px}.art,.bar>.icon,#crumb{display:none}.intro{padding-bottom:20px;margin-bottom:20px}.intro p{font-size:var(--text-body)}.meta{gap:4px}.meta svg:not(:first-child){margin-left:3px}.meta svg{width:15px}.matrix table,.matrix tbody,.matrix thead{display:block}.matrix tr{display:grid;grid-template-columns:1fr 1fr 44px;align-items:center;padding:11px 9px;gap:7px;border-bottom:1px solid var(--line)}.matrix thead tr{background:var(--soft)}.matrix tr:last-child{border-bottom:0}.matrix th:first-child{display:none}.matrix td,.matrix th,.matrix td:first-child,.matrix th:last-child,.matrix td:last-child{height:auto;width:auto;padding:0;text-align:left;border:0}.matrix td:first-child{grid-column:1/3}.matrix td:last-child{grid-column:3;grid-row:1/3}.matrix td:nth-child(2){grid-column:1}.matrix .jump{font-size:13px}.chapter{font-size:15px}.matrix td:nth-child(2):before,.matrix td:nth-child(3):before{font-size:13px;color:var(--muted);margin-right:4px}.matrix td:nth-child(2):before{content:"’22"}.matrix td:nth-child(3):before{content:"’25"}.jump svg{display:none}.scroll:not(.matrix .scroll) table{min-width:540px}td,th{padding:11px}h1{font-size:28px}.phone{padding:13px}.row{gap:8px}.token select,.token button{padding:7px}#card{padding:20px}h2 .icon{margin-right:7px}.intro h1{font-size:32px}.quick{margin-top:4px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{:root,:root.dark{--panel:white;--bg:white;--ink:black;--line:#adb5bd;--accent:#163e87;--muted:#334155;--tint:#eef4ff;--soft:#f1f5f9;color-scheme:light}aside,.bar,button,.check,.controls,.end,.art,.quick,#card,#results,#shade,.score,dialog,.matrix td:last-child,.matrix th:last-child{display:none!important}.workspace{margin:0}main{width:100%;padding:0}.answer[hidden],#deck,#quiz p[hidden],#quiz button[data-opt]{display:block!important}.scroll{overflow:visible;border:none}table,#c2 table,.scroll:not(.matrix .scroll) table{min-width:0!important;table-layout:fixed;font-size:10pt;overflow-wrap:anywhere}th,td{padding:5px}.diagram{min-width:0;max-height:90vh}figure,tr,.phone,#deck div{break-inside:avoid}h2,h3{break-after:avoid}section+section{break-before:page}section[hidden]+section{break-before:auto}#deck div{margin:12px 0}#quiz button[data-opt]{border:none;margin:0;padding:2px}#quiz button.correct:before{content:"✓ "}body.open{overflow:visible}}#results{overflow:auto;flex:1;padding:0 18px}#results .result{width:100%;text-align:left;border-width:0 0 1px;border-radius:0;color:var(--accent)}.result span{font-weight:400;margin-top:6px}
+@media screen and (min-width:941px) and (max-height:950px){nav a{padding-block:5px}nav h3{margin-top:12px}.progress{padding-block:14px}.brand{padding-block:16px}nav{padding-bottom:4px}}
+@media screen and (max-width:690px){.scroll:not(.matrix .scroll) table:has(th:nth-child(2):last-child){min-width:0;table-layout:fixed;overflow-wrap:anywhere}.scroll:not(.matrix .scroll) table:has(th:nth-child(2):last-child) td:first-child{width:30%}.scroll:not(.matrix .scroll) table:has(th:nth-child(2):last-child) th:first-child{width:30%}.answer .scroll:has(ol) table:has(th:nth-child(2):last-child){display:block}.answer .scroll:has(ol) :is(tbody,tr,td){display:block;width:100%!important}.answer .scroll:has(ol) thead{display:none}.answer .scroll:has(ol) td:first-child{background:var(--soft)}}
+@media print{.diagram{max-height:235mm}.matrix tr{display:table-row}.matrix table{display:table}.matrix thead{display:table-header-group}.matrix tbody{display:table-row-group}.matrix th:first-child{display:table-cell}.matrix td:before{display:none}}</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" fill="none" stroke="var(--accent)" stroke-width="1.6"/></marker><marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1 11 6 1 11Z" fill="var(--panel)" stroke="var(--ink)"/></marker></defs></svg>
+<div id="shade"></div>
+<aside><div class="brand"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 2 2 5v15q5-3 10 0 5-3 10 0V5q-5-3-10 1v14"/></svg></span><div>CSC13002 <small>Nhập môn CNPM</small></div><button class="mobile" id="close" aria-label="Đóng menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+<div class="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></svg><input placeholder="Tìm kiếm tài liệu..." aria-label="Tìm kiếm toàn văn" id="search" type="search"><kbd>/</kbd></div>
+<div class="progress"><div class="row">Tiến độ ôn tập <strong id="percent"></strong></div><div class="track"><div id="fill"></div></div><span id="count"></span></div>
+<nav><a href="#home"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v6H3zM14 15h7v6h-7z"/></svg>Tổng quan & bản đồ ôn thi</a>
+<h3>Lý thuyết</h3><a href="#c1"><span class="num">01</span>Tổng quan CNPM</a><a href="#c2"><span class="num">02</span>Quy trình phần mềm</a><a href="#c3"><span class="num">03</span>Quản lý dự án</a><a href="#c4"><span class="num">04</span>Yêu cầu phần mềm</a><a href="#c5"><span class="num">05</span>Mô hình hóa</a><a href="#c6"><span class="num">06</span>Kiến trúc phần mềm</a><a href="#c7"><span class="num">07</span>Thiết kế phần mềm</a><a href="#c8"><span class="num">08</span>Kiểm thử phần mềm</a><a href="#c9"><span class="num">09</span>Phương pháp Agile</a>
+<h3>Đề thi mẫu</h3><a href="#e1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h5"/></svg><span>HK III · 2021–2022<small>Crypto Trading System</small></span></a><a href="#e2"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h5"/></svg><span>HK I · 2024–2025<small>Sổ tay tri thức LLM</small></span></a>
+<h3>Luyện tập nhanh</h3><a href="#cards"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l2-4 14 1M2 10h18v12H2zM9 16h4"/></svg>Flashcards</a><a href="#quiz"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v4H9zM9 5H5v17h14V5h-4M9 14l2 2 4-5"/></svg>Quick Quiz</a></nav>
+<footer><button id="theme"></button><button id="print"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 17H2V8h20v9h-4M6 13h12v9H6zM18 11h1"/></svg> In tài liệu</button></footer></aside>
+<div class="workspace"><div class="bar"><button id="menu" class="mobile" aria-label="Mở menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button><a href="#home"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></svg> HCMUS</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span id="crumb">Tổng quan</span><button id="view"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>Xem tất cả</span></button></div>
+<main><section id="home"><header class="intro"><div><h1>Bản đồ ôn thi</h1><p>Nhập môn Công nghệ Phần mềm · CSC13002</p><div class="meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 2 2 5v15q5-3 10 0 5-3 10 0V5q-5-3-10 1v14"/></svg> 9 chương <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h5"/></svg> 2 đề thi <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l2-4 14 1M2 10h18v12H2zM9 16h4"/></svg> 18 thẻ <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v4H9zM9 5H5v17h14V5h-4M9 14l2 2 4-5"/></svg> 15 câu hỏi</div></div><svg class="art" viewBox="0 0 260 134" fill="none" aria-hidden="true">
+<defs><pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="currentColor" opacity=".29"/></pattern></defs>
+<path fill="url(#dots)" d="M5 15h248v102H5z"/>
+<g stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round">
+<path fill="currentColor" opacity=".12" stroke="none" d="m23 85 117 46 100-43-112-35z"/>
+<path fill="currentColor" d="m30 72 88-36 113 37v8l-89 42L30 82z"/>
+<path fill="var(--panel)" d="m35 63 100-14 90 15v15l-83 39L35 78z"/>
+<path d="m36 72 106 41 82-39m-188-7 106 41 82-39" opacity=".6"/>
+<path fill="var(--tint)" d="M34 62 115 29q27-4 35 12 19-9 75 22l-83 39Q112 80 34 62Z"/>
+<path fill="var(--panel)" d="M34 57 115 23q27-4 35 18 22-15 75 17l-83 41Q116 74 34 57Z"/>
+<path fill="var(--panel)" d="M142 99Q119 70 39 51l78-33q29 5 33 23 16-20 69 11z"/>
+<path fill="var(--tint)" d="m142 99 8-58q17-23 69 11z"/>
+<path d="m57 49 55-23m-44 27 54-23M79 57l51-22M91 61l44-19m-34 23 23-10m40-10q12-8 36 6m-40 2q10-7 30 3m-33 5q8-6 22 1m-24 8 12-2" opacity=".65"/>
+<path fill="currentColor" d="m73 80-16 8 9 1 3 6 16-10z"/>
+<path fill="var(--panel)" d="m163 76 8-14 51-43 8 9-52 43z"/><path fill="currentColor" d="m171 62 45-38 8 9-46 38z"/><path stroke="var(--panel)" d="m177 63 40-34"/>
+<path d="M32 21v14m-7-7h14M194 9v10m-5-5h10M224 96v14m-7-7h14"/>
+</g></svg></header>
+<div class="row"><h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 10h18M10 10v10M3 15h18"/></svg>Ma trận chương và đề thi</h2><a class="quick" href="#facts"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2 4 14h7l-1 8 10-13h-7z"/></svg> Ghi nhớ nhanh</a></div>
+<div class="matrix"><div class="scroll"><table><thead><tr><th>Chương lý thuyết</th><th>HK III · 2021–2022</th><th>HK I · 2024–2025</th><th>Đã ôn</th></tr></thead><tbody><tr><td><a class="chapter" href="#c1"><span class="num">01</span>Software Engineering Overview</a></td><td><span class="dash">—</span></td><td><span class="dash">—</span></td><td><label class="check"><input type="checkbox" data-save="c1" aria-label=" c1"></label></td></tr><tr><td><a class="chapter" href="#c2"><span class="num">02</span>Software Process</a></td><td><span class="dash">—</span></td><td><a class="jump" href="#e2q3">II.1<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></td><td><label class="check"><input type="checkbox" data-save="c2" aria-label=" c2"></label></td></tr><tr><td><a class="chapter" href="#c3"><span class="num">03</span>Software Project Management</a></td><td><a class="jump" href="#e1q2">I.2<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a> <a class="jump" href="#e1q6">III<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></td><td><a class="jump" href="#e2q1">I.1<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a> <a class="jump" href="#e2q3">II.1<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a> <a class="jump" href="#e2q6">III<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></td><td><label class="check"><input type="checkbox" data-save="c3" aria-label=" c3"></label></td></tr><tr><td><a class="chapter" href="#c4"><span class="num">04</span>Software Requirements</a></td><td><a class="jump" href="#e1q4">II.2<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a> <a class="jump" href="#e1q5">II.3<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></td><td><a class="jump" href="#e2q2">I.2<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a> <a class="jump" href="#e2q4">II.2<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></td><td><label class="check"><input type="checkbox" data-save="c4" aria-label=" c4"></label></td></tr><tr><td><a class="chapter" href="#c5"><span class="num">05</span>Software Modeling</a></td><td><a class="jump" href="#e1q3">II.1<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a> <a class="jump" href="#e1q4">II.2<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></td><td><a class="jump" href="#e2q4">II.2<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></td><td><label class="check"><input type="checkbox" data-save="c5" aria-label=" c5"></label></td></tr><tr><td><a class="chapter" href="#c6"><span class="num">06</span>Software Architecture</a></td><td><span class="dash">—</span></td><td><a class="jump" href="#e2q2">I.2<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a> <a class="jump" href="#e2q5">II.3<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></td><td><label class="check"><input type="checkbox" data-save="c6" aria-label=" c6"></label></td></tr><tr><td><a class="chapter" href="#c7"><span class="num">07</span>Software Design</a></td><td><a class="jump" href="#e1q5">II.3<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></td><td><span class="dash">—</span></td><td><label class="check"><input type="checkbox" data-save="c7" aria-label=" c7"></label></td></tr><tr><td><a class="chapter" href="#c8"><span class="num">08</span>Software Testing</a></td><td><span class="dash">—</span></td><td><span class="dash">—</span></td><td><label class="check"><input type="checkbox" data-save="c8" aria-label=" c8"></label></td></tr><tr><td><a class="chapter" href="#c9"><span class="num">09</span>Agile Methodologies</a></td><td><a class="jump" href="#e1q1">I.1<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a> <a class="jump" href="#e1q2">I.2<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></td><td><span class="dash">—</span></td><td><label class="check"><input type="checkbox" data-save="c9" aria-label=" c9"></label></td></tr></tbody></table></div></div>
+<div class="hint">Chọn chương để đọc lý thuyết hoặc chọn số câu để mở đề. Dấu — chỉ chương không có câu liên hệ trực tiếp.</div>
+<h2 id="facts"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2 4 14h7l-1 8 10-13h-7z"/></svg>Ghi nhớ nhanh</h2>
+<div class="formula">Software = ProgramS + Data + Documents</div>
+<div class="scroll"><table><thead><tr><th>Mốc cần nhớ</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>31% / 50% / 19%</td><td>Standish 2020 · Thành công / gặp vấn đề / thất bại.</td></tr><tr><td>80%</td><td>Phạm vi mơ hồ, hiểu sai hoặc thay đổi yêu cầu là những cách slide lý giải thất bại ở chương 3, 4 và 9.</td></tr><tr><td>1 ≈ 100</td><td>Một lỗi phân tích có thể dẫn tới khoảng 100 lỗi cài đặt.</td></tr><tr><td>2/3</td><td>Tỷ lệ thất bại của dự án predictive theo chương 9.</td></tr><tr><td>CMM · 5 cấp</td><td>Initial → Managed → Defined → Quantitatively Managed → Optimizing.</td></tr><tr><td>V-Model · 4 cấp</td><td>Unit → Integration → System → Acceptance.</td></tr><tr><td>NFR · 3 nhánh</td><td>Product, Organisational, External.</td></tr><tr><td>PM · 4 nhóm</td><td>Initiation, Planning, Executing, Tracking.</td></tr><tr><td>Agile · 4 nguyên lý</td><td>Feedback, Simplicity, Communication, Welcome Changes.</td></tr><tr><td>Agile · 6 thực hành</td><td>On-site customer, Small releases, Simple design, TDD, Pair programming, CI.</td></tr></tbody></table></div></section><section id="c1"><h1>Chương 1 · Software Engineering Overview</h1><label class="check"><input type="checkbox" data-save="c1" aria-label="Đã ôn xong c1">Đã ôn xong</label><h2>1. Các khái niệm cơ bản (Basic concepts)</h2>
+<ul>
+<li><strong>Software (Phần mềm):</strong> Được cấu thành theo công thức: <strong>Software = ProgramS + Data + Documents</strong> (Các chương trình + Dữ liệu + Tài liệu).</li>
+<li><strong>Software vs. Hardware (Phần mềm vs. Phần cứng):</strong> Phần mềm dùng để điều khiển phần cứng (<strong>control hardware</strong>), có tính linh hoạt (<strong>flexibility</strong>) giúp thích nghi với thay đổi (<strong>adapt to changes</strong>), có thể cập nhật (<strong>can be updated</strong>) và hướng tới điện toán phổ cập (<strong>ubiquitous computing</strong>).</li>
+<li><strong>Phân loại phần mềm (Types of software):</strong><ul>
+<li>Theo nền tảng (<strong>Platforms</strong>): phần mềm hệ thống (<strong>system</strong>), máy tính để bàn (<strong>desktop</strong>), <strong>web</strong>, di động (<strong>mobile</strong>).</li>
+<li>Theo người dùng (<strong>Users</strong>): mục đích chung (<strong>general purpose</strong>), xây dựng riêng (<strong>specifically build</strong>).</li>
+<li>Theo quyền sở hữu (<strong>Ownerships</strong>): độc quyền (<strong>proprietary</strong>), mã nguồn mở (<strong>open source</strong>).</li>
+</ul>
+</li>
+<li><strong>Software Engineering (Công nghệ phần mềm):</strong><ul>
+<li><strong>Engineering (Kỹ nghệ)</strong> = Phương pháp khoa học (<strong>Scientific methods</strong>) + Tạo ra sản phẩm (<strong>Making products</strong>).</li>
+<li><strong>Software Engineering</strong> là việc áp dụng các phương pháp khoa học (<strong>apply scientific methods</strong>), cách tiếp cận chuyên nghiệp (<strong>professional approaches</strong>) và các hoạt động được tổ chức tốt (<strong>well-organized activities</strong>) để tạo ra phần mềm.</li>
+<li><strong>Software Engineering vs. Computer Science (Khoa học máy tính):</strong> SE là <em>&quot;học để xây dựng&quot;</em> (<strong>Learn to build</strong>), còn CS là <em>&quot;xây dựng để học&quot;</em> (<strong>Build to learn</strong>); Khoa học máy tính là nền tảng đứng sau Công nghệ phần mềm.</li>
+</ul>
+</li>
+<li><strong>Software Engineers (Kỹ sư phần mềm):</strong> Là những người được đào tạo để tham gia vào lĩnh vực này, có kiến thức và kỹ năng chuyên môn (được đặt trong sự so sánh với <strong>Programmer/Developer</strong>, <strong>Hardware engineer</strong>, <strong>System engineer</strong> và vị thế xã hội).</li>
+</ul>
+<h2>2. Thuộc tính phần mềm tốt (Software Quality — What is good software?)</h2>
+<p>Chất lượng phần mềm được đánh giá theo hai góc nhìn:</p>
+<ul>
+<li><strong>Góc nhìn người dùng (As a user):</strong><ul>
+<li><strong>Correctness (Tính đúng đắn):</strong> Quan trọng nhất.</li>
+<li><strong>Reliability (Tính tin cậy):</strong> Gồm <strong>Availability</strong> (tính sẵn sàng — sẵn sàng bất cứ lúc nào) và <strong>Scalability</strong> (khả năng mở rộng — sẵn sàng trong mọi hoàn cảnh).</li>
+<li><strong>User-friendly (Thân thiện với người dùng)</strong>.</li>
+<li><strong>Security (Tính bảo mật)</strong>.</li>
+<li><strong>Fault tolerance (Khả năng chịu lỗi)</strong>.</li>
+</ul>
+</li>
+<li><strong>Góc nhìn lập trình viên/nhà phát triển (As a developer):</strong><ul>
+<li><strong>Maintainability (Tính dễ bảo trì):</strong> Dễ sửa lỗi (<strong>easy to fix</strong>).</li>
+<li><strong>Extensibility (Tính dễ mở rộng):</strong> Dễ cập nhật (<strong>easy to update</strong>).</li>
+</ul>
+</li>
+</ul>
+<h2>3. Lược sử phát triển (Brief history)</h2>
+<ul>
+<li><strong>Giai đoạn 1 — &quot;Baby&quot; (1950 – 1970):</strong> Quy trình <strong>Code &amp; Fix</strong> (không lập kế hoạch, không thiết kế, chỉ làm rồi sửa lỗi), dẫn đến sự hỗn loạn và nhiều rủi ro (<strong>chaotic and risky</strong>).</li>
+<li><strong>Giai đoạn 2 — &quot;Teenager&quot; (Hội nghị NATO 1968):</strong> Áp dụng phương pháp khoa học (tính kỷ luật — <strong>discipline</strong>, cách tiếp cận chuyên nghiệp, hoạt động có tổ chức) và hình thành <strong>Software process</strong> (các bước định nghĩa rõ ràng, có thể dự đoán — <strong>predictable</strong>, có tài liệu kỹ thuật).</li>
+<li><strong>Giai đoạn 3 — &quot;Grown-up&quot;:</strong> Nhu cầu người dùng ngày càng phức tạp và thay đổi thường xuyên, khiến các quy trình nặng nề (<strong>heavy-weight process</strong>) chuyển dịch sang các phương pháp nhanh và lặp (<strong>rapid, iterate methods</strong>). Tiêu biểu là <strong>Rapid Application Development (RAD)</strong>: chia nhỏ quá trình phát triển thành các vòng lặp, lấy phản hồi thường xuyên, giảm tài liệu và hướng tới con người (<strong>people oriented</strong>).</li>
+</ul>
+<h2>4. Nghề nghiệp, Thách thức &amp; Trách nhiệm (Software engineering career)</h2>
+<ul>
+<li><strong>Bức tranh thực tế &amp; Thách thức dự án:</strong> Theo báo cáo <strong>Standish Group 2020 Chaos Report</strong>, chỉ <strong>31% dự án thành công</strong>, trong khi <strong>50% gặp vấn đề</strong> và <strong>19% thất bại</strong>. Ngành phần mềm không có &quot;viên đạn bạc&quot; (<strong>No silver bullet</strong>) giải quyết mọi vấn đề, mà tiến hóa qua các thập kỷ: ngôn ngữ bậc cao (1960s), quy trình phần mềm (1970s), lập trình hướng đối tượng (1980s), phát triển dựa trên thành phần/framework (2000s), và <strong>LLM/AI Agents</strong> (2020s).</li>
+<li><strong>Đặc thù và thách thức công việc (Work characteristics):</strong> Mang tính kinh nghiệm/tìm tòi (<strong>Heuristics</strong>), áp lực công việc cao (<strong>Overtime work — OT</strong>), kiến thức và công nghệ nhanh lỗi thời (<strong>obsolete knowledge and technologies</strong>), cạnh tranh cao (<strong>&quot;No country for old men&quot;</strong>).</li>
+<li><strong>Tác động của LLM/AI Agents:</strong> Tự động hóa nhiều hơn, hoàn thành tác vụ nhanh hơn, tăng năng suất và đẩy nhanh tốc độ ra code; giảm nhu cầu lập trình viên (đặc biệt là <strong>junior</strong>), tăng nhu cầu cho <strong>analyst, designer, tester, senior</strong> và kỹ sư thành thạo AI (<em>&quot;AI won’t replace you, but a person with AI will&quot;</em>).</li>
+<li><strong>Kỹ sư cần gì (What engineer needs) &amp; Trách nhiệm:</strong> Tư duy học hỏi (<strong>Learning mind</strong>), tư duy hệ thống và tư duy tính toán (<strong>Systematic and computational thinking</strong>), và <strong>tính trách nhiệm (Responsibility)</strong>.</li>
+</ul>
+<div class="row end"><label class="check"><input type="checkbox" data-save="c1" aria-label="Đã ôn xong c1">Đã ôn xong</label><a href="#c2">Tiếp theo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section><section id="c2"><h1>Chương 2 · Software Process</h1><label class="check"><input type="checkbox" data-save="c2" aria-label="Đã ôn xong c2">Đã ôn xong</label><h2>1. Khái niệm quy trình &amp; Cách mô tả</h2>
+<ul>
+<li><strong>Làm việc không quy trình (No-process):</strong> Không có các bước tổ chức tốt, không có chính sách định trước, quyết định cảm tính (<strong>emotional decisions</strong>), không thể dự đoán (<strong>unpredictable</strong>), không thể kiểm soát (<strong>uncontrollable</strong>), không thể lặp lại (<strong>unrepeatable</strong>), hỗn loạn và rủi ro.</li>
+<li><strong>Software process (Quy trình phần mềm):</strong> Là một chuỗi các bước được định nghĩa trước và tổ chức tốt nhằm tạo ra sản phẩm phần mềm.</li>
+<li><strong>Process phase (Giai đoạn quy trình):</strong> Là một nhóm các bước liên quan để tạo ra sản phẩm cụ thể. Mỗi giai đoạn xác định rõ 4 yếu tố: <strong>WHAT</strong> (làm gì), <strong>WHO</strong> (ai tham gia), <strong>INPUT</strong> (tài nguyên đầu vào), <strong>OUTPUT</strong> (sản phẩm đầu ra).</li>
+<li><strong>Cách mô tả quy trình (Process description):</strong><ul>
+<li><strong>Workflow (Luồng công việc):</strong> Đi theo từng bước (cách phổ biến nhất).</li>
+<li><strong>Dataflow (Luồng dữ liệu):</strong> Đi theo một đơn vị dữ liệu.</li>
+<li><strong>Role/Action (Vai trò/Hành động):</strong> Đi theo một vai trò cụ thể.</li>
+</ul>
+</li>
+</ul>
+<h2>2. Các giai đoạn/hoạt động chính của quy trình (Main phases)</h2>
+<p>Tài liệu bài giảng chia quy trình phần mềm thành <strong>5 giai đoạn chính</strong> (gắn với các vai trò cụ thể):</p>
+<ol>
+<li><strong>Requirement Analysis (Phân tích yêu cầu):</strong> Trả lời câu hỏi <strong>WHAT</strong> (làm cái gì). Vai trò: <strong>BA (Business Analyst)</strong>. Hoạt động: thu thập nhu cầu người dùng, viết đặc tả yêu cầu (<strong>software requirement specifications</strong>), kiểm chứng yêu cầu (<strong>verify requirements</strong>) và mô hình hóa yêu cầu (<strong>model requirements</strong>).</li>
+<li><strong>Architecture &amp; Design (Kiến trúc &amp; Thiết kế):</strong> Trả lời câu hỏi <strong>HOW</strong> (làm như thế nào). Vai trò: <strong>Software Architect</strong>. Hoạt động: thiết kế mức cao (<strong>high-level design</strong>), thiết kế kiến trúc (<strong>architecture design</strong>), thiết kế mức thấp (<strong>low-level design</strong>), thiết kế dữ liệu (<strong>data design</strong>), thiết kế giao diện (<strong>user interface design</strong>) và thiết kế tương tác (<strong>interaction design</strong>).</li>
+<li><strong>Code Implementation (Cài đặt mã nguồn):</strong> Tạo mã nguồn từ thiết kế. Vai trò: <strong>Developer</strong>. Hoạt động: lập trình/gỡ lỗi (<strong>Coding/Debugging</strong>), cài đặt cơ sở dữ liệu (<strong>Implement database</strong>).</li>
+<li><strong>Testing (Kiểm thử):</strong> Tìm lỗi từ mã nguồn dựa trên thiết kế, yêu cầu và người dùng. Vai trò: <strong>Tester</strong>. Hoạt động: kiểm thử tích hợp (<strong>Integration test</strong>), kiểm thử hệ thống (<strong>System test</strong>).</li>
+<li><strong>Maintenance (Bảo trì):</strong> Vận hành, cập nhật, mở rộng. Vai trò: <strong>Technical support team, Developer</strong>. Hoạt động: cài đặt máy tính &amp; mạng, cài đặt &amp; thiết lập hệ thống, báo cáo &amp; sửa lỗi.</li>
+</ol>
+<p><em>(Lưu ý: Trong sơ đồ <strong>Evolutionary Model</strong>, tài liệu cũng thể hiện 3 hoạt động diễn ra đồng thời là <strong>Specification</strong> [Đặc tả], <strong>Development</strong> [Phát triển] và <strong>Validation</strong> [Thẩm định].)</em></p>
+<figure><figcaption>Quy trình phần mềm · Từ yêu cầu đến bảo trì</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="Quy trình phần mềm · Từ yêu cầu đến bảo trì" viewBox="0 0 880 114"><rect x="16" y="15" width="144" height="84" rx="9"/><text x="88" y="50.5" class="bold">Requirements</text><text x="88" y="73.5" class="">BA</text><rect x="192" y="15" width="144" height="84" rx="9"/><text x="264" y="50.5" class="bold">Design</text><text x="264" y="73.5" class="">Architect</text><path class="arr" d="M160 57L189 57"/><rect x="368" y="15" width="144" height="84" rx="9"/><text x="440" y="50.5" class="bold">Implementation</text><text x="440" y="73.5" class="">Developer</text><path class="arr" d="M336 57L365 57"/><rect x="544" y="15" width="144" height="84" rx="9"/><text x="616" y="50.5" class="bold">Testing</text><text x="616" y="73.5" class="">Tester</text><path class="arr" d="M512 57L541 57"/><rect x="720" y="15" width="144" height="84" rx="9"/><text x="792" y="39" class="bold">Maintenance</text><text x="792" y="62" class="">Tech support</text><text x="792" y="85" class="">Developer</text><path class="arr" d="M688 57L717 57"/></svg></div></figure><h2>3. Các mô hình quy trình phần mềm (Software process models)</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th align="left">Mô hình</th>
+<th align="left">Đặc điểm chính</th>
+<th align="left">Ưu điểm</th>
+<th align="left">Nhược điểm</th>
+<th align="left">Khi nào nên áp dụng</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Waterfall Model</strong> <em>(Winston Royce, 1970)</em></td>
+<td align="left">Các giai đoạn <strong>TUẦN TỰ (SEQUENTIAL)</strong> và <strong>ĐỘC LẬP (INDEPENDENT)</strong>: <em>Requirements definition → System &amp; software design → Implementation &amp; unit testing → Integration &amp; system testing → Operation &amp; maintenance</em>. Thiết kế nháp trước khi code, kiểm thử sau khi code. <em>(Cải tiến: Backward Waterfall)</em>.</td>
+<td align="left">Được định nghĩa trước và tổ chức tốt; dễ lập kế hoạch (<strong>Planning</strong>); quy trình có thể dự đoán (<strong>Predictive process</strong>).</td>
+<td align="left">Không chào đón sự thay đổi (<strong>Not welcome changes</strong>).</td>
+<td align="left">Khi yêu cầu đã được xác định rõ ràng và ổn định (<strong>well-defined and stable requirements</strong>).</td>
+</tr>
+<tr>
+<td align="left"><strong>Evolutionary Model</strong> <em>(Cải tiến từ Code &amp; Fix)</em></td>
+<td align="left">Các giai đoạn <strong>LẶP (ITERATIVE)</strong>. Từ mô tả sơ bộ (<strong>Outline description</strong>), thực hiện đồng thời <strong>Specification – Development – Validation</strong> để tạo các phiên bản (Initial → Intermediate → Final) và cải tiến qua phản hồi. <em>(Các biến thể phổ biến: Iterative Waterfall, Spiral, RUP, Agile)</em>.</td>
+<td align="left">Yêu cầu có thể thay đổi và chưa rõ ràng; quy trình có tính thích nghi cao (<strong>Adaptive process</strong>).</td>
+<td align="left">Khó dự đoán (<strong>Unpredictable</strong>); chất lượng thiết kế thấp (<strong>Low quality design</strong>).</td>
+<td align="left">Khi yêu cầu chưa rõ ràng hoặc có thể thay đổi theo phản hồi qua từng phiên bản.</td>
+</tr>
+<tr>
+<td align="left"><strong>Iterative Waterfall</strong></td>
+<td align="left">Kết hợp vòng lặp qua các bước: <em>Initial Planning → Planning → Requirements → Analysis &amp; Design → Implementation → Testing → Evaluation</em> (lặp lại về Planning) và <em>Deployment</em>.</td>
+<td align="left"><em>(Tài liệu chỉ trình bày sơ đồ vòng lặp, không liệt kê ưu/nhược điểm riêng)</em>.</td>
+<td align="left"><em>(Không nêu riêng trong slide)</em></td>
+<td align="left"><em>(Thuộc nhóm Evolutionary Models)</em>.</td>
+</tr>
+<tr>
+<td align="left"><strong>Spiral Process</strong> <em>(Barry Boehm, 1986)</em></td>
+<td align="left">Mỗi giai đoạn là một vòng xoắn ốc gồm 4 góc phần tư: <strong>(1) Objective identification</strong> (xác định mục tiêu, phương án, ràng buộc), <strong>(2) Risk evaluation</strong> (đánh giá/giải quyết rủi ro, dùng <strong>Prototype 1/2/3</strong>, mô phỏng/benchmark), <strong>(3) Implementation</strong> (phát triển &amp; kiểm chứng sản phẩm mức tiếp theo), <strong>(4) Plan next phase</strong> (lập kế hoạch giai đoạn sau).</td>
+<td align="left"><em>(Slide tập trung mô tả cấu trúc 4 góc phần tư và yếu tố phân tích rủi ro/prototype; không liệt kê bảng ưu/nhược điểm riêng)</em>.</td>
+<td align="left"><em>(Không nêu riêng trong slide)</em></td>
+<td align="left"><em>(Thuộc nhóm Evolutionary Models)</em>.</td>
+</tr>
+<tr>
+<td align="left"><strong>RUP — Rational Unified Process</strong> <em>(IBM-Rational, 2003)</em></td>
+<td align="left">Gồm 4 giai đoạn: <strong>Inception</strong> (lập kế hoạch — planning), <strong>Elaboration</strong> (phân tích &amp; thiết kế — analysis &amp; design), <strong>Construction</strong> (cài đặt &amp; kiểm thử — implementation &amp; testing), <strong>Transition</strong> (bảo trì — maintenance). Có thể lặp trong từng giai đoạn hoặc lặp toàn bộ quy trình (<strong>Phase iteration</strong>).</td>
+<td align="left"><em>(Slide tập trung mô tả 4 giai đoạn và cơ chế lặp; không liệt kê ưu/nhược điểm riêng)</em>.</td>
+<td align="left"><em>(Không nêu riêng trong slide)</em></td>
+<td align="left"><em>(Thuộc nhóm Evolutionary Models)</em>.</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Tác động của LLM/AI Agents lên quy trình phần mềm:</strong> Cải thiện năng suất, hỗ trợ xác định tính năng, đề xuất kiến trúc/thiết kế, sinh mã mẫu (<strong>template code</strong>), tạo test case, review và debug mã cũ; giúp <strong>nén ngắn các giai đoạn và chu kỳ quy trình</strong>, tự động hóa cao, ra code nhanh nhưng làm giảm nhu cầu kỹ sư <strong>junior</strong>.</li>
+</ul>
+<hr>
+<figure><figcaption>Spiral · Một vòng phát triển</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="Spiral · Một vòng phát triển" viewBox="0 0 880 290"><path class="" d="M440 10L440 280"/><path class="" d="M20 145L860 145"/><path class="arr" d="M435 141 C422 132 455 119 466 142 C490 194 380 216 373 147 C364 53 534 29 546 144 C562 284 305 304 301 148 C300 96 312 63 352 38"/><rect x="32.5" y="32" width="255" height="76" rx="9"/><text x="160" y="63.5" class="bold">1 · Objective identification</text><text x="160" y="86.5" class="">Mục tiêu và ràng buộc</text><rect x="572.5" y="32" width="265" height="76" rx="9"/><text x="705" y="63.5" class="bold">2 · Risk evaluation</text><text x="705" y="86.5" class="">Prototype, mô phỏng</text><rect x="572.5" y="177" width="265" height="76" rx="9"/><text x="705" y="208.5" class="bold">3 · Implementation</text><text x="705" y="231.5" class="">Phát triển và kiểm chứng</text><rect x="32.5" y="177" width="255" height="76" rx="9"/><text x="160" y="208.5" class="bold">4 · Plan next phase</text><text x="160" y="231.5" class="">Kế hoạch vòng sau</text></svg></div></figure><figure><figcaption>RUP · Có thể lặp từng pha hoặc toàn bộ quy trình</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="RUP · Có thể lặp từng pha hoặc toàn bộ quy trình" viewBox="0 0 880 114"><rect x="16" y="15" width="188" height="84" rx="9"/><text x="110" y="50.5" class="bold">Inception</text><text x="110" y="73.5" class="">Lập kế hoạch</text><rect x="236" y="15" width="188" height="84" rx="9"/><text x="330" y="50.5" class="bold">Elaboration</text><text x="330" y="73.5" class="">Phân tích, thiết kế</text><path class="arr" d="M204 57L233 57"/><rect x="456" y="15" width="188" height="84" rx="9"/><text x="550" y="50.5" class="bold">Construction</text><text x="550" y="73.5" class="">Cài đặt, kiểm thử</text><path class="arr" d="M424 57L453 57"/><rect x="676" y="15" width="188" height="84" rx="9"/><text x="770" y="50.5" class="bold">Transition</text><text x="770" y="73.5" class="">Bảo trì</text><path class="arr" d="M644 57L673 57"/></svg></div></figure><h2>Lưu ý về phạm vi tài liệu</h2>
+<p>Hai tệp slide Chương 1 và Chương 2 được chọn hiện <strong>không trình bày</strong> bộ quy tắc đạo đức nghề nghiệp chuẩn (ví dụ ACM/IEEE Code of Ethics), không tách riêng mô hình <strong>Incremental</strong>, <strong>Integration &amp; Configuration (Reuse-oriented)</strong> hay <strong>Prototyping</strong> thành các mô hình độc lập (Prototyping chỉ xuất hiện như một phần trong vòng xoắn ốc của <strong>Spiral</strong>), và cũng không liệt kê chi tiết ưu/nhược điểm hay điều kiện áp dụng riêng cho <strong>Spiral</strong> và <strong>RUP</strong>.</p>
+<div class="row end"><label class="check"><input type="checkbox" data-save="c2" aria-label="Đã ôn xong c2">Đã ôn xong</label><a href="#c3">Tiếp theo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section><section id="c3"><h1>Chương 3 · Software Project Management</h1><label class="check"><input type="checkbox" data-save="c3" aria-label="Đã ôn xong c3">Đã ôn xong</label><h2>1. Các khái niệm cốt lõi (Project Management Concepts)</h2>
+<ul>
+<li><strong>Project (Dự án):</strong> Là một chuỗi các công việc (<em>a series of works</em>) có mục tiêu được xác định rõ ràng (<em>well-defined goal</em>) và thời gian thực hiện giới hạn (<em>limited time</em>). Dựa theo mục tiêu, dự án được chia thành: dự án sản xuất (<em>Production project</em> → tạo ra <em>product</em>), dự án đầu tư (<em>Investment project</em> → tạo ra <em>benefit</em>), và dự án nghiên cứu (<em>Research project</em> → tạo ra <em>knowledge</em>).</li>
+<li><strong>3 yếu tố quyết định dự án thành công (3 project factors):</strong> <strong>Scope</strong> (Phạm vi), <strong>Time</strong> (Thời gian) và <strong>Budget / Resource</strong> (Ngân sách / Nguồn lực). Một dự án chỉ được coi là thành công khi thỏa mãn đầy đủ cả 3 yếu tố này.</li>
+<li><strong>Đặc thù của Software Project (Dự án phần mềm):</strong> Mục tiêu là tạo ra sản phẩm phần mềm (<em>software product</em>) — một sản phẩm trừu tượng (<em>abstract product</em>) với phạm vi thường không rõ ràng và mơ hồ (<em>unknown and fuzzy scope</em>), đây là nguyên nhân gây ra <strong>80% các dự án thất bại</strong>.</li>
+<li><strong>Executors (Những người thực hiện quản lý dự án):</strong> Bao gồm <strong>Project Manager</strong> (Quản lý dự án), <strong>Project members</strong> (Thành viên dự án) và <strong>Quality manager</strong> (Quản lý chất lượng).</li>
+</ul>
+<figure><figcaption>Ba yếu tố quyết định thành công</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="Ba yếu tố quyết định thành công" viewBox="0 0 880 240"><path class="" d="M440 39 206 192H674Z"/><rect x="366" y="14" width="148" height="52" rx="9"/><text x="440" y="45" class="bold">Scope</text><rect x="133" y="166" width="146" height="52" rx="9"/><text x="206" y="197" class="bold">Time</text><rect x="571.5" y="166" width="205" height="52" rx="9"/><text x="674" y="197" class="bold">Budget / Resource</text><text x="440" y="145" class="bold">Project</text></svg></div></figure><figure><figcaption>Quản lý dự án · Hoạt động và thành phẩm</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="Quản lý dự án · Hoạt động và thành phẩm" viewBox="0 0 880 130"><rect x="16" y="15" width="188" height="100" rx="9"/><text x="110" y="47" class="bold">Initiation</text><text x="110" y="70" class="">Feasibility Report</text><text x="110" y="93" class="">Project Proposal</text><rect x="236" y="15" width="188" height="100" rx="9"/><text x="330" y="47" class="bold">Planning</text><text x="330" y="70" class="">WBS, 3-W, Gantt</text><text x="330" y="93" class="">Risk Plan</text><path class="arr" d="M204 65L233 65"/><rect x="456" y="15" width="188" height="100" rx="9"/><text x="550" y="58.5" class="bold">Executing</text><text x="550" y="81.5" class="">Weekly Plan</text><path class="arr" d="M424 65L453 65"/><rect x="676" y="15" width="188" height="100" rx="9"/><text x="770" y="47" class="bold">Tracking</text><text x="770" y="70" class="">Weekly / Biweekly</text><text x="770" y="93" class="">Reports, Time sheet</text><path class="arr" d="M644 65L673 65"/></svg></div></figure><h2>2. Công việc quản lý dự án &amp; Các thành phẩm (PM Activities &amp; Artifacts)</h2>
+<p>Trong slide không tách riêng một danh sách nhiệm vụ cá nhân của Project Manager, mà thể hiện vai trò quản lý thông qua <strong>4 nhóm hoạt động chính</strong>: <strong>Initiation</strong> (Khởi tạo), <strong>Planning</strong> (Lập kế hoạch), <strong>Executing</strong> (Thực thi) và <strong>Tracking</strong> (Theo dõi).</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th align="left">Giai đoạn</th>
+<th align="left">Công việc / Nội dung trọng tâm</th>
+<th align="left">Thành phẩm (Artifacts / Deliverables)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>1. Initiation</strong> <em>(Khởi tạo)</em></td>
+<td align="left">Nghiên cứu &amp; khảo sát sơ bộ (<em>Preliminary study and survey</em>); nghiên cứu khả thi (<em>Feasibility study</em>); xác định phạm vi (<em>Scope identification</em>); phác thảo thời gian &amp; ngân sách (<em>Time &amp; budget draft</em>).</td>
+<td align="left">- <strong>Feasibility Report</strong> <em>(Báo cáo khả thi)</em><br>- <strong>Project Proposal</strong> <em>(Đề xuất dự án)</em></td>
+</tr>
+<tr>
+<td align="left"><strong>2. Planning</strong> <em>(Lập kế hoạch)</em></td>
+<td align="left">Phân rã công việc; lập lịch trình; lập kế hoạch quản lý rủi ro; thiết lập không gian làm việc (<em>Workspace</em>) và quy tắc làm việc (<em>Working rules</em>).</td>
+<td align="left">- <strong>Work Breakdown Structure (WBS)</strong><br>- <strong>Work Schedule / 3-W Plan / Gantt Chart</strong><br>- <strong>Risk Plan</strong> <em>(Kế hoạch rủi ro)</em></td>
+</tr>
+<tr>
+<td align="left"><strong>3. Executing</strong> <em>(Thực thi)</em></td>
+<td align="left">Triển khai thực hiện theo kế hoạch tổng thể (<em>Follow the master plan</em>); chi tiết hóa công việc theo tuần, phân công thành viên và xác định kết quả kỳ vọng.</td>
+<td align="left">- <strong>Weekly Plan</strong> <em>(Kế hoạch hàng tuần)</em></td>
+</tr>
+<tr>
+<td align="left"><strong>4. Tracking</strong> <em>(Theo dõi)</em></td>
+<td align="left">Giám sát việc tuân thủ kế hoạch 3-W (<em>WHERE</em> đang ở đâu, <em>WHAT</em> khó khăn gì, <em>WHY</em> gặp vấn đề); quản lý thay đổi (<em>Change Management</em>).</td>
+<td align="left">- <strong>Weekly / Biweekly Reports</strong> <em>(Báo cáo tuần/hai tuần)</em><br>- <strong>Time sheet</strong> <em>(Bảng theo dõi thời gian)</em></td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Chi tiết cấu trúc Project Proposal:</strong> Gồm 4 phần chính: (1) <em>Problem description</em> (mô tả tổng quan nghiệp vụ, khó khăn); (2) <em>Proposed solutions</em> (giải pháp về <em>Software</em>: tính năng, mô hình hoạt động; <em>Hardware</em>: máy tính, mạng; <em>Business</em>: quy trình thay đổi); (3) <em>Project milestones</em> (các pha quy trình phần mềm, các thành phẩm bàn giao); và (4) <em>Human resource &amp; budget</em> (các vai trò trong dự án, ước lượng công sức và chi phí — <em>effort &amp; cost estimations</em>).</li>
+<li><strong>Chi tiết Workspace &amp; Working rules (trong Planning):</strong><ul>
+<li><em>Workspace:</em> Thiết lập nơi lưu trữ tài liệu (<em>documents</em>), mã nguồn (<em>codes</em>), hệ thống quản lý phiên bản (<em>Version Control System</em>), và kênh giao tiếp (<em>Communication</em>: email, forum, group).</li>
+<li><em>Working rules:</em> Quy định làm việc tập trung hay từ xa (<em>central or remote</em>), lịch họp &amp; báo cáo (<em>meetings &amp; reports</em>), và cơ chế giải quyết xung đột (<em>solving conflicts</em>).</li>
+</ul>
+</li>
+<li><strong>Change Management (trong Tracking):</strong> Theo dõi các thay đổi (<em>track changes</em>), đánh giá phạm vi ảnh hưởng (<em>scope of effect</em>), giữ vững 3 yếu tố dự án (<em>Scope, Time, Budget</em>) và tạo khoảng đệm thời gian (<em>buffers</em>) cho các hoạt động quan trọng.</li>
+</ul>
+<h2>3. Lập kế hoạch dự án (Nhân sự, Thời gian/Lịch trình, Chi phí/Ước lượng)</h2>
+<ul>
+<li><strong>Work Breakdown Structure (WBS - Cấu trúc phân rã công việc):</strong> Phân rã dự án thành các pha chính (ví dụ: <em>Requirements, Design, Construction, Testing</em>) và chi tiết hóa xuống từng hoạt động (<em>Activity A, B, C...</em>).</li>
+<li><strong>Work Schedule &amp; 3-W Plan:</strong> Lập lịch trình dựa trên 3 câu hỏi: <strong>WHO</strong> (<em>ai tham gia?</em>), <strong>WHEN</strong> (<em>khi nào hoàn thành?</em>), <strong>WHAT</strong> (<em>bàn giao gì?</em>).</li>
+<li><strong>Gantt Chart (Biểu đồ Gantt):</strong> Công cụ trực quan hóa lịch trình gồm tên công việc (<em>Task Name</em>), ngày bắt đầu (<em>Start</em>), ngày kết thúc (<em>Finish</em>), thời lượng (<em>Duration</em>), người phụ trách và thanh tiến độ theo thời gian.</li>
+<li><em>Lưu ý về phần thiếu trong slide:</em> Slide Chương 3 <strong>không</strong> trình bày mô hình ước lượng <strong>COCOMO</strong> hay sơ đồ mạng <strong>PERT</strong>. Việc ước lượng nhân sự và chi phí chỉ được nhắc đến ở mức tổng quan (<em>Project roles</em>, <em>Effort &amp; cost estimations</em>) trong <em>Project Proposal</em>.</li>
+</ul>
+<h2>4. Quản lý rủi ro (Risk Management)</h2>
+<p>Quá trình lập <strong>Risk Plan</strong> gồm 2 bước chính:</p>
+<ol>
+<li><strong>Identify risks</strong> <em>(Nhận diện rủi ro)</em>.</li>
+<li><strong>Risk analysis</strong> <em>(Phân tích rủi ro)</em>: Xác định xác suất xảy ra (<strong>Probability</strong>), phạm vi ảnh hưởng (<strong>Scope of Effect</strong> lên Scope/Time/Budget) và biện pháp xử lý (<strong>What to do</strong>).</li>
+</ol>
+<ul>
+<li><em>Ví dụ điển hình trong slide:</em> (1) <strong>Thay đổi yêu cầu</strong> (80%, ảnh hưởng Scope, time, budget → thỏa thuận trước với khách hàng, tăng cường kiểm nghiệm yêu cầu, chuẩn bị tâm lý cho nhân viên); (2) <strong>Biến động nhân sự</strong> (30%, ảnh hưởng Time → lập kế hoạch nhân sự dự phòng); (3) <strong>Gặp khó khăn công nghệ</strong> (20%, ảnh hưởng Time → huấn luyện công nghệ trước).</li>
+</ul>
+<h2>5. Mô hình trưởng thành năng lực (CMM - Capability Maturity Model)</h2>
+<ul>
+<li>Do SEI (thuộc CMU) giới thiệu năm 2002 nhằm đánh giá năng lực doanh nghiệp phần mềm và hướng dẫn cải tiến quy trình (tương tự ISO).</li>
+<li><strong>5 cấp độ trưởng thành (Maturity Levels):</strong><ol>
+<li><strong>Initial:</strong> Quy trình khó đoán, kiểm soát kém và mang tính phản ứng (<em>unpredictable, poorly controlled and reactive</em>).</li>
+<li><strong>Managed:</strong> Quy trình được thiết lập ở cấp độ dự án và thường mang tính phản ứng (<em>characterized for projects and is often reactive</em>).</li>
+<li><strong>Defined:</strong> Quy trình được chuẩn hóa cho toàn tổ chức và mang tính chủ động (<em>characterized for the organization and is proactive</em>).</li>
+<li><strong>Quantitatively Managed:</strong> Quy trình được đo lường và kiểm soát bằng định lượng (<em>measured and controlled</em>).</li>
+<li><strong>Optimizing:</strong> Tập trung vào cải tiến quy trình liên tục (<em>focus on process improvement</em>).</li>
+</ol>
+</li>
+</ul>
+<div class="row end"><label class="check"><input type="checkbox" data-save="c3" aria-label="Đã ôn xong c3">Đã ôn xong</label><a href="#c4">Tiếp theo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section><section id="c4"><h1>Chương 4 · Software Requirements</h1><label class="check"><input type="checkbox" data-save="c4" aria-label="Đã ôn xong c4">Đã ôn xong</label><h2>1. Các khái niệm &amp; Phân loại yêu cầu</h2>
+<ul>
+<li><strong>Software requirements:</strong> Mô tả những gì phần mềm cần làm — gồm tính năng (<em>Features</em>), tương tác (<em>Interactions</em>) và ràng buộc (<em>Constraints</em>) — để thỏa mãn nhu cầu của các bên liên quan (<em>stakeholders&#39; needs</em>).</li>
+<li><strong>Stakeholders:</strong> Người dùng (<em>Users</em>), Khách hàng (<em>Client</em>), Các hệ thống liên quan (<em>Related systems</em>) và Đội phát triển (<em>Development team</em>).</li>
+<li><strong>Needs vs. Requirements:</strong> <em>Needs</em> là kỳ vọng, mục tiêu thô (<em>raw goals</em>) của stakeholders; còn <em>Requirements</em> là những gì phần mềm có thể làm được, tức mục tiêu đã được hiện thực hóa (<em>realized goals</em>).</li>
+</ul>
+<p><strong>Phân biệt User Requirements vs. System Requirements (Theo mức độ trừu tượng - Abstraction Levels):</strong></p>
+<ul>
+<li><strong>User requirements (Yêu cầu người dùng):</strong> Dạng tổng quát dành cho khách hàng, mô tả các tính năng phần mềm (<em>software features</em>).</li>
+<li><strong>System requirements (Yêu cầu hệ thống):</strong> Yêu cầu chi tiết dành cho đội phát triển (<em>development-level</em>), mô tả cụ thể các tương tác hệ thống (<em>system interactions</em>) hoặc thông số kỹ thuật. <em>(Ví dụ: User-level là &quot;Tra cứu sách&quot; → System-level chia thành từng bước B1–B4; User-level là &quot;Bảo mật mật khẩu&quot; → System-level quy định tối thiểu 8 ký tự, ít nhất 1 chữ số và mã hóa khi lưu CSDL)</em>.</li>
+</ul>
+<p><strong>Phân biệt Functional vs. Non-functional Requirements (FR vs. NFR):</strong></p>
+<ul>
+<li><strong>Functional requirements (Yêu cầu chức năng):</strong> Người dùng có thể sử dụng trực tiếp, mô tả tương tác giữa người dùng và hệ thống, là các tính năng phần mềm (<em>software features</em>) — ví dụ: thống kê doanh thu, tra cứu sách.</li>
+<li><strong>Non-functional requirements (Yêu cầu phi chức năng - NFR):</strong> Không có tương tác trực tiếp, là các ràng buộc đối với phần mềm (<em>constraints on software</em>) — ví dụ: xử lý phản hồi nhanh, bảo mật mật khẩu. Slide nhóm NFR theo 3 loại ràng buộc (<em>Quality constraints</em>, <em>Business constraints</em>, <em>Environment constraints</em>) và phân cấp chi tiết thành <strong>3 nhánh lớn</strong>:<ol>
+<li><strong>Product requirements (Yêu cầu sản phẩm):</strong><ul>
+<li><em>Usability requirements</em> (Tính khả dụng / dễ sử dụng)</li>
+<li><em>Efficiency requirements</em> (Tính hiệu quả) → gồm <em>Performance requirements</em> (Hiệu năng) và <em>Space requirements</em> (Không gian lưu trữ/bộ nhớ)</li>
+<li><em>Reliability requirements</em> (Độ tin cậy)</li>
+<li><em>Portability requirements</em> (Tính khả chuyển)</li>
+</ul>
+</li>
+<li><strong>Organisational requirements (Yêu cầu tổ chức):</strong><ul>
+<li><em>Delivery requirements</em> (Yêu cầu bàn giao)</li>
+<li><em>Implementation requirements</em> (Yêu cầu triển khai/cài đặt)</li>
+<li><em>Standards requirements</em> (Yêu cầu tuân thủ tiêu chuẩn)</li>
+</ul>
+</li>
+<li><strong>External requirements (Yêu cầu bên ngoài):</strong><ul>
+<li><em>Interoperability requirements</em> (Tính tương tác liên hệ thống)</li>
+<li><em>Ethical requirements</em> (Yêu cầu đạo đức)</li>
+<li><em>Legislative requirements</em> (Yêu cầu pháp lý) → gồm <em>Privacy requirements</em> (Quyền riêng tư) và <em>Safety requirements</em> (An toàn)</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<div class="scroll"><table><thead><tr><th>Cặp khái niệm</th><th>Phân biệt</th><th>Ví dụ</th></tr></thead><tbody><tr><td>User requirements</td><td>Tổng quát, dành cho khách hàng</td><td>Tra cứu sách</td></tr><tr><td>System requirements</td><td>Chi tiết, dành cho đội phát triển</td><td>Các bước B1–B4</td></tr><tr><td>Functional</td><td>Tương tác trực tiếp</td><td>Thống kê doanh thu</td></tr><tr><td>Non-functional</td><td>Ràng buộc</td><td>Phản hồi nhanh</td></tr></tbody></table></div><figure><figcaption>Non-functional requirements · Ba nhánh yêu cầu</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="Non-functional requirements · Ba nhánh yêu cầu" viewBox="0 0 880 315"><rect x="295" y="12" width="290" height="48" rx="9"/><text x="440" y="41" class="bold">NFR</text><path class="" d="M440 60V85H150V110M440 85H730V110M440 85V110"/><rect x="19" y="110" width="262" height="184" rx="9"/><text x="150" y="149.5" class="bold">Product</text><text x="150" y="172.5" class="">Usability</text><text x="150" y="195.5" class="">Efficiency</text><text x="150" y="218.5" class="">↳ Performance, Space</text><text x="150" y="241.5" class="">Reliability</text><text x="150" y="264.5" class="">Portability</text><rect x="309" y="110" width="262" height="184" rx="9"/><text x="440" y="172.5" class="bold">Organisational</text><text x="440" y="195.5" class="">Delivery</text><text x="440" y="218.5" class="">Implementation</text><text x="440" y="241.5" class="">Standards</text><rect x="599" y="110" width="262" height="184" rx="9"/><text x="730" y="161" class="bold">External</text><text x="730" y="184" class="">Interoperability</text><text x="730" y="207" class="">Ethical</text><text x="730" y="230" class="">Legislative</text><text x="730" y="253" class="">↳ Privacy, Safety</text></svg></div></figure><h2>2. Quy trình Requirements Engineering (Kỹ nghệ yêu cầu)</h2>
+<p>Theo sơ đồ <em>Requirements Analysis</em> trong slide, quy trình đi từ <strong>Feasibility study</strong> (Nghiên cứu khả thi → <em>Feasibility report</em>) → <strong>Requirements elicitation and analysis</strong> (Thu thập và phân tích yêu cầu → <em>System models</em>) → <strong>Requirements specification</strong> (Đặc tả yêu cầu → <em>User and system requirements</em>) → <strong>Requirements validation</strong> (Kiểm nghiệm yêu cầu), lặp lại và tổng hợp thành <strong>Requirements document</strong>. Cụ thể gồm 3 giai đoạn trọng tâm:</p>
+<ol>
+<li><p><strong>Requirement Gathering / Elicitation (Thu thập yêu cầu):</strong></p>
+<ul>
+<li><em>Mục tiêu:</em> Chuyển đổi <em>needs</em> thành <em>requirements</em> (khám phá, làm rõ, tư vấn) để tạo ra <em>Stakeholders list</em> và <em>Users requirements</em> (cả FR &amp; NFR).</li>
+<li><em>Tiêu chí chất lượng:</em> <strong>Correctness</strong> (chính xác, tránh từ mơ hồ, giải thích thuật ngữ nghiệp vụ), <strong>Full-fill</strong> (đầy đủ, làm việc với mọi stakeholder, làm rõ NFR), và <strong>Consistency</strong> (nhất quán, không xung đột, nhóm các yêu cầu liên quan và thương lượng).</li>
+<li><em>3 phương pháp thu thập:</em><ul>
+<li><strong>Interviewing (Phỏng vấn):</strong> Trực tiếp (<em>direct</em>: gặp mặt, điện thoại, họp) hoặc gián tiếp (<em>indirect</em>: phiếu câu hỏi, email) với câu hỏi đóng (<em>closed</em>) / mở (<em>open</em>). Hạn chế: phụ thuộc thời gian khách hàng, khó kiểm soát và khó tìm ra chi tiết.</li>
+<li><strong>Observing (Quan sát):</strong> Tham quan nơi làm việc, tham gia quy trình nghiệp vụ hoặc thực tập (<em>internship</em>) để hiểu quy trình và vấn đề gián tiếp. Hạn chế: tốn thời gian đội phát triển và có thể cản trở công việc khách hàng.</li>
+<li><strong>JRD Meeting (Joint Requirement Development):</strong> Cuộc họp với toàn bộ stakeholders do BA điều phối, rà soát từng yêu cầu để làm rõ, phát hiện xung đột và thương lượng. Hạn chế: khó sắp xếp lịch chung của tất cả stakeholders.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p><strong>Requirement Specification (Đặc tả yêu cầu):</strong></p>
+<ul>
+<li><em>Mục tiêu:</em> Tổ chức yêu cầu (phân rã <em>user requirements</em>, chỉ ra mối quan hệ giữa chúng) và mô tả <em>system requirements</em> (tương tác chức năng và ràng buộc phi chức năng).</li>
+<li><em>Tiêu chí bản đặc tả tốt:</em> Phải có ngữ cảnh (<em>Context</em>), tương tác (<em>Interactions</em>), ràng buộc (<em>Constraints</em>) và kiểm thử được (<em>Testable</em>).</li>
+<li><em>3 phương pháp đặc tả:</em><ul>
+<li><strong>Natural language (Ngôn ngữ tự nhiên):</strong> Dễ viết nhưng dài dòng và dễ mơ hồ; nên tuân theo biểu mẫu chuẩn (<em>follow form</em>).</li>
+<li><strong>Formal specification (Đặc tả hình thức):</strong> Dùng phương trình toán học &amp; ngôn ngữ lập trình. Ưu điểm: rõ ràng, chính xác, hỗ trợ kiểm chứng tự động (<em>auto-verification</em>) và sinh mã tự động (<em>auto-generation</em>); nhược điểm: phức tạp và bị giới hạn phạm vi.</li>
+<li><strong>Models (Mô hình hóa):</strong> Kết hợp biểu đồ + đặc tả theo form (<em>Diagram + Form spec</em>), tiêu biểu là <strong>Use Case Analysis</strong> (ví phần mềm như một vở kịch: Stakeholders ~ <em>Actors</em>, Features ~ <em>Scenes</em>, Interactions ~ <em>Screenplay/Scripts</em>).</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p><strong>Requirement Validation (Kiểm nghiệm / Thẩm định yêu cầu):</strong></p>
+<ul>
+<li><em>Tầm quan trọng:</em> Đảm bảo hiểu đúng vấn đề (hiểu sai vấn đề là nguyên nhân của <strong>80% dự án thất bại</strong>) và ngăn lỗi lọt sang giai đoạn sau (<strong>1 lỗi phân tích ≈ 100 lỗi cài đặt</strong>).</li>
+<li><em>Phương pháp:</em> Họp <strong>JRD meeting</strong> và làm <strong>Prototype</strong> (phác thảo/mô hình giả <em>Sketches &amp; Dummies</em>, hoặc <em>Demo &amp; simulations</em>).</li>
+</ul>
+</li>
+</ol>
+<h2>3. Về Requirements Management và Cấu trúc SRS trong tài liệu</h2>
+<ul>
+<li><strong>Requirements Management:</strong> Chương 4 <strong>không</strong> có mục riêng về <em>Requirements Management</em>; nội dung quản lý thay đổi yêu cầu được đề cập ở phần <em>Change Management</em> thuộc giai đoạn <em>Tracking</em> của Chương 3.</li>
+<li><strong>Cấu trúc SRS:</strong> Slide Chương 4 <strong>không</strong> trình bày khung mục lục chuẩn của tài liệu SRS (như chuẩn IEEE 830); slide chỉ đề cập đầu ra là <em>Requirements document</em> / <em>System requirements document</em> và minh họa mẫu đặc tả một chức năng theo form (gồm các trường: <em>Function, Description, Inputs, Source, Outputs, Destination, Action, Requires, Pre-condition, Post-condition, Side effects</em>).</li>
+</ul>
+<div class="row end"><label class="check"><input type="checkbox" data-save="c4" aria-label="Đã ôn xong c4">Đã ôn xong</label><a href="#c5">Tiếp theo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section><section id="c5"><h1>Chương 5 · Software Modeling</h1><label class="check"><input type="checkbox" data-save="c5" aria-label="Đã ôn xong c5">Đã ôn xong</label><h2>1. Khái niệm mô hình hóa (<strong>Modeling Concepts</strong>)</h2>
+<ul>
+<li><strong>View concept:</strong> Thay vì mô tả tổng quát thực tế (thiếu chi tiết, không tập trung vào đặc điểm cụ thể), cách tiếp cận theo góc nhìn (<strong>View description</strong>) mô phỏng thực tế bằng cách chỉ mô tả <strong>một khía cạnh</strong> và tập trung vào chi tiết/đặc điểm riêng, giúp xử lý các hệ thống phức tạp hiệu quả hơn.</li>
+<li><strong>Software model &amp; Software modeling:</strong> <strong>Software model</strong> là một mô tả theo góc nhìn (<em>view description</em>) của hệ thống phần mềm. <strong>Software modeling</strong> là việc mô tả hệ thống dựa trên các mô hình, phân biệt giữa <strong>Analysis models</strong> (mô hình phân tích) và <strong>Design models</strong> (mô hình thiết kế), hướng tới <strong>Model Driven Development</strong>.</li>
+<li><strong>Modeling language:</strong><ul>
+<li><em>Natural language:</em> Tự do nhưng dài dòng.</li>
+<li><em>Formal language:</em> Mã giả (<em>pseudo-code</em>), phương trình (<em>equations</em>) — chặt chẽ, chính xác.</li>
+<li><strong>UML (Unified Modelling Language):</strong> Ngôn ngữ bán hình thức (<em>semi-formal</em>: kết hợp <strong>Diagram + Specifications</strong>), là chuẩn mô hình hóa phần mềm theo phương pháp hướng đối tượng, gồm <strong>4+1 views</strong> và <strong>9 diagrams</strong>.<ul>
+<li><strong>4+1 views</strong> được liệt kê trong slide gồm: <strong>Use Case View</strong> (hoặc <em>Scenario View</em> trong hình minh họa), <strong>Process View</strong>, <strong>Logical View</strong>, <strong>Physical View</strong>, <strong>Deployment View</strong> (hình minh họa thể hiện <em>Implementation View</em> và <em>Physical View</em>).</li>
+<li><em>Lịch sử UML:</em> Được phát triển bởi <strong>Grandy Booch</strong>, <strong>James Rumbaugh</strong> và <strong>Ivar Jacobson</strong> (tổng hợp từ Booch, OMT, OOSE, State Charts, Fusion...).</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p><strong>Lưu ý về cấu trúc Chương 5 trong slide:</strong> Bộ slide <strong>không</strong> phân loại theo 4 góc nhìn <em>Context, Interaction, Structural, Behavioral</em>, cũng <strong>không</strong> đề cập đến các quan hệ của Use Case (<code>&lt;&lt;include&gt;&gt;</code>, <code>&lt;&lt;extend&gt;&gt;</code>, <code>generalization</code>). Thay vào đó, tài liệu chia mô hình hóa thành <strong>3 nhóm mô hình chính</strong>: <strong>Business Model</strong>, <strong>Requirements Model</strong>, và <strong>Data Model</strong>.</p>
+</blockquote>
+<hr>
+<h2>2. Business Model (Mô hình nghiệp vụ)</h2>
+<p>Dùng để mô tả thuật ngữ và quy trình nghiệp vụ, làm rõ bài toán nghiệp vụ (phù hợp cho các dự án nghiệp vụ). Gồm 3 sơ đồ:</p>
+<ul>
+<li><p><strong>Context Diagram:</strong></p>
+<ul>
+<li>Thể hiện ranh giới giữa <strong>Software vs. Externals</strong> (các yếu tố bên ngoài tương tác với phần mềm).</li>
+<li><em>Mục đích:</em> Xác định các <strong>software stakeholders</strong>.</li>
+<li><em>Ví dụ:</em> Hệ thống <em>Library Management System</em> tương tác với <em>Librarian</em>, <em>Reader</em>, và <em>Book Provider System</em>.</li>
+</ul>
+</li>
+<li><p><strong>Activity Diagram:</strong></p>
+<ul>
+<li>Mô tả các hoạt động trong một luồng công việc (<em>workflow</em>); dùng để mô tả <strong>business process</strong> hoặc giải thích thuật toán.</li>
+<li><em>Ký hiệu (Notations):</em> Hình chữ nhật bo tròn (một hoạt động/công việc — <em>activity/work</em>), hình chữ nhật gạch chân tên (dữ liệu vào/ra — <em>input/output data</em>), hình thoi (điều kiện/rẽ nhánh — <em>condition/branching</em>).</li>
+<li><em>Ví dụ:</em> Quy trình <em>&quot;Borrow books in library&quot;</em>.</li>
+</ul>
+</li>
+<li><p><strong>State-chart Diagram (State Diagram):</strong></p>
+<ul>
+<li>Mô tả các trạng thái (<strong>states</strong>) và sự thay đổi trạng thái của một đối tượng/sự vật.</li>
+<li><em>Mục đích:</em> Theo dõi trạng thái và chuyển đổi trạng thái của <strong>controlling device object</strong> (đối tượng thiết bị điều khiển) hoặc <strong>business data</strong> (dữ liệu nghiệp vụ).</li>
+<li><em>Ký hiệu:</em> Hình chữ nhật bo tròn (<strong>A state</strong>), mũi tên (<strong>Transition of state</strong>).</li>
+<li><em>Ví dụ:</em> <em>&quot;Microwave oven&quot;</em> (các trạng thái <em>Waiting</em>, <em>Full power</em>, <em>Half power</em>, <em>Set time</em>, <em>Disabled</em>, <em>Enabled</em>, <em>Operation</em>).</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2>3. Requirements Model (Mô hình yêu cầu)</h2>
+<p>Dùng để phân tích yêu cầu, xác định <strong>stakeholders</strong>, liệt kê <strong>user requirements</strong> và mô tả <strong>system requirements</strong>. Gồm 2 sơ đồ trọng tâm:</p>
+<ul>
+<li><p><strong>Use Case Diagram:</strong></p>
+<ul>
+<li>Dựa trên <strong>Use Case Analysis</strong> để liệt kê <em>stakeholders</em> và <em>user requirements</em>.</li>
+<li><em>Ký hiệu:</em><ul>
+<li><strong>Actor:</strong> <em>System stakeholders</em> nằm bên ngoài hệ thống, tương tác với hệ thống.</li>
+<li><strong>Use Case:</strong> Các tính năng, <strong>functional requirements</strong> (một cảnh tương tác giữa <em>actor</em> và <em>system</em>).</li>
+<li><strong>Interaction:</strong> Mối quan hệ giữa <em>actors</em> và <em>scenes</em> (đường nối/mũi tên).</li>
+<li><strong>Usecase Specifications:</strong> Mô tả kịch bản (<em>screenplay descriptions</em>) cho các tình huống trong từng Use Case.</li>
+</ul>
+</li>
+<li><em>Ví dụ:</em> <em>Library Management System</em> (<em>Library User</em>, <em>Library Staff</em>, <em>Supplier</em> với các Use Case <em>Article search</em>, <em>Article printing</em>, <em>User administration</em>, <em>Catalogue services</em>).</li>
+</ul>
+</li>
+<li><p>*<em>Mẫu Use Case Specification (ví dụ <em>&quot;Article Search&quot;</em>):</em>*</p>
+<ol>
+<li><strong>Use Case:</strong> Tên Use Case.</li>
+<li><strong>Brief Descriptions:</strong> Mô tả ngắn gọn mục đích và ngữ cảnh bắt đầu chức năng.</li>
+<li><strong>Main Flow:</strong> Các bước tương tác chính giữa tác nhân và hệ thống khi mọi thứ diễn ra bình thường.</li>
+<li><strong>Alternative Flows:</strong> Các luồng thay thế/ngoại lệ (ví dụ: <em>3a. Thông tin tra cứu không hợp lệ</em>, <em>4a. Không tìm thấy sách</em>).</li>
+<li><strong>Pre-conditions:</strong> Điều kiện tiên quyết để thực hiện Use Case (ví dụ: độc giả phải đăng nhập thành công).</li>
+<li><strong>Special Requirements:</strong> Các yêu cầu đặc biệt/phi chức năng (ví dụ: giao diện dễ dùng cho người mới, thời gian phản hồi không quá 1 phút).</li>
+</ol>
+</li>
+<li><p><strong>Sequence Diagram:</strong></p>
+<ul>
+<li>Mô tả các tương tác theo <strong>trình tự thời gian</strong> (<em>chronological order</em>), dùng để đặc tả kịch bản chi tiết (<em>screenplay</em>) cho Use Case nhằm mô tả <strong>system requirements</strong>.</li>
+<li><em>Ký hiệu:</em><ul>
+<li><strong>Actor / Object:</strong> Trong <strong>Analysis phase</strong> là <em>user &amp; related systems</em>; trong <strong>Design phase</strong> là các <em>objects</em>.</li>
+<li><strong>Interaction (mũi tên):</strong> Trong <strong>Analysis phase</strong> là <em>interactions &amp; actions</em>; trong <strong>Design phase</strong> là các <em>programming functions</em>.</li>
+</ul>
+</li>
+<li><em>Ví dụ:</em><ul>
+<li><em>ATM System (&quot;Withdraw Money&quot;):</em> Thể hiện luồng chính thành công giữa <em>User</em>, <em>ATM</em>, <em>Bank</em>.</li>
+<li><em>Hospital Management System (&quot;Login&quot; / ViewInfo):</em> Có sử dụng khung rẽ nhánh <strong><code>Alt</code></strong> để biểu diễn cả luồng chính (<code>[Authorization OK]</code>) và luồng thay thế (<code>[Authorization Fail]</code>).</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2>4. Data Model (Mô hình dữ liệu)</h2>
+<p>Tạo bức tranh tĩnh (<strong>static picture</strong>) của hệ thống, mô tả các đơn vị dữ liệu lưu trữ (<strong>storage data units</strong>) và xác định <strong>business/domain objects</strong>. Gồm 2 sơ đồ:</p>
+<ul>
+<li><p><strong>Entity Relationship Diagram (ERD)</strong> (Peter Chen, 1976):</p>
+<ul>
+<li><em>Ký hiệu:</em> <strong>Entity</strong> (hình chữ nhật — <em>business object / data unit</em>), <strong>Attribute</strong> (hình elip — thuộc tính dữ liệu), <strong>Relationship</strong> (hình thoi — mối quan hệ giữa các thực thể).</li>
+<li><em>Bản số &amp; loại quan hệ:</em> <strong>1–1</strong>, <strong>1–N</strong>, <strong>M–N</strong>; quan hệ một ngôi (<strong>Unary</strong>), hai ngôi (<strong>Binary</strong>), nhiều ngôi (<strong>N-nary / Multiple relationship</strong>).</li>
+</ul>
+</li>
+<li><p><strong>Class Diagram:</strong></p>
+<ul>
+<li><em>Ký hiệu:</em><ul>
+<li><strong>Entity/Object:</strong> Hình chữ nhật 3 phần gồm Tên thực thể, Danh sách thuộc tính (<em>attributes</em>), và Danh sách hành động (<em>actions/methods</em>).</li>
+<li><strong>Relationship:</strong> Đường mũi tên thể hiện quan hệ giữa các đối tượng.</li>
+<li><strong>Multiplicity:</strong> Bội số quan hệ (ví dụ: <code>1</code>, <code>*</code>).</li>
+<li><strong>IS-A Relationship:</strong> Quan hệ kế thừa/tổng quát hóa (mũi tên đầu tam giác rỗng).</li>
+<li><strong>HAS-A Relationship:</strong> Quan hệ chứa/kết hợp (đường nối có hình thoi).</li>
+</ul>
+</li>
+<li><em>Ví dụ:</em> <em>Flight Ticket Management System</em>.</li>
+</ul>
+</li>
+</ul>
+<div class="row end"><label class="check"><input type="checkbox" data-save="c5" aria-label="Đã ôn xong c5">Đã ôn xong</label><a href="#c6">Tiếp theo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section><section id="c6"><h1>Chương 6 · Software Architecture</h1><label class="check"><input type="checkbox" data-save="c6" aria-label="Đã ôn xong c6">Đã ôn xong</label><h2>1. Định nghĩa &amp; Tầm quan trọng của Kiến trúc phần mềm</h2>
+<ul>
+<li><strong>Software Design:</strong> Trả lời câu hỏi <strong>HOW</strong> (tìm giải pháp và phác thảo cách thức cài đặt phần mềm), chia làm 3 mức độ trừu tượng:<ol>
+<li><strong>Architectural design:</strong> Xác định <em>sub-systems</em> và <em>architecture model</em>.</li>
+<li><strong>Sub-structure design:</strong> Thiết kế màn hình (<em>screens</em>), lớp (<em>classes</em>), dữ liệu (<em>data</em>).</li>
+<li><strong>Process design:</strong> Chi tiết hóa kịch bản Use Case (<em>Use Case screenplay in details</em>).</li>
+</ol>
+</li>
+<li><strong>Định nghĩa Architecture:</strong> Với chương trình đơn giản chỉ có 1 thành phần (<em>single component</em>), còn chương trình phức tạp có nhiều thành phần (<em>multiple components</em>). <strong>Architecture</strong> trả lời 3 câu hỏi về các thành phần đó: <em>(1) Chúng được tổ chức như thế nào? (2) Chúng tương tác với nhau ra sao? (3) Cấu trúc con của từng thành phần là gì?</em></li>
+<li><strong>Tầm quan trọng của Architecture:</strong><ul>
+<li><strong>Software efficiency:</strong> Quyết định <strong>Performance</strong> (hiệu năng), <strong>Reliability</strong> (độ tin cậy), <strong>Security</strong> (bảo mật), <strong>Fault-tolerance</strong> (khả năng chịu lỗi).</li>
+<li><strong>Software cost:</strong> Ảnh hưởng trực tiếp đến chi phí <strong>Deployment</strong> (triển khai), <strong>Operation</strong> (vận hành), <strong>Maintenance</strong> (bảo trì), và <strong>Software implementation</strong> (cài đặt).</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2>2. Các quyết định &amp; hoạt động thiết kế kiến trúc (<strong>Architectural Design</strong>)</h2>
+<p>Là bước đầu tiên của pha thiết kế nhằm định nghĩa bộ khung hệ thống (<em>system framework</em>), gồm 2 hoạt động chính:</p>
+<ol>
+<li><strong>Feature-wise breakdown (Phân rã theo tính năng):</strong><ul>
+<li>Chia hệ thống thành các <strong>sub-systems</strong> — các thành phần độc lập bên trong hệ thống, có thể cài đặt và chạy độc lập, nhóm các tính năng liên quan lại với nhau.</li>
+<li><em>Tiêu chí chia sub-system:</em> <strong>User security</strong> (phân quyền bảo mật người dùng) và <strong>Shared libraries</strong> (thư viện dùng chung).</li>
+<li><em>Ví dụ:</em> <em>Library System</em> chia thành <em>Librarian</em>, <em>Guest</em>, và <em>Reader</em> subsystems cùng truy cập chung vào <em>DB</em>.</li>
+</ul>
+</li>
+<li><strong>Layering (Phân tầng):</strong> Phân phối các mức xử lý (<em>distribute level of process</em>) dựa trên việc lựa chọn <strong>architecture model</strong> phù hợp.</li>
+</ol>
+<hr>
+<h2>3. Các mô hình kiến trúc (<strong>Architecture Models</strong>) có trong slide</h2>
+<p>Tài liệu Chương 6 phân loại <strong>Architecture Models</strong> thành <strong>Monolithic Model</strong> và <strong>Distributed Model</strong> (gồm <strong>2-Tiers Client-Server</strong>, <strong>3-Tiers</strong>, và <strong>Peer-To-Peer</strong>):</p>
+<ul>
+<li><p><strong>Monolithic Model:</strong> Được liệt kê trong danh sách các mô hình kiến trúc nhưng slide không trình bày chi tiết ưu/nhược điểm trong các đoạn trích xuất được.</p>
+</li>
+<li><p><strong>2-Tiers Model (Client-Server Model):</strong></p>
+<ul>
+<li><em>Đặc điểm:</em> Giao tiếp giữa các <em>sub-systems</em> là <strong>1 chiều từ Client tới Server</strong>. Có 2 biến thể:<ul>
+<li><strong>Thin-Client:</strong> <em>Server</em> giữ <em>shared data + process</em>; <em>Client</em> chỉ có <em>UI</em> (<em>dumb terminal</em>).</li>
+<li><strong>Fat-Client:</strong> <em>Server</em> giữ <em>shared data</em>; <em>Client</em> đảm nhận <em>UI + process</em>.</li>
+</ul>
+</li>
+<li><em>Ưu điểm:</em> Chia sẻ và đồng bộ dữ liệu (<strong>Data sharing &amp; synchronization</strong>); tách biệt luồng xử lý giúp cô lập lỗi (<strong>Bugs isolated</strong>) và dễ bảo trì (<strong>Maintenance</strong>).</li>
+<li><em>Nhược điểm:</em> Chi phí triển khai (<strong>Deployment cost</strong>) và hiệu năng (<strong>Performance</strong>).</li>
+</ul>
+</li>
+<li><p><strong>3-Tiers Model:</strong></p>
+<ul>
+<li><em>Đặc điểm:</em> Chia thành 3 phân hệ/tầng:<ul>
+<li><strong>Data layer:</strong> <em>Data service</em>, <em>Data server</em>.</li>
+<li><strong>Business layer:</strong> <em>Libraries service</em>, <em>Application server</em>.</li>
+<li><em>(Tầng giao diện — Presentation/GUI Tier được thể hiện trong ví dụ Student Management System với GUI Tier, Process Tier, Data Tier)</em>.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p><strong>Peer-To-Peer Model:</strong></p>
+<ul>
+<li><em>Ưu điểm:</em> Không cần máy chủ tập trung (<strong>No centralized server</strong>); tận dụng không gian lưu trữ và hiệu năng (<strong>Storage space &amp; performance</strong>); dễ triển khai (<strong>Deployment</strong>).</li>
+<li><em>Nhược điểm:</em> Khó khăn trong việc cài đặt và quản lý dữ liệu (<strong>Implementation &amp; data management</strong>).</li>
+</ul>
+</li>
+</ul>
+<hr>
+<figure><figcaption>3-Tiers · Phân phối trách nhiệm</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="3-Tiers · Phân phối trách nhiệm" viewBox="0 0 880 114"><rect x="16" y="15" width="261.3333333333333" height="84" rx="9"/><text x="146.66666666666666" y="50.5" class="bold">Presentation layer</text><text x="146.66666666666666" y="73.5" class="">UI · Thin-Client</text><rect x="309.33333333333337" y="15" width="261.3333333333333" height="84" rx="9"/><text x="440" y="50.5" class="bold">Business layer</text><text x="440" y="73.5" class="">Application server</text><path class="arr" d="M277.3333333333333 57L306.3333333333333 57"/><rect x="602.6666666666666" y="15" width="261.3333333333333" height="84" rx="9"/><text x="733.3333333333333" y="50.5" class="bold">Data layer</text><text x="733.3333333333333" y="73.5" class="">Data server</text><path class="arr" d="M570.6666666666666 57L599.6666666666666 57"/></svg></div></figure><figure><figcaption>2-Tiers · Xử lý ở đâu?</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="2-Tiers · Xử lý ở đâu?" viewBox="0 0 880 208"><text x="105" y="56" class="bold">Thin-Client</text><text x="105" y="157" class="bold">Fat-Client</text><rect x="196" y="13" width="238" height="76" rx="9"/><text x="315" y="44.5" class="bold">Client</text><text x="315" y="67.5" class="">UI</text><rect x="527" y="13" width="320" height="76" rx="9"/><text x="687" y="44.5" class="bold">Server</text><text x="687" y="67.5" class="">Shared data + process</text><rect x="196" y="114" width="238" height="76" rx="9"/><text x="315" y="145.5" class="bold">Client</text><text x="315" y="168.5" class="">UI + process</text><rect x="527" y="114" width="320" height="76" rx="9"/><text x="687" y="145.5" class="bold">Server</text><text x="687" y="168.5" class="">Shared data</text><path class="arr" d="M434 51L524 51"/><path class="arr" d="M434 152L524 152"/></svg></div></figure><div class="scroll"><table><thead><tr><th>Mô hình</th><th>Phân phối xử lý</th><th>Điểm cân nhắc</th></tr></thead><tbody><tr><td>Monolithic</td><td>Một khối</td><td>Ví dụ ở đề 2025 chọn cho máy đơn</td></tr><tr><td>2-Tiers</td><td>Thin hoặc Fat Client</td><td>Đồng bộ, cô lập lỗi. Cân nhắc chi phí triển khai và hiệu năng</td></tr><tr><td>3-Tiers / Multi-tier</td><td>UI, nghiệp vụ, dữ liệu. Có thể mở rộng tầng nghiệp vụ</td><td>Dễ bảo trì ứng dụng Web phức tạp, tăng giao tiếp qua mạng</td></tr><tr><td>Peer-To-Peer</td><td>Các nút ngang hàng</td><td>Dễ triển khai, khó quản lý dữ liệu</td></tr></tbody></table></div><h2>4. Công nghệ phân tán (<strong>Distributed Technologies</strong>) (Bổ sung trong Chương 6)</h2>
+<ul>
+<li><strong>Middleware:</strong> Thành phần trung gian điều phối cách các thành phần phân tán tương tác với nhau (gồm <em>Server Middleware</em> và <em>Client Middleware</em>). Các chuẩn phổ biến: <strong>CORBA</strong>, <strong>COM</strong>, <strong>JavaBeans</strong>.</li>
+<li><strong>Web Service:</strong> Các thư viện lập trình trực tuyến, thuê dưới dạng dịch vụ (<em>rent as service</em>) và truy cập qua Internet (ví dụ: <em>Math services</em>, <em>Google map</em>, <em>Amazon services</em>, <strong>Cloud computing</strong> ở các mức <em>Application, Platform, Infrastructure</em>).</li>
+</ul>
+<hr>
+<h2>Phạm vi slide chương 5 và 6</h2><p>Để đảm bảo tính chính xác theo đúng tài liệu học phần của bạn, một số mục bạn yêu cầu <strong>không xuất hiện</strong> trong 2 file slide Chương 5 và Chương 6 hiện tại:</p>
+<ol>
+<li><strong>Chương 5:</strong> Không phân chia theo 4 góc nhìn (<em>Context, Interaction, Structural, Behavioral</em>) và không có quan hệ Use Case (<code>include</code>, <code>extend</code>, <code>generalization</code>).</li>
+<li><strong>Chương 6:</strong> Không có phần phân tích riêng về <strong>ảnh hưởng của NFR lên kiến trúc kèm ví dụ</strong> (slide chỉ nêu các thuộc tính <em>Performance, Reliability, Security, Fault-tolerance</em> ở mục <em>Importance of Architecture</em> và <em>User security</em> ở tiêu chí chia <em>sub-system</em>); không có <strong>4+1 Architectural Views</strong> (chỉ nhắc tên trong Chương 5 phần UML); và không có các pattern <strong>Layered, MVC, Repository, Pipe &amp; Filter</strong> (slide chỉ học <strong>Monolithic, 2-Tiers Client-Server, 3-Tiers, Peer-To-Peer</strong>).</li>
+</ol>
+<div class="row end"><label class="check"><input type="checkbox" data-save="c6" aria-label="Đã ôn xong c6">Đã ôn xong</label><a href="#c7">Tiếp theo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section><section id="c7"><h1>Chương 7 · Software Design</h1><label class="check"><input type="checkbox" data-save="c7" aria-label="Đã ôn xong c7">Đã ôn xong</label><p>Chương 7 chia thiết kế phần mềm thành <strong>4 nội dung chính</strong>: <strong>User Interface Design</strong>, <strong>Object Oriented Design</strong>, <strong>Data Design</strong>, và <strong>Process Design</strong>.</p>
+<h2>1. User Interface Design (UI Design – Thiết kế giao diện người dùng)</h2>
+<ul>
+<li><strong>Khái niệm &amp; Phân loại:</strong> Phần mềm tương tác với người dùng (Users) và các hệ thống liên quan (Related systems) thông qua giao diện (Interface), gồm 2 loại: <strong>User Interface (UI)</strong> (nằm ở tầng Client trong mô hình 3 tầng: Client – Business Layer – Data Layer) và <strong>Programming Interface (API)</strong>.</li>
+<li><strong>Quy trình thiết kế UI (4 bước):</strong><ol>
+<li><strong>Identify screen list:</strong> Xác định danh sách màn hình dựa trên các Use Cases.</li>
+<li><strong>Draw screen diagram:</strong> Vẽ sơ đồ màn hình thể hiện mối quan hệ giữa các màn hình.</li>
+<li><strong>Screen design:</strong> Sắp xếp, tổ chức các thành phần điều khiển (controls) trên màn hình.</li>
+<li><strong>Screen specification:</strong> Đặc tả màn hình — giải thích các controls và mô tả luồng sự kiện (flow of events).</li>
+</ol>
+</li>
+<li><strong>Các loại UI Controls:</strong><ul>
+<li><strong>Input controls:</strong> Command (<em>Button, Link</em>), Typing (<em>TextBox</em>), Selection (<em>ListBox, ComboBox, CheckBox, RadioButton</em>).</li>
+<li><strong>Output controls:</strong> Simple output (<em>Label, TextBox, MessageBox</em>), Complex output (<em>ListView, GridView, Report</em>).</li>
+</ul>
+</li>
+<li><strong>Hướng dẫn thiết kế UI (UI Design Guidelines):</strong><ul>
+<li><strong>Color using (Màu sắc):</strong> Nhất quán (Consistency), đơn giản (Simply), không dùng quá nhiều màu (4–6 màu), chú ý độ tương phản (contrast colors).</li>
+<li><strong>Message using (Thông báo):</strong> Nhất quán (Consistency), lịch sự (Politeness), đơn giản (Simply), đầy đủ thông tin (Informative); sử dụng ngôn ngữ phù hợp với người dùng (General, Special, Technical).</li>
+<li><strong>Data validation (Kiểm tra dữ liệu):</strong> Không tin tưởng người dùng (<em>Do not trust the users</em>), kiểm tra toàn bộ dữ liệu đầu vào. Phân loại ràng buộc: <em>Natural constraints</em> và <em>Business constraints</em>; phân loại thời điểm kiểm tra: <em>Early checking</em> và <em>Late checking</em>.</li>
+</ul>
+</li>
+</ul>
+<h2>2. Object Oriented Design (OOD – Thiết kế hướng đối tượng)</h2>
+<ul>
+<li><strong>Class Diagram:</strong> Biểu diễn các lớp (classes) và mối quan hệ giữa chúng, là bức tranh tĩnh (static picture) của tầng nghiệp vụ (Business layer).</li>
+<li><strong>Ký hiệu (Notations):</strong> Tên lớp, thuộc tính (<code>-</code>), phương thức (<code>+</code>), phạm vi (<code>+/-</code>), quan hệ kế thừa (<strong>IS-A</strong> / generalization), quan hệ chứa/liên kết (<strong>HAS-A</strong> / association), lớp trừu tượng (abstract class), bội số (multiplicity), tên vai trò (role name), và hướng điều hướng (navigability).</li>
+<li><strong>Phân loại đối tượng (Types of Object):</strong><ul>
+<li><strong>Domain object:</strong> Thực thể trong thế giới thực, tham gia vào quy trình nghiệp vụ và có dữ liệu lưu trữ.</li>
+<li><strong>System object:</strong> Thực thể được tạo ra để hỗ trợ xử lý và tính toán trong hệ thống.</li>
+</ul>
+</li>
+<li><strong>Quy trình thiết kế Class Diagram (3 bước):</strong><ol>
+<li><strong>Identify domain objects:</strong> Chuyển đổi từ mô hình thực thể kết hợp (<strong>ERD</strong>), mỗi thực thể (entity) tương ứng với một lớp (class).</li>
+<li><strong>Identify system objects:</strong> Dựa trên đặc tả Use Case (Use Case Specification); mọi bước trong kịch bản (&quot;screenplay&quot;) phải được thực hiện bởi các đối tượng, tạo thêm system objects nếu cần (ví dụ: <code>Encryptor</code>, <code>LoginAccount</code> trong Use Case Login).</li>
+<li><strong>Class refine:</strong> Tinh chỉnh lớp theo các nguyên lý hướng đối tượng (<strong>Object Oriented Rules</strong>):<ul>
+<li><strong>Encapsulation:</strong> Quy tắc hộp đen (<em>Rule of black-box</em>).</li>
+<li><strong>Inheritance:</strong> Giảm dư thừa dữ liệu và tái sử dụng (<em>Data redundancy and reuse</em>).</li>
+<li><strong>Polymorphism:</strong> Phân loại dữ liệu và xử lý (<em>Data &amp; process classification</em>).</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<h2>3. Data Design &amp; Process Design</h2>
+<ul>
+<li><strong>Data Design:</strong> Thể hiện các đơn vị lưu trữ và mối quan hệ (bức tranh tĩnh của tầng dữ liệu – Data Layer). Gồm 2 loại hệ thống lưu trữ: <strong>File system</strong> (lưu trong file, tự tổ chức cấu trúc; đơn giản, nhanh nhưng khó quản lý dữ liệu lớn) và <strong>Database system</strong> (lưu trong bảng, dùng DBMS; quản lý dữ liệu lớn hiệu quả nhưng phức tạp, chậm hơn). Quy trình gồm chuyển đổi từ ERD sang đơn vị lưu trữ (file hoặc table) và đặc tả định dạng file hoặc các trường dữ liệu của bảng (table fields, constraints, descriptions).</li>
+<li><strong>Process Design (Process Screenplay):</strong> Chi tiết hóa kịch bản Use Case (tách tác nhân thành các đối tượng, tách tương tác thành các hàm) bằng <strong>Sequence Diagram</strong> (chuyển từ <em>Use Case Screenplay</em> ở giai đoạn Analysis sang <em>Process Screenplay</em> ở giai đoạn Design).</li>
+</ul>
+<blockquote>
+<p><strong>Lưu ý phần không có trong slide Chương 7:</strong> Tài liệu Chương 7 <strong>không</strong> đề cập đến các nguyên lý <strong>Cohesion, Coupling, Modularity, SOLID</strong>, cũng như <strong>Design Patterns</strong>.</p>
+</blockquote>
+<div class="row end"><label class="check"><input type="checkbox" data-save="c7" aria-label="Đã ôn xong c7">Đã ôn xong</label><a href="#c8">Tiếp theo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section><section id="c8"><h1>Chương 8 · Software Testing</h1><label class="check"><input type="checkbox" data-save="c8" aria-label="Đã ôn xong c8">Đã ôn xong</label><p>Chương 8 tập trung vào <strong>3 nội dung chính</strong>: <strong>Verification and Validation</strong>, <strong>V &amp; V Methods</strong>, và <strong>V &amp; V Process</strong>.</p>
+<h2>1. Verification vs. Validation (V &amp; V)</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th align="left">Tiêu chí</th>
+<th align="left">Verification</th>
+<th align="left">Validation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Mục đích (Purpose)</strong></td>
+<td align="left">Phần mềm có đáp ứng <strong>yêu cầu người dùng</strong> (user requirements) không?</td>
+<td align="left">Phần mềm có đáp ứng <strong>kỳ vọng người dùng</strong> (user expectations) không?</td>
+</tr>
+<tr>
+<td align="left"><strong>Hướng tiếp cận (Approach)</strong></td>
+<td align="left">Tìm lỗi (Find defects)</td>
+<td align="left">Tìm hiểu nhầm (Find misunderstandings)</td>
+</tr>
+<tr>
+<td align="left"><strong>Vai trò (Role)</strong></td>
+<td align="left">Đội ngũ phát triển (Development team)</td>
+<td align="left">Các bên liên quan (Stakeholders)</td>
+</tr>
+<tr>
+<td align="left"><strong>Phương pháp (Methods)</strong></td>
+<td align="left">Vận hành hoặc không vận hành phần mềm</td>
+<td align="left">Bắt buộc phải vận hành phần mềm</td>
+</tr>
+<tr>
+<td align="left"><strong>Câu hỏi cốt lõi</strong></td>
+<td align="left"><em>&quot;Build the thing right?&quot;</em> (Xây dựng sản phẩm đúng cách?)</td>
+<td align="left"><em>&quot;Build the right thing?&quot;</em> (Xây dựng đúng sản phẩm cần thiết?)</td>
+</tr>
+</tbody></table></div>
+<h2>2. Phân loại Verification &amp; Validation và các phương pháp (V &amp; V Methods)</h2>
+<ul>
+<li><strong>Dynamic Verification (Kiểm minh động):</strong><ul>
+<li>Kiểm tra bằng cách <strong>vận hành phần mềm</strong> (Software testing), sử dụng <strong>Black-box testing</strong> (dựa trên Input/Output).</li>
+<li><em>Ưu điểm:</em> Chi phí thấp cho phần mềm phổ thông; kiểm tra được các yêu cầu phi chức năng (non-functional requirements).</li>
+<li><em>Nhược điểm:</em> Chi phí cao cho phần mềm đặc thù; phần mềm phải hoàn thiện mới chạy được; có thể bỏ sót lỗi ẩn (hidden bugs).</li>
+<li><em>Phương pháp thực hiện:</em> Thiết kế <strong>Test Case</strong> (kiểm tra Input/Output dựa trên các bước kiểm thử cho Code, Use Case, hoặc Functional requirement), gồm các thành phần: <em>Context, Input data, Expected output, Test steps</em> (so sánh <em>Expected Result</em> và <em>Real Result</em>).</li>
+</ul>
+</li>
+<li><strong>Static Verification (Kiểm minh tĩnh):</strong><ul>
+<li>Kiểm tra bằng cách <strong>đọc/duyệt (review) và chứng minh (proofs)</strong>, gắn với <strong>White-box testing</strong> (dựa trên nội dung bên trong).</li>
+<li><em>Ưu điểm:</em> Không cần phần mềm hoàn chỉnh, không cần vận hành, phát hiện được các lỗi ẩn.</li>
+<li><em>Nhược điểm:</em> Chi phí cao, cần chuyên gia review và tốn thời gian.</li>
+<li><em>2 phương pháp chính:</em><ol>
+<li><strong>Software Inspection</strong> (Michael Fagan, 1979): Kiểm tra bằng cách đọc nội dung với một nhóm kiểm tra độc lập (<em>Independent inspection team</em>). Áp dụng được ở mọi giai đoạn và tìm lỗi hiệu quả, nhưng cần nhóm chuyên gia, tốn thời gian và chi phí.</li>
+<li><strong>Model Checking:</strong> Xây dựng mô hình toán học (math models) cho hệ thống và chứng minh tính đúng đắn tự động trong giai đoạn phân tích/thiết kế. Đảm bảo không có lỗi và chứng minh tự động, nhưng mô hình toán học phức tạp và thiếu công cụ hiệu quả.</li>
+</ol>
+</li>
+</ul>
+</li>
+<li><strong>Validation:</strong> Thực hiện ở môi trường thực tế thông qua 2 hình thức:<ul>
+<li><strong>Alpha Testing:</strong> Phát hành giới hạn (Limited release) cho người dùng được chọn (Selected users) trong môi trường có kiểm soát (Controlled operation).</li>
+<li><strong>Beta Testing:</strong> Phát hành rộng rãi (Unlimited release) cho người dùng công cộng (Public users) sử dụng tự do (Free operation).</li>
+</ul>
+</li>
+</ul>
+<h2>3. Quy trình V &amp; V và các cấp độ kiểm thử (V-Model)</h2>
+<figure><figcaption>V-Model · Đối chiếu phát triển và kiểm thử</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="V-Model · Đối chiếu phát triển và kiểm thử" viewBox="0 0 880 395"><path class="arr" d="M134 46 344 348 536 348 746 46"/><rect x="10" y="17" width="254" height="60" rx="9"/><text x="137" y="52" class="bold">Project Planning</text><rect x="616" y="10" width="254" height="74" rx="9"/><text x="743" y="40.5" class="bold">Acceptance Testing</text><text x="743" y="63.5" class="">Alpha / Beta</text><path class="dashline" d="M264 47L613 47"/><rect x="88" y="115" width="228" height="60" rx="9"/><text x="202" y="150" class="bold">Requirement Analysis</text><rect x="564" y="108" width="228" height="74" rx="9"/><text x="678" y="138.5" class="bold">System Testing</text><text x="678" y="161.5" class="">Functional / NFR</text><path class="dashline" d="M316 145L561 145"/><rect x="166" y="213" width="202" height="60" rx="9"/><text x="267" y="248" class="bold">Software Design</text><rect x="512" y="206" width="202" height="74" rx="9"/><text x="613" y="236.5" class="bold">Integration Testing</text><text x="613" y="259.5" class="">Dancing testing</text><path class="dashline" d="M368 243L509 243"/><rect x="244" y="311" width="176" height="60" rx="9"/><text x="332" y="346" class="bold">Coding</text><rect x="460" y="304" width="176" height="74" rx="9"/><text x="548" y="334.5" class="bold">Unit Testing</text><text x="548" y="357.5" class="">Hàm độc lập</text><path class="dashline" d="M420 341L457 341"/></svg></div></figure><p>Mô hình <strong>V-Model</strong> ánh xạ từng giai đoạn phát triển với một cấp độ kiểm thử tương ứng:</p>
+<ol>
+<li><strong>Unit Testing</strong> <em>(tương ứng với Coding)</em>: Kiểm tra các đơn vị nhỏ nhất (hàm lập trình) một cách độc lập; do <strong>developer</strong> thực hiện với tài liệu <em>unit test case</em>.</li>
+<li><strong>Integration Testing</strong> <em>(tương ứng với Software Design)</em>: Kiểm tra một nhóm các đơn vị và sự phối hợp giữa các hàm (<em>&quot;Dancing testing&quot;</em>); do <strong>developer</strong> thực hiện với tài liệu <em>integration test case</em>.</li>
+<li><strong>System Testing</strong> <em>(tương ứng với Requirement Analysis)</em>: Kiểm tra toàn bộ hệ thống khi vận hành trong <strong>môi trường giả lập</strong> (simulation environment) xem có đáp ứng yêu cầu người dùng không; gồm <strong>Functional Testing</strong> và <strong>Non-functional Testing</strong>.</li>
+<li><strong>Acceptance Testing</strong> <em>(tương ứng với Project Planning)</em>: Kiểm thử bởi người dùng (<strong>User testing</strong>) trong <strong>môi trường thời gian thực</strong> (real-time environment) để đảm bảo đáp ứng kỳ vọng người dùng; gồm <strong>Alpha Testing</strong> và <strong>Beta Testing</strong>.</li>
+</ol>
+<blockquote>
+<p><strong>Lưu ý phần không có trong slide Chương 8:</strong> Tài liệu Chương 8 <strong>không</strong> đề cập đến <strong>Component Testing</strong>, <strong>Release Testing</strong>, các kỹ thuật <strong>Equivalence Partitioning</strong>, <strong>Boundary Value Analysis</strong>, <strong>Regression Testing</strong>, hay <strong>TDD</strong> (TDD được nhắc tên ở Chương 9).</p>
+</blockquote>
+<div class="row end"><label class="check"><input type="checkbox" data-save="c8" aria-label="Đã ôn xong c8">Đã ôn xong</label><a href="#c9">Tiếp theo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section><section id="c9"><h1>Chương 9 · Agile Methodologies</h1><label class="check"><input type="checkbox" data-save="c9" aria-label="Đã ôn xong c9">Đã ôn xong</label><p>Chương 9 gồm <strong>3 nội dung chính</strong>: <strong>Predictive development process</strong>, <strong>Agile Methodologies</strong>, và <strong>Discussion</strong>.</p>
+<h2>1. Predictive Process vs. Adaptive Process &amp; Lý do dự án thất bại</h2>
+<ul>
+<li><strong>Predictive development process (Quy trình dự đoán – thập niên 1990):</strong><ul>
+<li>Đại diện là <strong>Waterfall</strong> (yêu cầu rõ ràng, xác định trước) và <strong>Iterative waterfall</strong> (dự đoán thay đổi, quản lý rủi ro).</li>
+<li>Đặc trưng: Tách biệt lập kế hoạch/thiết kế với cài đặt; tách biệt kiểm thử với cài đặt; phụ thuộc nhiều vào tài liệu đặc tả.</li>
+<li>Kết quả: <strong>2/3 dự án thất bại</strong> (theo thống kê của Standish Group).</li>
+</ul>
+</li>
+<li><strong>Lý do thất bại của quy trình dự đoán:</strong><ul>
+<li><strong>Heavy-weight Process:</strong> Coi trọng tài liệu/đặc tả hơn code, vòng lặp dài, thiếu linh hoạt và dễ gặp rủi ro khi có thay đổi.</li>
+<li><strong>Requirement changes:</strong> Yêu cầu không rõ ràng và sự thay đổi nghiệp vụ (business changes) — nguyên nhân của <strong>80% các dự án thất bại</strong>.</li>
+</ul>
+</li>
+<li><strong>Predictive vs. Adaptive:</strong><ul>
+<li>Phần mềm là sản phẩm đặc biệt có tính <strong>phức tạp (Complexity)</strong> và <strong>vô hình (Intangibility)</strong> nên không thể dự đoán hay lập kế hoạch hoàn toàn từ trước.</li>
+<li><strong>Adaptive process (Quy trình thích ứng):</strong> Kế hoạch ngắn hạn dễ thay đổi hơn; ưu tiên <strong>Code over draft/plan</strong> (code hơn bản nháp/kế hoạch), <strong>People over process</strong> (con người hơn quy trình), và <strong>vòng lặp ngắn (Short iteration)</strong>.</li>
+</ul>
+</li>
+</ul>
+<h2>2. Agile Methodologies, Nguyên lý và Thực hành</h2>
+<ul>
+<li><strong>Nguồn gốc &amp; Mục tiêu:</strong> Xuất phát từ Kent Beck (1999) và <strong>Agile Manifesto (2001)</strong>, với mục tiêu đối mặt và thích ứng với sự thay đổi (<em>Deal with / Live with changes</em>).</li>
+<li><strong>Các quy trình tiêu biểu được nêu:</strong> <strong>eXtreme Programming (XP)</strong> và <strong>SCRUM</strong>.</li>
+<li><strong>4 Nguyên lý cốt lõi (Principles) trong slide:</strong><ol>
+<li><strong>Feedback</strong> (Phản hồi)</li>
+<li><strong>Simplicity</strong> (Đơn giản)</li>
+<li><strong>Communication</strong> (Giao tiếp)</li>
+<li><strong>Welcome Changes</strong> (Chào đón thay đổi)</li>
+</ol>
+</li>
+<li><strong>6 Thực hành Agile (Practices) được liệt kê:</strong><ol>
+<li><strong>On-site customer</strong> (Khách hàng làm việc trực tiếp cùng nhóm)</li>
+<li><strong>Small releases</strong> (Phát hành các phiên bản nhỏ)</li>
+<li><strong>Simple design</strong> (Thiết kế đơn giản)</li>
+<li><strong>Test driven development (TDD)</strong> (Phát triển hướng kiểm thử)</li>
+<li><strong>Pair programming</strong> (Lập trình đôi)</li>
+<li><strong>Continuous integration (CI)</strong> (Tích hợp liên tục)</li>
+</ol>
+</li>
+</ul>
+<blockquote><strong>Phân biệt khi làm bài</strong> · Slide thầy Huy nêu 4 nguyên lý. Đề 2022 hỏi 5. Bảng đối chiếu theo Sommerville dưới đây là phần bổ sung, mỗi hàng diễn giải một nguyên lý của giáo trình.</blockquote><div class="scroll"><table><thead><tr><th>Sommerville</th><th>Ý nghĩa</th><th>Liên hệ slide</th></tr></thead><tbody><tr><td>Customer involvement</td><td>Khách hàng tham gia xác định ưu tiên và phản hồi thường xuyên.</td><td>Feedback, Communication</td></tr><tr><td>Incremental delivery</td><td>Bàn giao từng phần chạy được để khách hàng đánh giá.</td><td>Feedback, Small releases</td></tr><tr><td>People not process</td><td>Cho nhóm chủ động chọn cách phối hợp phù hợp.</td><td>Communication</td></tr><tr><td>Embrace change</td><td>Điều chỉnh sản phẩm khi nghiệp vụ thay đổi.</td><td>Welcome Changes</td></tr><tr><td>Maintain simplicity</td><td>Giữ thiết kế và mã nguồn đơn giản, bỏ phần dư thừa.</td><td>Simplicity</td></tr></tbody></table></div><h2>3. Các vấn đề / Tranh luận về Agile (Agile Debates)</h2>
+<p>Slide Chương 9 đặt ra các câu hỏi tranh luận phổ biến xung quanh việc áp dụng Agile:</p>
+<ul>
+<li>Agile có phải chỉ là kiểu sửa lỗi chắp vá và hỗn loạn (<em>code-fix and chaotic</em>) không?</li>
+<li>Agile có phải chỉ phù hợp cho các dự án quy mô nhỏ và vừa (<em>small, medium-size projects</em>)?</li>
+<li>Agile có phải chỉ dành cho các nhóm chuyên nghiệp (<em>professional team</em>)?</li>
+<li><strong>Pair Programming</strong> có tốn quá nhiều chi phí (<em>costs too much</em>) không?</li>
+<li><strong>Pair Programming</strong> có làm giảm năng suất (<em>lower productivity</em>) không?</li>
+<li><strong>TDD</strong> có tốn quá nhiều thời gian (<em>takes too much time</em>) không?</li>
+</ul>
+<blockquote>
+<p><strong>Lưu ý phần không có trong slide Chương 9:</strong> Tài liệu Chương 9 chỉ liệt kê tên gọi của <strong>XP</strong>, <strong>SCRUM</strong>, <strong>Agile Manifesto (2001)</strong>, và <strong>6 thực hành Agile</strong> chứ <strong>không</strong> đi vào chi tiết nội dung 4 giá trị / 12 nguyên lý của Agile Manifesto, không trình bày các vai trò/artifacts/sự kiện trong Scrum (Product Owner, Scrum Master, Sprint, Backlog...), không giải thích chi tiết từng thực hành, và cũng không nêu tiêu chí cụ thể khi nào nên áp dụng Agile.</p>
+</blockquote>
+<div class="row end"><label class="check"><input type="checkbox" data-save="c9" aria-label="Đã ôn xong c9">Đã ôn xong</label><a href="#e1">Tiếp theo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section><section id="e1"><h1>ĐỀ 1: HỌC KỲ III – NĂM HỌC 2021-2022 (TIẾNG ANH)</h1><p><strong>Course name:</strong> Introduction to Software Engineering (20CLC09,11) — <strong>Course code:</strong> CSC13002<br><strong>Time:</strong> 90 minutes — <strong>Date:</strong> 10/08/2022<br><strong>Note:</strong> Students are [X not allowed] to use materials during the examination.</p>
+<div class="row controls"><a href="#e1desc">Đọc mô tả hệ thống ↓</a><button class="all">Hiện tất cả đáp án</button></div><h2>Part I: Theory (3 points)</h2>
+<article id="e1q1"><p><strong>Question I.1 (1.5 points)</strong> List five main principles of agile methods and give a brief description of each principle. When should we apply this approach?</p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e1q1" aria-label="Đã luyện câu này e1q1">Đã luyện câu này</label></div><div class="answer" hidden><p><strong>1. Các nguyên lý chính của Agile (bám sát slide <code>09-SE-Agile Methodologies-English.pdf</code>):</strong></p>
+<ul>
+<li><strong>Lưu ý nguồn tài liệu:</strong> Slide bài giảng chỉ liệt kê cụ thể <strong>4 nguyên lý (Principles)</strong> của Agile, không liệt kê đủ 5 nguyên lý như yêu cầu đề bài. Khi làm bài, cần trình bày đầy đủ 4 nguyên lý trong slide kết hợp các đặc trưng cốt lõi của quy trình thích nghi (Adaptive process):<ol>
+<li><strong>Feedback (Phản hồi liên tục):</strong> Thu thập phản hồi thường xuyên (từ khách hàng, kiểm thử, các phiên bản phát hành nhỏ) để cải tiến sản phẩm qua từng vòng lặp ngắn.</li>
+<li><strong>Simplicity (Đơn giản hóa):</strong> Tập trung vào thiết kế đơn giản (<code>Simple design</code>), ưu tiên mã nguồn chạy được hơn là tài liệu đặc tả và kế hoạch rườm rà (<code>Code over draft, plan</code>).</li>
+<li><strong>Communication (Giao tiếp):</strong> Đề cao con người và sự tương tác (<code>People over process</code>), phối hợp chặt chẽ trong nhóm và với khách hàng (<code>On-site customer</code>, <code>Pair programming</code>).</li>
+<li><strong>Welcome Changes (Chào đón sự thay đổi):</strong> Mục tiêu của Agile là thích nghi và sống chung với sự thay đổi (<code>due with changes</code>, <code>Live with changes</code>) thay vì né tránh thay đổi như quy trình dự đoán.</li>
+<li><strong>Incremental / Short Iterations (Phát triển lặp ngắn &amp; phát hành nhỏ):</strong> Thực hiện các vòng lặp ngắn (<code>Short iteration is better</code>), phát hành các phiên bản nhỏ (<code>Small releases</code>) và tích hợp liên tục (<code>Continuous integration</code>) để dễ dàng điều chỉnh kế hoạch ngắn hạn.</li>
+</ol>
+</li>
+</ul>
+<p><strong>2. Khi nào nên áp dụng Agile:</strong></p>
+<ul>
+<li>Áp dụng khi <strong>yêu cầu chưa rõ ràng (<code>Unclear requirements</code>)</strong> hoặc <strong>nghiệp vụ thường xuyên thay đổi (<code>Business changes</code>)</strong>, nơi các quy trình dự đoán nặng nề (<code>Heavy-weight Process</code>) dễ thất bại vì không kịp thích ứng.</li>
+<li>Phù hợp với các sản phẩm phần mềm có độ phức tạp cao, tính vô hình (<code>Intangibility</code>) khiến việc lập kế hoạch dài hạn trước là bất khả thi, cần kế hoạch ngắn hạn linh hoạt. <em>(Ghi chú: Slide có nêu các tranh luận phổ biến về việc Agile thường gắn với dự án vừa/nhỏ hoặc đội ngũ chuyên nghiệp).</em></li>
+</ul>
+<blockquote><strong>Phân biệt khi làm bài</strong> · Slide thầy Huy nêu 4 nguyên lý. Đề 2022 hỏi 5. Bảng đối chiếu theo Sommerville dưới đây là phần bổ sung, mỗi hàng diễn giải một nguyên lý của giáo trình.</blockquote><div class="scroll"><table><thead><tr><th>Sommerville</th><th>Ý nghĩa</th><th>Liên hệ slide</th></tr></thead><tbody><tr><td>Customer involvement</td><td>Khách hàng tham gia xác định ưu tiên và phản hồi thường xuyên.</td><td>Feedback, Communication</td></tr><tr><td>Incremental delivery</td><td>Bàn giao từng phần chạy được để khách hàng đánh giá.</td><td>Feedback, Small releases</td></tr><tr><td>People not process</td><td>Cho nhóm chủ động chọn cách phối hợp phù hợp.</td><td>Communication</td></tr><tr><td>Embrace change</td><td>Điều chỉnh sản phẩm khi nghiệp vụ thay đổi.</td><td>Welcome Changes</td></tr><tr><td>Maintain simplicity</td><td>Giữ thiết kế và mã nguồn đơn giản, bỏ phần dư thừa.</td><td>Simplicity</td></tr></tbody></table></div></div></article><article id="e1q2"><p><strong>Question I.2 (1.5 points)</strong> To reduce costs and the environmental impact of commuting, your company decides to close several offices and to provide support for staff to work from home. However, the senior management who introduce the policy are unaware that software is developed using Scrum. Explain how you could use technology to support Scrum in a distributed environment to make this possible. What problems are you likely to encounter using this approach?</p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e1q2" aria-label="Đã luyện câu này e1q2">Đã luyện câu này</label></div><div class="answer" hidden><ul>
+<li><strong>Lưu ý nguồn tài liệu:</strong> Slide bài giảng có đề cập <strong>SCRUM</strong> là một trong các quy trình Agile và trong phần Quản lý dự án có nêu các yếu tố hỗ trợ làm việc từ xa gồm <strong>Workspace</strong> (nơi lưu trữ tài liệu, mã nguồn, <code>Version Control System</code>, kênh giao tiếp qua <code>email, forum, group</code>) và <strong>Working rules</strong> (quy định làm việc tập trung hay từ xa <code>Central or remote?</code>, họp &amp; báo cáo <code>Meetings &amp; reports?</code>, giải quyết xung đột <code>Solving conflicts?</code>). Tuy nhiên, slide <strong>không trình bày chi tiết</strong> về công nghệ cụ thể cho Scrum phân tán hay các vấn đề phát sinh khi làm Scrum từ xa; phần phân tích sâu hơn về công cụ/vấn đề của Scrum phân tán nằm ngoài nội dung slide hiện có.</li>
+<li><strong>Gợi ý khung trả lời bám sát slide:</strong><ul>
+<li><strong>Sử dụng công nghệ hỗ trợ:</strong> Thiết lập <strong>Workspace</strong> trực tuyến cho tài liệu và mã nguồn kết hợp <strong>Version Control System</strong> (quản lý phiên bản, tích hợp liên tục); sử dụng các công cụ giao tiếp (<code>email, forum, group</code>) để duy trì nguyên lý <strong>Communication</strong> và <strong>Feedback</strong>; chuẩn hóa <strong>Working rules</strong> cho hình thức làm việc <code>remote</code> (lịch họp trực tuyến, báo cáo định kỳ, quy trình giải quyết xung đột).</li>
+<li><strong>Các vấn đề có thể gặp phải:</strong> Khó khăn trong giao tiếp trực tiếp (<code>Communication</code>) và phản hồi tức thời (<code>Feedback</code>) giữa các thành viên hoặc với <code>On-site customer</code>; khó duy trì các thực hành đòi hỏi tương tác sát sao như <code>Pair programming</code>; rủi ro về quản lý thời gian, theo dõi tiến độ (<code>Tracking</code>) và xử lý xung đột khi làm việc từ xa.</li>
+</ul>
+</li>
+</ul>
+<p>Ví dụ triển khai bổ sung cho Distributed Scrum: lưu tài liệu trên Drive, dùng Git và CI để kiểm tra mỗi lần tích hợp, theo dõi Sprint Backlog trên Jira. Họp Daily Scrum và trình diễn sản phẩm qua Meet, ghép đôi bằng chia sẻ màn hình. Chốt giờ họp chung, ghi quyết định và người xử lý trên bảng việc để giảm chậm trễ do lệch múi giờ hoặc mất kết nối.</p></div></article><h2>Part II: Practice (6 points)</h2>
+<p>Read the description of the <strong>Crypto Trading System</strong> (in the next page) carefully and answer the following questions:</p>
+<a class="quick" href="#e1desc">Mô tả hệ thống ↓</a><article id="e1q3"><p><strong>Question II.1 (2 points)</strong> Draw a use case diagram that shows the interactions between actors and the system.</p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e1q3" aria-label="Đã luyện câu này e1q3">Đã luyện câu này</label></div><div class="answer" hidden><figure><figcaption>Use Case Diagram · Crypto Trading System</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="Use Case Diagram · Crypto Trading System" viewBox="0 0 880 809"><rect class="boundary" x="150" y="5" width="575" height="797"/><text x="433" y="34" class="bold">Crypto Trading System</text><circle cx="82" cy="137" r="10"/><path class="" d="M82 147v26m-19-14h38m-19 14-16 20m16-20 16 20"/><text x="82" y="215" class="bold">Guest</text><path class="" d="M101 159L175 75"/><ellipse cx="318" cy="75" rx="143" ry="24"/><text x="318" y="80" class="">View market information</text><path class="" d="M101 159L175 137"/><ellipse cx="318" cy="137" rx="143" ry="24"/><text x="318" y="142" class="">Search token by symbol</text><path class="" d="M101 159L175 199"/><ellipse cx="318" cy="199" rx="143" ry="24"/><text x="318" y="204" class="">Log in</text><path class="" d="M101 159L175 261"/><ellipse cx="318" cy="261" rx="143" ry="24"/><text x="318" y="266" class="">Create account</text><circle cx="82" cy="434" r="10"/><path class="" d="M82 444v26m-19-14h38m-19 14-16 20m16-20 16 20"/><text x="82" y="512" class="bold">User</text><path class="" d="M101 456L175 323"/><ellipse cx="318" cy="323" rx="143" ry="24"/><text x="318" y="328" class="">Buy tokens</text><path class="" d="M101 456L175 385"/><ellipse cx="318" cy="385" rx="143" ry="24"/><text x="318" y="390" class="">Sell tokens</text><path class="" d="M101 456L175 447"/><ellipse cx="318" cy="447" rx="143" ry="24"/><text x="318" y="452" class="">Swap tokens</text><path class="" d="M101 456L175 509"/><ellipse cx="318" cy="509" rx="143" ry="24"/><text x="318" y="514" class="">View trading analytics</text><path class="" d="M101 456L175 571"/><ellipse cx="318" cy="571" rx="143" ry="24"/><text x="318" y="576" class="">View owned token statistics</text><circle cx="82" cy="661" r="10"/><path class="" d="M82 671v26m-19-14h38m-19 14-16 20m16-20 16 20"/><text x="82" y="739" class="bold">Admin</text><path class="" d="M101 683L175 633"/><ellipse cx="318" cy="633" rx="143" ry="24"/><text x="318" y="638" class="">Verify KYC</text><path class="" d="M101 683L175 695"/><ellipse cx="318" cy="695" rx="143" ry="24"/><text x="318" y="700" class="">Manage users</text><path class="" d="M101 683L175 757"/><ellipse cx="318" cy="757" rx="143" ry="24"/><text x="318" y="762" class="">View user and token statistics</text><path class="inherit" d="M82 424L82 226"/><circle cx="799" cy="364" r="10"/><path class="" d="M799 374v26m-19-14h38m-19 14-16 20m16-20 16 20"/><text x="799" y="442" class="bold">Connected</text><text x="799" y="462" class="bold">Wallet</text><ellipse cx="618" cy="385" rx="95" ry="24"/><text x="618" y="390" class="">Connect a wallet</text><path class="" d="M713 385L780 386"/><path class="" d="M461 447H738V400L780 386"/><path class="" d="M101 456 159 291H618V361"/><path class="dashline" d="M461 323L545 369"/><text x="501" y="314" class="">«include»</text><path class="dashline" d="M461 385L523 385"/><text x="501" y="376" class="">«include»</text><path class="dashline" d="M461 447L545 401"/><text x="501" y="464" class="">«include»</text></svg></div></figure><p>Theo slide <code>05-SE-Software Modeling-English.pdf</code>, Use Case Diagram gồm <strong>Actors</strong> (đối tượng bên ngoài tương tác với hệ thống), <strong>Use Cases</strong> (chức năng/yêu cầu chức năng) và <strong>Interactions</strong> (mối liên kết giữa actor và use case).</p>
+<p><strong>1. Danh sách Actors và Use Cases (trích xuất chính xác từ đề bài):</strong></p>
+<ul>
+<li><strong>Guest:</strong><ul>
+<li><code>View market information</code></li>
+<li><code>Search token</code> (tìm kiếm thông tin token theo symbol)</li>
+<li><code>Log in</code></li>
+<li><code>Create account</code></li>
+</ul>
+</li>
+<li><strong>User</strong> <em>(kế thừa từ Guest — có thể truy cập thông tin thị trường và token như Guest)</em>:<ul>
+<li><code>Connect a wallet</code> (MetaMask, WalletConnect, etc. — bắt buộc trước khi trade)</li>
+<li><code>Buy tokens</code></li>
+<li><code>Sell tokens</code></li>
+<li><code>Swap tokens</code></li>
+<li><code>View analytic information about trading</code></li>
+<li><code>View statistics about owned tokens</code></li>
+</ul>
+</li>
+<li><strong>Admin:</strong><ul>
+<li><code>Verify KYC</code> (xác minh danh tính khách hàng khi mở tài khoản)</li>
+<li><code>Manage users</code></li>
+<li><code>View statistics about users and owned tokens</code></li>
+</ul>
+</li>
+<li><strong>Connected Wallet</strong> <em>(External System Actor, tùy chọn vẽ bên phải)</em>:<ul>
+<li>Tham gia vào Use Case <code>Swap tokens</code> (nhận chuyển hướng để User ký giao dịch) và <code>Connect a wallet</code>.</li>
+</ul>
+</li>
+</ul>
+<p><em>(Lưu ý khi vẽ: <code>Buy tokens</code>, <code>Sell tokens</code>, <code>Swap tokens</code> có thể nối quan hệ <code>&lt;&lt;include&gt;&gt;</code> tới <code>Connect a wallet</code> vì đề bài quy định <em>&quot;Before trading, users need to connect a wallet&quot;</em>).</em></p>
+</div></article><article id="e1q4"><p><strong>Question II.2 (2 points)</strong> Give the use case specification for the requirement: <em>&quot;The system allows users to swap directly between two types of tokens in an atomic transaction.&quot;</em></p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e1q4" aria-label="Đã luyện câu này e1q4">Đã luyện câu này</label></div><div class="answer" hidden><p>Theo slide <code>04-SE-Software Requirements.pdf</code> và <code>05-SE-Software Modeling-English.pdf</code>, đặc tả Use Case (Screenplay Descriptions) cần thể hiện rõ ngữ cảnh, các bước tương tác giữa Actor và System (Main flow / Normal) và các tình huống lỗi/ngoại lệ (Alternative / What can go wrong):</p>
+<div class="scroll"><table><thead><tr><th>Use Case Specification</th><th>Nội dung</th></tr></thead><tbody><tr><td>Use Case</td><td>Swap Tokens (Atomic Transaction)</td></tr><tr><td>Brief Descriptions</td><td>Đổi trực tiếp hai loại token trong một giao dịch nguyên tử.</td></tr><tr><td>Actors</td><td>User (Primary), Connected Wallet (Secondary/External System)</td></tr><tr><td>Pre-conditions</td><td><ul>
+<li>User đã đăng nhập vào hệ thống CTS.</li>
+<li>User đã kết nối ví điện tử (như MetaMask, WalletConnect, v.v.) với hệ thống.</li>
+</ul>
+</td></tr><tr><td>Main Flow</td><td><ol>
+<li>User nhấn vào nút <strong>Swap</strong> trên giao diện hệ thống.</li>
+<li>Hệ thống hiển thị màn hình Swap.</li>
+<li>User chọn loại token muốn đổi (<strong>From</strong> token) và nhập số lượng (<strong>amount</strong>) của <strong>From</strong> token cần swap.</li>
+<li>User chọn loại token muốn nhận (<strong>To</strong> token).</li>
+<li>Hệ thống kiểm tra tính hợp lệ của số lượng <strong>From</strong> token: hợp lệ khi số lượng <strong>From</strong> token trong ví ≥ (số lượng cần swap + phí giao dịch ước tính).</li>
+<li>Hệ thống tính toán và hiển thị số lượng ước tính của <strong>To</strong> token dựa trên tỷ lệ giữa <strong>From</strong> token và <strong>To</strong> token.</li>
+<li>Hệ thống hiển thị các thông tin để User cân nhắc trước khi chấp nhận swap:<ul>
+<li><strong>Minimum received:</strong> Giá trị tối thiểu nhận được (giao dịch sẽ bị hoàn tác/revert nếu giá biến động bất lợi lớn trước khi được xác nhận).</li>
+<li><strong>Price impact:</strong> Chênh lệch giữa giá thị trường và giá ước tính do quy mô giao dịch.</li>
+<li><strong>Liquidity Provider Fee:</strong> Phí giao dịch dành cho nhà cung cấp thanh khoản (<strong>0.30%</strong> trên mỗi giao dịch).</li>
+</ul>
+</li>
+<li>User xem xét, chấp nhận số lượng <strong>To</strong> token ước tính và nhấn nút <strong>Swap</strong>.</li>
+<li>Hệ thống tự động chuyển hướng (re-direct) sang ví đang kết nối để User ký xác nhận giao dịch.</li>
+<li>User ký giao dịch trên ví; giao dịch thực thi thành công (atomic transaction).</li>
+<li>Hệ thống hiển thị thông báo giao dịch thành công kèm số dư hiện tại của <strong>From</strong> token và <strong>To</strong> token trong ví.</li>
+</ol>
+</td></tr><tr><td>Alternative / Exception Flows</td><td><ul>
+<li><strong>E1 — Số dư From token không hợp lệ (tại bước 5):</strong> Nếu số dư <strong>From</strong> token trong ví nhỏ hơn tổng (số lượng swap + phí giao dịch ước tính), hệ thống thông báo không đủ số dư và yêu cầu User nhập lại số lượng hoặc chọn token khác.</li>
+<li><strong>E2 — Biến động giá bất lợi lớn (tại bước 10):</strong> Nếu giá thay đổi bất lợi vượt ngưỡng <strong>Minimum received</strong> trước khi giao dịch được xác nhận, giao dịch tự động hoàn tác (revert) và hệ thống thông báo thất bại.</li>
+<li><strong>E3 — User hủy hoặc từ chối ký trên ví (tại bước 9–10):</strong> Giao dịch không được thực hiện, hệ thống quay lại màn hình Swap và thông báo giao dịch đã bị hủy.</li>
+</ul>
+</td></tr><tr><td>Post-conditions</td><td><ul>
+<li>Nếu thành công: Số dư <strong>From</strong> token bị trừ và <strong>To</strong> token được cộng tương ứng trong ví; thông báo kết quả và số dư mới được hiển thị.</li>
+<li>Nếu thất bại/revert: Giao dịch bị hoàn tác nguyên vẹn (atomic), số dư trong ví không thay đổi.</li>
+</ul>
+</td></tr><tr><td>Special Requirements</td><td>From balance ≥ swap amount + estimated fee. Cập nhật cả hai số dư hoặc hoàn tác toàn bộ.</td></tr></tbody></table></div></div></article><article id="e1q5"><p><strong>Question II.3 (2 points)</strong> Based on the description, draw UI screen(s) for the requirement: <em>&quot;A user can use CTS mobile application to swap tokens&quot;</em>.</p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e1q5" aria-label="Đã luyện câu này e1q5">Đã luyện câu này</label></div><div class="answer" hidden><p>Theo slide <code>07-SE-Software Design-English.pdf</code>, thiết kế màn hình cần tổ chức rõ các <strong>Input controls</strong> (<code>ComboBox</code> chọn token, <code>TextBox</code> nhập số lượng, <code>Button</code> Swap), <strong>Output controls</strong> (<code>Label</code>/<code>TextBox</code> hiển thị kết quả ước tính, các thông số phí, <code>MessageBox</code> thông báo kết quả), và áp dụng <strong>Data validation</strong> (kiểm tra hợp lệ số dư).</p>
+<div class="phone"><h3>CTS - Swap Tokens</h3><label>Ví mô phỏng <select id="wallet"><option>MetaMask</option><option>WalletConnect</option></select></label>
+<div class="token">From · <span id="bal1"></span><div class="row"><select id="from" aria-label="From"><option>ETH</option><option>BTC</option><option>USDT</option></select><input type="number" min="0" step="any" inputmode="decimal" aria-label="Số lượng" id="amount" value="1"><button id="max">Max</button></div></div>
+<button id="reverse" aria-label="Đảo chiều token">↑↓</button>
+<div class="token">To · <span id="bal2"></span><div class="row"><select id="to" aria-label="To"><option>ETH</option><option>BTC</option><option>USDT</option></select><output id="est"></output></div>Estimated To token</div>
+<div id="rates"></div><div id="status" role="status"></div><button class="primary" id="swap">Swap</button></div>
+<p class="hint">Mô phỏng offline, không kết nối ví thật. Giả định 1 ETH = 3.000 USDT, 1 BTC = 60.000 USDT. Phí mạng tương đương 1,5 USDT. Phí thanh khoản trừ trong lượng đổi. Tác động giá bằng giá trị lệnh chia cho tổng giá trị lệnh và 1 triệu USDT. Mức nhận tối thiểu bằng 99% ước tính.</p>
+<dialog id="signing"><h2 id="provider"></h2><p id="summary"></p><label><input type="checkbox" id="drop"> Mô phỏng giá giảm dưới Minimum received</label><div class="row"><button id="cancel">Hủy</button><button class="primary" id="sign">Sign Transaction</button></div></dialog><p><em>(Kèm theo có thể vẽ thêm pop-up/màn hình thông báo sau khi ví ký xong: hiển thị trạng thái giao dịch thành công + số dư hiện tại của <code>From</code> token và <code>To</code> token).</em></p>
+</div></article><h2>Part III: Self-assessment (1 point)</h2>
+<article id="e1q6"><p>During the project development of your group, list main contributions of each team member (name, task assigned, effort to complete).<br>What is the most challenging problem that your team encountered during the project development? How did your team solve it? <em>(Write more than 100 words)</em></p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e1q6" aria-label="Đã luyện câu này e1q6">Đã luyện câu này</label></div><div class="answer" hidden><ul>
+<li><strong>Cấu trúc trả lời đạt điểm tối đa:</strong><ol>
+<li><strong>Danh sách đóng góp của từng thành viên:</strong> Kẻ bảng gồm 3 cột đúng yêu cầu đề: <code>Member Name</code> | <code>Task Assigned</code> | <code>Effort to complete (%)</code>.</li>
+<li><strong>Đoạn văn (&gt; 100 từ) trả lời 2 câu hỏi:</strong> Nêu rõ vấn đề khó khăn nhất nhóm gặp phải trong đồ án (ví dụ: thay đổi yêu cầu giữa chừng, bất đồng thiết kế/công nghệ, chậm tiến độ) và cách nhóm đã giải quyết vấn đề đó (áp dụng họp nhóm, phân chia lại WBS, kiểm thử chéo, v.v.).</li>
+</ol>
+</li>
+</ul>
+<div class="scroll"><table><thead><tr><th>Member Name</th><th>Task Assigned</th><th>Effort to complete (%)</th></tr></thead><tbody><tr><td>[Name A]</td><td>Requirements & UI</td><td>30%</td></tr><tr><td>[Name B]</td><td>Implementation</td><td>40%</td></tr><tr><td>[Name C]</td><td>Testing & deployment</td><td>30%</td></tr></tbody></table></div><p>Thay số liệu mẫu bằng đóng góp thật. Viết 110–140 từ bằng tiếng Anh. Mở đầu bằng bối cảnh và khó khăn lớn nhất (25–30 từ), giải thích tác động lên tiến độ (20–25 từ), mô tả cách nhóm họp, phân việc và kiểm thử chéo (45–55 từ), kết thúc bằng kết quả và bài học (20–30 từ).</p></div></article><div id="e1desc"><h2>Mô tả hệ thống: Crypto Trading System</h2>
+<p>Crypto Trading System (CTS) is a system that supports the users to get information about crypto currencies and allows them to exchange/trade (buy, sell, swap) NFT (Non-fungible token) and other tokens. This system can be accessed via mobile app or on its website.</p>
+<p><strong>Guests</strong> can view the current market information. They can search for information of a particular token if they know its symbol.</p>
+<p>To be able to trade on the system, guests need to log in the system if they have already owned an account. Otherwise, the system asks them to create one.</p>
+<p><strong>Users</strong> are those who have logged on the system. They can access information about the market and tokens like guests. In addition, users can buy, sell, and swap tokens, connect a wallet, and view analytic information about trading. The system also supports them to view statistics about tokens that they owned. Before trading, users need to connect a wallet such as MetaMask, WalletConnect, etc.</p>
+<p><strong>Admins</strong> can verify KYC (Know Your Client – a process of identifying and verifying the client&#39;s identity when opening an account), manage users, view statistics about users and their owned tokens.</p>
+<p>To start a swap, a user clicks on the Swap button. A swap screen will display for the user to carry out the swap process. Firstly, the user chooses a token to swap, namely, <strong>From</strong> token, and enters the amount of selected token to swap. Next, he/she selects the token they want to swap to, namely, <strong>To</strong> token. The system then checks the validity of the amount of <strong>From</strong> token (it is valid if the amount of <strong>From</strong> token in the wallet is greater than or equal to the sum of the amount to swap and the estimated transaction fee). The estimated amount of the <strong>To</strong> token will display on the screen based on the ratio between <strong>From</strong> token and <strong>To</strong> token. The screen also displays the following information for the user to consider before accepting the swap:</p>
+<ul>
+<li><p><strong>Minimum received:</strong> The estimated value may change during the swap process. Therefore, the screen also displays information about the minimum value received (This means that the transaction will revert if there is a large, unfavorable price movement before it is confirmed).</p>
+</li>
+<li><p><strong>Price impact:</strong> The difference between the market price and estimated price due to trade size.</p>
+</li>
+<li><p><strong>Liquidity Provider Fee:</strong> This is a portion of each trade (0.30%) goes to liquidity providers as a protocol incentive.</p>
+</li>
+</ul>
+<p>If the user accepts the estimated amount of <strong>To</strong> token, then he/she clicks on the <strong>Swap</strong> button. The system will re-direct automatically to the connected wallet for the user to sign the transaction. If the transaction is successful, then the system will display a message about the transaction and the current amount of <strong>From</strong> token and <strong>To</strong> token in the wallet.</p>
+<a class="quick" href="#e1q3">↑ Quay lại phần thực hành</a></div></section><section id="e2"><h1>ĐỀ 2: HỌC KỲ I – NĂM HỌC 2024-2025 (TIẾNG VIỆT)</h1><p><strong>Tên học phần:</strong> Nhập môn công nghệ phần mềm — <strong>Mã HP:</strong> CSC13002<br><strong>Thời gian làm bài:</strong> 90 phút — <strong>Ngày thi:</strong> 08/01/2025<br><strong>Ghi chú:</strong> Sinh viên [X không được phép] sử dụng tài liệu khi làm bài.</p>
+<div class="row controls"><a href="#e2desc">Đọc mô tả hệ thống ↓</a><button class="all">Hiện tất cả đáp án</button></div><h2>PHẦN I: LÝ THUYẾT (3 điểm)</h2>
+<article id="e2q1"><p><strong>Câu I.1 (1 điểm):</strong></p>
+<p>a) Hãy liệt kê các <strong>công việc</strong> mà trưởng dự án (Project Manager) phải thực hiện trong quá trình phát triển phần mềm.</p>
+<p>b) Hãy liệt kê các <strong>thành phẩm (artifact)</strong> được tạo ra bởi trưởng dự án trong quá trình phát triển phần mềm.</p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e2q1" aria-label="Đã luyện câu này e2q1">Đã luyện câu này</label></div><div class="answer" hidden><ul>
+<li><strong>a) Các công việc của Project Manager (PM) gồm 4 nhóm hoạt động chính:</strong><ol>
+<li><strong>Initiation (Khởi tạo):</strong> Nghiên cứu và khảo sát sơ bộ (<code>Preliminary study and survey</code>), nghiên cứu tính khả thi (<code>Feasibility study</code>), xác định phạm vi (<code>Scope identification</code>), phác thảo thời gian và ngân sách (<code>Time &amp; budget draft</code>).</li>
+<li><strong>Planning (Lập kế hoạch):</strong> Chia nhỏ công việc (<code>WBS</code>), lập lịch biểu công việc theo kế hoạch 3-W (<code>WHO, WHEN, WHAT</code>), lập kế hoạch rủi ro (<code>Risk Plan</code>: nhận diện rủi ro, phân tích xác suất, phạm vi ảnh hưởng và hướng xử lý), thiết lập không gian làm việc (<code>Workspace</code> cho tài liệu, mã nguồn, VCS, kênh giao tiếp) và quy tắc làm việc (<code>Working rules</code>).</li>
+<li><strong>Executing (Thực thi):</strong> Triển khai theo kế hoạch tổng thể (<code>Follow the master plan</code>) và phân công kế hoạch hàng tuần (<code>Weekly plan</code>: công việc chi tiết, người thực hiện, kết quả mong đợi).</li>
+<li><strong>Tracking (Theo dõi &amp; Kiểm soát):</strong> Đảm bảo bám sát kế hoạch 3-W (<code>WHERE are we?, WHAT difficulties?, WHY have problems?</code>), quản lý thay đổi (<code>Change Management</code>: theo dõi thay đổi, đánh giá phạm vi ảnh hưởng, giữ vững 3 yếu tố dự án Scope–Time–Budget, dự phòng thời gian/buffer cho các tác vụ quan trọng).</li>
+</ol>
+</li>
+<li><strong>b) Các thành phẩm (artifacts) do PM tạo ra:</strong><ul>
+<li>Giai đoạn Initiation: <strong>Feasibility Report</strong>, <strong>Project Proposal</strong> (mô tả vấn đề, giải pháp phần mềm/phần cứng/nghiệp vụ, các mốc dự án, nhân sự &amp; ngân sách).</li>
+<li>Giai đoạn Planning: <strong>Work Breakdown Structure (WBS)</strong>, <strong>Gantt Chart / Work Schedule (3-W plan)</strong>, <strong>Risk Plan</strong>.</li>
+<li>Giai đoạn Executing: <strong>Weekly plan</strong>.</li>
+<li>Giai đoạn Tracking: <strong>Weekly / Biweekly reports</strong> (báo cáo tiến độ tuần/hai tuần), <strong>Time sheet</strong>.</li>
+</ul>
+</li>
+</ul>
+</div></article><article id="e2q2"><p><strong>Câu I.2 (2 điểm):</strong></p>
+<p>a) Các yêu cầu <strong>phi chức năng</strong> ảnh hưởng như thế nào đến việc thiết kế kiến trúc (software architecture) của một phần mềm? Nêu ít nhất <strong>02 ví dụ</strong> thể hiện sự ảnh hưởng này.</p>
+<p>b) Trình bày các đặc điểm &amp; ưu khuyết điểm của kiến trúc phân tầng (Layered Architecture). Nêu ít nhất <strong>02 tình huống</strong> nên áp dụng kiến trúc phân tầng vào việc phát triển phần mềm.</p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e2q2" aria-label="Đã luyện câu này e2q2">Đã luyện câu này</label></div><div class="answer" hidden><ul>
+<li><strong>a) Ảnh hưởng của yêu cầu phi chức năng (NFR) đến thiết kế kiến trúc &amp; 02 ví dụ:</strong><ul>
+<li><strong>Ảnh hưởng:</strong> Yêu cầu phi chức năng là các ràng buộc về chất lượng, nghiệp vụ và môi trường (<code>performance</code>, <code>availability</code>, <code>scalability</code>, <code>security</code>, <code>fault-tolerance</code>, <code>interoperability</code>, <code>portability</code>...). Trong khi đó, kiến trúc phần mềm quyết định trực tiếp đến hiệu quả hệ thống (<strong>Software efficiency:</strong> <code>Performance</code>, <code>Reliability</code>, <code>Security</code>, <code>Fault-tolerance</code>) và chi phí (<strong>Software cost:</strong> <code>Deployment</code>, <code>Operation</code>, <code>Maintenance</code>, <code>Software implementation</code>). Ngoài ra, việc phân chia các hệ thống con (<strong>Feature-wise breakdown</strong>) cũng dựa trên các tiêu chí như bảo mật người dùng (<code>User security</code>), thư viện dùng chung (<code>Shared libraries</code>) và hiệu năng (<code>performance</code>).</li>
+<li><strong>02 ví dụ minh họa:</strong><ol>
+<li><em>Ví dụ về Security (Bảo mật):</em> Khi hệ thống có yêu cầu phân quyền và bảo mật theo từng nhóm người dùng khác nhau, kiến trúc sẽ tách thành các sub-systems riêng biệt theo vai trò (như ví dụ <code>Library System</code> trong slide chia thành <code>Librarian</code>, <code>Guest</code>, <code>Reader</code> cùng truy cập <code>DB</code>).</li>
+<li><em>Ví dụ về Performance / Maintenance (Hiệu năng / Bảo trì):</em> Nếu ưu tiên hiệu năng đơn giản trên một máy đơn, ta chọn kiến trúc <code>Monolithic</code>; ngược lại, nếu ưu tiên khả năng chia sẻ dữ liệu đồng bộ, cô lập lỗi (<code>Bugs isolated</code>) và dễ bảo trì (<code>Maintenance</code>) cho nhiều người dùng, ta chọn kiến trúc phân tán <code>Client-Server</code> hoặc <code>3-Tiers</code>.</li>
+</ol>
+</li>
+</ul>
+</li>
+<li><strong>b) Kiến trúc phân tầng (Layered Architecture / 3-Tiers &amp; Multi-tier trong slide):</strong><ul>
+<li><strong>Đặc điểm:</strong> Phân chia cấp độ xử lý (<code>Distribute level of process</code>) thành các tầng tách biệt. Trong mô hình <strong>3-Tiers</strong>, hệ thống gồm 3 sub-systems: <strong>Presentation layer</strong> (UI, Thin-Client), <strong>Business layer</strong> (Application server, các thư viện xử lý nghiệp vụ), <strong>Data layer</strong> (Data server, dịch vụ dữ liệu). Luồng xử lý đi tuần tự từ <code>Client -&gt; Business Layer -&gt; Data Layer</code>. Mô hình <strong>Multi-tier</strong> có thể mở rộng thành nhiều tầng Business layer.</li>
+<li><strong>Ưu điểm:</strong> Chia sẻ và đồng bộ dữ liệu (<code>Data sharing &amp; synchronization</code>), luồng xử lý rõ ràng, cô lập lỗi tốt (<code>Bugs isolated</code>), dễ bảo trì (<code>Maintenance</code>), tách biệt tiến trình trên server (<code>Separated server process</code>).</li>
+<li><strong>Khuyết điểm:</strong> Chi phí triển khai cao (<code>Deployment cost</code>) và có thể giảm hiệu năng (<code>Performance</code>) do giao tiếp qua nhiều tầng/mạng so với Monolithic.</li>
+<li><strong>02 tình huống nên áp dụng:</strong><ol>
+<li>Các ứng dụng web phức tạp (<code>Use in complex web applications</code>) cần nhiều tầng xử lý nghiệp vụ.</li>
+<li>Các hệ thống có nhiều người dùng (Client) cùng truy cập, cần đồng bộ dữ liệu tập trung, bảo mật và dễ nâng cấp/bảo trì độc lập từng tầng.</li>
+</ol>
+</li>
+</ul>
+</li>
+</ul>
+</div></article><h2>PHẦN II: THỰC HÀNH (6 điểm)</h2>
+<p><em>(Xem mô tả ứng dụng hỗ trợ tổ chức &amp; khám phá tri thức ở trang sau)</em></p>
+<a class="quick" href="#e2desc">Mô tả hệ thống ↓</a><article id="e2q3"><p><strong>Câu II.1 (1.5 điểm):</strong> Lập kế hoạch <strong>nhân sự, thời gian, chi phí</strong> để hoàn thành ứng dụng hỗ trợ tổ chức &amp; khám phá tri thức theo mô tả.</p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e2q3" aria-label="Đã luyện câu này e2q3">Đã luyện câu này</label></div><div class="answer" hidden><p>Theo slide <code>03-SE-Project Management.pdf</code>, kế hoạch cần thể hiện rõ <strong>Project roles</strong>, <strong>WBS</strong> theo các giai đoạn quy trình, <strong>Work Schedule (3-W: WHO, WHEN, WHAT)</strong> và <strong>Effort &amp; cost estimations</strong>. <em>(Lưu ý: Đề bài không cho sẵn đơn giá lương hay tổng thời gian cố định, nên các con số dưới đây là <strong>giả định minh họa</strong> theo quy mô đồ án nhóm 4–5 sinh viên trong 10 tuần).</em></p>
+<div class="scroll"><table><thead><tr><th>Project roles</th><th>Phân công nhóm 5 người</th></tr></thead><tbody><tr><td>A · Project Manager</td><td>Quản lý tiến độ, rủi ro và báo cáo tuần.</td></tr><tr><td>B · BA kiêm Tester / Quality Manager</td><td>Thu thập, đặc tả Use Case, kiểm nghiệm yêu cầu. Kiểm thử tích hợp và hệ thống.</td></tr><tr><td>C · Architect / Designer</td><td>Thiết kế kiến trúc 3 tầng, giao diện Web và CSDL.</td></tr><tr><td>D, E · Developers</td><td>D làm Frontend. E làm Backend, CSDL, Google LLM và tích hợp mạng xã hội.</td></tr></tbody></table></div><div class="scroll"><table><thead><tr><th>When</th><th>Who</th><th>WBS</th><th>What</th></tr></thead><tbody><tr><td>Tuần 1–2</td><td>A, B</td><td>Initiation & Requirements · Khảo sát, nghiên cứu khả thi, xác định phạm vi</td><td>Feasibility Report, Project Proposal, SRS và Use Case</td></tr><tr><td>Tuần 3–4</td><td>C</td><td>Architecture & Design · 3-Tiers, UI Web, CSDL, API Google LLM</td><td>Tài liệu thiết kế</td></tr><tr><td>Tuần 5–8</td><td>D, E</td><td>Implementation · Web, tài khoản, sổ tay, mời thành viên, thống kê, LLM, chat, phản hồi, mạng xã hội</td><td>Mã nguồn và CSDL hoàn chỉnh</td></tr><tr><td>Tuần 9–10</td><td>B, D, E, A</td><td>Testing & Deployment · Tích hợp, kiểm thử hệ thống, sửa lỗi, triển khai Web</td><td>Ứng dụng ổn định và báo cáo tổng kết</td></tr></tbody></table></div><div class="scroll"><table><thead><tr><th>Chi phí giả định</th><th>Cách tính</th><th>VNĐ</th></tr></thead><tbody><tr><td>Nhân công</td><td>5 người × 15 giờ/tuần × 10 tuần × 50.000 đồng/giờ</td><td>37.500.000</td></tr><tr><td>Hạ tầng</td><td>Web/Application Server, DB Server, tên miền và SSL</td><td>1.500.000</td></tr><tr><td>Google LLM API</td><td>Ước tính theo lượng token tóm tắt và hỏi đáp</td><td>1.000.000</td></tr><tr><td>Dự phòng</td><td>10% × 40.000.000 cho thay đổi yêu cầu và rủi ro tích hợp</td><td>4.000.000</td></tr><tr><td>Tổng</td><td>750 giờ công trong 10 tuần</td><td>44.000.000</td></tr></tbody></table></div></div></article><article id="e2q4"><p><strong>Câu II.2 (2.5 điểm):</strong></p>
+<p>a) Vẽ sơ đồ Use case cho ứng dụng.</p>
+<p>b) Viết đặc tả Use case <em>&quot;Tạo sổ tay điện tử&quot;</em> của ứng dụng hỗ trợ tổ chức &amp; khám phá tri thức.</p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e2q4" aria-label="Đã luyện câu này e2q4">Đã luyện câu này</label></div><div class="answer" hidden><figure><figcaption>Use Case Diagram · Ứng dụng hỗ trợ tổ chức và khám phá tri thức</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="Use Case Diagram · Ứng dụng hỗ trợ tổ chức và khám phá tri thức" viewBox="0 0 880 1057"><rect class="boundary" x="198" y="5" width="495" height="1045"/><text x="433" y="34" class="bold">Ứng dụng hỗ trợ tổ chức và khám phá tri thức</text><circle cx="115" cy="297" r="10"/><path class="" d="M115 307v26m-19-14h38m-19 14-16 20m16-20 16 20"/><text x="115" y="375" class="bold">User</text><path class="" d="M134 319L223 75"/><ellipse cx="395" cy="75" rx="172" ry="24"/><text x="395" y="80" class="">Tạo tài khoản</text><path class="" d="M134 319L223 137"/><ellipse cx="395" cy="137" rx="172" ry="24"/><text x="395" y="142" class="">Đăng nhập</text><path class="" d="M134 319L223 199"/><ellipse cx="395" cy="199" rx="172" ry="24"/><text x="395" y="204" class="">Tạo mới sổ tay điện tử</text><path class="" d="M134 319L223 261"/><ellipse cx="395" cy="261" rx="172" ry="24"/><text x="395" y="266" class="">Truy cập sổ tay</text><path class="" d="M134 319L223 323"/><ellipse cx="395" cy="323" rx="172" ry="24"/><text x="395" y="328" class="">Hỏi đáp / Tìm kiếm câu trả lời</text><path class="" d="M134 319L223 385"/><ellipse cx="395" cy="385" rx="172" ry="24"/><text x="395" y="390" class="">Đánh giá phản hồi</text><path class="" d="M134 319L223 447"/><ellipse cx="395" cy="447" rx="172" ry="24"/><text x="395" y="452" class="">Lưu trữ phản hồi</text><path class="" d="M134 319L223 509"/><ellipse cx="395" cy="509" rx="172" ry="24"/><text x="395" y="514" class="">Loại bỏ phản hồi đã lưu</text><path class="" d="M134 319L223 571"/><ellipse cx="395" cy="571" rx="172" ry="24"/><text x="395" y="576" class="">Chia sẻ phản hồi đã lưu qua MXH</text><circle cx="115" cy="693" r="10"/><path class="" d="M115 703v26m-19-14h38m-19 14-16 20m16-20 16 20"/><text x="115" y="771" class="bold">Chủ nhân sổ tay</text><path class="" d="M134 715L223 633"/><ellipse cx="395" cy="633" rx="172" ry="24"/><text x="395" y="638" class="">Mời bạn bè tham gia</text><path class="" d="M134 715L223 695"/><ellipse cx="395" cy="695" rx="172" ry="24"/><text x="395" y="700" class="">Loại bỏ nguồn không phù hợp</text><path class="" d="M134 715L223 757"/><ellipse cx="395" cy="757" rx="172" ry="24"/><text x="395" y="762" class="">Loại bỏ thành viên</text><path class="" d="M134 715L223 819"/><ellipse cx="395" cy="819" rx="172" ry="24"/><text x="395" y="824" class="">Thống kê đóng góp và khai thác</text><circle cx="115" cy="924" r="10"/><path class="" d="M115 934v26m-19-14h38m-19 14-16 20m16-20 16 20"/><text x="115" y="1002" class="bold">Người được mời</text><path class="" d="M134 946L223 881"/><ellipse cx="395" cy="881" rx="172" ry="24"/><text x="395" y="886" class="">Xác nhận lời mời trong 3 ngày</text><path class="" d="M134 946L223 943"/><ellipse cx="395" cy="943" rx="172" ry="24"/><text x="395" y="948" class="">Bổ sung nguồn tri thức</text><path class="" d="M134 946L223 1005"/><ellipse cx="395" cy="1005" rx="172" ry="24"/><text x="395" y="1010" class="">Rời khỏi sổ tay</text><path class="inherit" d="M115 683V386"/><path class="inherit" d="M96 946H22V319H94"/><circle cx="783" cy="235" r="10"/><path class="" d="M783 245v26m-19-14h38m-19 14-16 20m16-20 16 20"/><text x="783" y="313" class="bold">Hệ thống LLM</text><text x="783" y="333" class="bold">của Google</text><circle cx="783" cy="550" r="10"/><path class="" d="M783 560v26m-19-14h38m-19 14-16 20m16-20 16 20"/><text x="783" y="628" class="bold">Mạng xã hội</text><path class="" d="M567 571L764 572"/><path class="" d="M567 199L764 257"/><path class="" d="M567 323L764 257"/><path class="" d="M567 943H624V346L764 266"/></svg></div></figure><p><strong>a) Sơ đồ Use Case (trích xuất đầy đủ nghiệp vụ từ mô tả):</strong></p>
+<ul>
+<li><strong>Actors:</strong><ul>
+<li><strong>Người dùng (User):</strong> <code>Tạo tài khoản</code>, <code>Đăng nhập</code>, <code>Tạo mới sổ tay điện tử</code>, <code>Truy cập sổ tay</code>, <code>Hỏi đáp / Tìm kiếm câu trả lời</code>, <code>Đánh giá phản hồi</code>, <code>Lưu trữ phản hồi</code>, <code>Loại bỏ phản hồi đã lưu</code>, <code>Chia sẻ phản hồi qua mạng xã hội</code>.</li>
+<li><strong>Chủ nhân sổ tay (Notebook Owner)</strong> <em>(kế thừa từ User)</em>: <code>Mời bạn bè tham gia sổ tay</code>, <code>Loại bỏ nguồn tri thức không phù hợp</code>, <code>Loại bỏ thành viên khỏi sổ tay</code>, <code>Xem thống kê đóng góp &amp; khai thác thông tin</code>.</li>
+<li><strong>Người được mời (Invited Member)</strong> <em>(kế thừa từ User)</em>: <code>Xác nhận lời mời</code> (trong hạn 3 ngày), <code>Bổ sung thêm nguồn tri thức</code>, <code>Rời khỏi sổ tay</code>.</li>
+<li><strong>Hệ thống LLM của Google</strong> <em>(External System Actor)</em>: Tham gia <code>Tạo mới sổ tay điện tử</code> / <code>Bổ sung nguồn tri thức</code> (tóm tắt nhanh) và <code>Hỏi đáp / Tìm kiếm câu trả lời</code>.</li>
+<li><strong>Mạng xã hội</strong> <em>(External System Actor, tùy chọn)</em>: Tham gia <code>Chia sẻ phản hồi qua mạng xã hội</code>.</li>
+</ul>
+</li>
+</ul>
+<p><strong>b) Đặc tả Use Case: &quot;Tạo sổ tay điện tử&quot;</strong></p>
+<div class="scroll"><table><thead><tr><th>Use Case Specification</th><th>Nội dung</th></tr></thead><tbody><tr><td>Use Case</td><td>Tạo mới sổ tay điện tử</td></tr><tr><td>Brief Descriptions</td><td>Tạo sổ tay từ nguồn người dùng cung cấp và lưu bản tóm tắt tự động.</td></tr><tr><td>Actors</td><td>Người dùng (Primary), Hệ thống LLM của Google (Secondary)</td></tr><tr><td>Pre-conditions</td><td>Người dùng đã có tài khoản và đã đăng nhập thành công vào ứng dụng.</td></tr><tr><td>Main Flow</td><td><ol>
+<li>Người dùng chọn chức năng <strong>tạo mới một sổ tay điện tử (notebook)</strong>.</li>
+<li>Hệ thống hiển thị biểu mẫu yêu cầu nhập thông tin sổ tay.</li>
+<li>Người dùng cung cấp <strong>tên gọi</strong> cho sổ tay.</li>
+<li>Người dùng lần lượt cung cấp các <strong>nguồn tri thức</strong> hoặc <strong>tài liệu</strong> cần thiết vào sổ tay từ các loại được hỗ trợ: <strong>địa chỉ web</strong>, <strong>địa chỉ video YouTube</strong>, tập tin <strong>pdf / doc</strong> từ máy tính cá nhân, hoặc một <strong>đoạn văn bản</strong> chứa tri thức.</li>
+<li>Người dùng xác nhận hoàn tất quá trình cung cấp nguồn tri thức.</li>
+<li>Ứng dụng tự động <strong>kết nối hệ thống LLM của Google</strong> để thực hiện <strong>tóm tắt nhanh</strong> nội dung của các nguồn tri thức.</li>
+<li>Hệ thống <strong>lưu trữ lại nội dung tóm tắt</strong> cùng các nguồn tri thức vào sổ tay điện tử vừa tạo và hiển thị giao diện sổ tay cho người dùng.</li>
+</ol>
+</td></tr><tr><td>Alternative / Exception Flows</td><td><ul>
+<li><strong>E1 — Thiếu tên sổ tay hoặc nguồn tri thức không hợp lệ (bước 3–4):</strong> Hệ thống thông báo lỗi (tên trống, URL không hợp lệ, định dạng file không phải pdf/doc) và yêu cầu nhập/chọn lại.</li>
+<li><strong>E2 — Lỗi kết nối hệ thống LLM của Google (bước 6):</strong> Nếu không thể kết nối hoặc quá thời gian chờ LLM, hệ thống thông báo lỗi tóm tắt và cho phép thử lại.</li>
+<li><strong>E3 — Người dùng hủy bỏ:</strong> Người dùng chọn hủy quá trình tạo, hệ thống không lưu sổ tay mới.</li>
+</ul>
+</td></tr><tr><td>Post-conditions</td><td>Sổ tay điện tử mới cùng danh sách nguồn tri thức và bản tóm tắt tương ứng được lưu trữ thành công trong cơ sở dữ liệu.</td></tr><tr><td>Special Requirements</td><td>Ứng dụng Web có giao diện trực quan, hỗ trợ nhiều loại nguồn và tích hợp hệ thống LLM của Google.</td></tr></tbody></table></div></div></article><article id="e2q5"><p><strong>Câu II.3 (2 điểm):</strong></p>
+<p>a) Đề xuất &amp; vẽ sơ đồ kiến trúc phần mềm phù hợp cho ứng dụng hỗ trợ tổ chức &amp; khám phá tri thức.</p>
+<p>b) Nêu ít nhất <strong>02 lý do</strong> nhằm giải thích việc lựa chọn kiến trúc nêu trên.</p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e2q5" aria-label="Đã luyện câu này e2q5">Đã luyện câu này</label></div><div class="answer" hidden><ul>
+<li><strong>a) Đề xuất &amp; vẽ sơ đồ kiến trúc:</strong><br>Đề xuất <strong>Kiến trúc 3 tầng (3-Tiers Architecture)</strong> kết hợp <strong>Web Services</strong> (theo slide <code>06-SE-Software Architecture-English.pdf</code>):</li>
+</ul>
+<figure><figcaption>3-Tiers + Web Services · Ứng dụng sổ tay</figcaption><div class="scroll"><svg class="diagram" role="img" aria-label="3-Tiers + Web Services · Ứng dụng sổ tay" viewBox="0 0 880 545"><rect x="50" y="10" width="780" height="82" rx="9"/><text x="440" y="44.5" class="bold">Presentation layer · Thin-Client</text><text x="440" y="67.5" class="">Web UI · Đăng nhập, quản lý sổ tay, chat, mời thành viên, thống kê</text><path class="arr" d="M440 92L440 129"/><rect x="50" y="132" width="780" height="188" rx="9"/><text x="440" y="173.5" class="bold">Business layer · Application Server</text><text x="440" y="196.5" class="">Auth &amp; Permission · User, Owner, Member</text><text x="440" y="219.5" class="">Notebook &amp; Knowledge Source · Web, YouTube, PDF, DOC, văn bản</text><text x="440" y="242.5" class="">Q&amp;A &amp; Feedback · Hỏi đáp, đánh giá, lưu, xóa và chia sẻ</text><text x="440" y="265.5" class="">Collaboration &amp; Invitation · Thành viên, lời mời trong 3 ngày</text><text x="440" y="288.5" class="">Statistics · Đóng góp và khai thác</text><path class="arr" d="M240 320L240 386"/><path class="arr" d="M640 320L640 386"/><text x="342" y="359" class="">API qua Internet</text><rect x="50" y="390" width="380" height="140" rx="9"/><text x="240" y="442" class="bold">External Web Services</text><text x="240" y="465" class="">Google LLM · Tóm tắt, hỏi đáp</text><text x="240" y="488" class="">Mạng xã hội · Chia sẻ phản hồi</text><rect x="450" y="390" width="380" height="140" rx="9"/><text x="640" y="430.5" class="bold">Data layer · DB Server</text><text x="640" y="453.5" class="">Tài khoản, thành viên, lời mời</text><text x="640" y="476.5" class="">Sổ tay, nguồn, tóm tắt, phản hồi</text><text x="640" y="499.5" class="">Nhật ký thống kê</text></svg></div></figure><ul>
+<li><strong>b) Ít nhất 02 lý do lựa chọn kiến trúc nêu trên (bám sát slide):</strong><ol>
+<li><strong>Chia sẻ và đồng bộ dữ liệu tập trung (<code>Data sharing &amp; synchronization</code>):</strong> Ứng dụng hoạt động trên nền tảng Web và hỗ trợ nhiều người dùng cùng tổ chức, đóng góp tài liệu, hỏi đáp và xem thống kê trên cùng một sổ tay điện tử. Việc tập trung dữ liệu ở <code>Data Layer</code> và xử lý ở <code>Business Layer</code> giúp mọi thay đổi (thêm nguồn tri thức, loại bỏ thành viên, hết hạn 3 ngày) được đồng bộ tức thì.</li>
+<li><strong>Tách biệt tầng xử lý, dễ bảo trì và cô lập lỗi (<code>Separated server process</code>, <code>Bugs isolated</code>, <code>Maintenance</code>):</strong> Kiến trúc <code>3-Tiers</code> rất phù hợp cho các ứng dụng Web phức tạp (<code>Use in complex web applications</code>). Giao diện Web (<code>Thin-Client</code>) chỉ lo hiển thị, tách rời khỏi logic nghiệp vụ và CSDL, giúp nhóm dễ phân công phát triển song song, cô lập lỗi và bảo trì từng tầng độc lập.</li>
+<li><strong>Tích hợp linh hoạt dịch vụ bên ngoài qua <code>Web Service</code>:</strong> Hệ thống cần kết nối với <strong>hệ thống LLM của Google</strong> (để tóm tắt nhanh và tạo phản hồi hỏi đáp) và <strong>Mạng xã hội</strong> (để chia sẻ phản hồi). Việc đặt các kết nối này ở <code>Business Layer</code> dưới dạng <code>Web Service</code> qua Internet giúp dễ dàng mở rộng hoặc thay thế dịch vụ mà không ảnh hưởng đến giao diện người dùng hay cấu trúc CSDL.</li>
+</ol>
+</li>
+</ul>
+</div></article><h2>PHẦN III: TỰ ĐÁNH GIÁ (1 điểm)</h2>
+<article id="e2q6"><p>a) Trong quá trình thực hiện đồ án môn học, khó khăn lớn nhất mà nhóm bạn gặp phải là gì?<br>b) Giả sử bạn là trưởng nhóm, bạn sẽ giải quyết những khó khăn nêu trên như thế nào?</p>
+<div class="row controls"><button class="toggle" aria-expanded="false">Hiện đáp án</button><label class="check"><input type="checkbox" data-save="e2q6" aria-label="Đã luyện câu này e2q6">Đã luyện câu này</label></div><div class="answer" hidden><ul>
+<li><strong>Câu a) Khó khăn lớn nhất:</strong> Nêu 1 khó khăn thực tế và cụ thể của nhóm trong đồ án (ví dụ: <em>thay đổi yêu cầu giữa chừng làm ảnh hưởng tiến độ</em>, <em>khó khăn khi làm quen công nghệ mới</em>, hoặc <em>phân chia công việc/giao tiếp giữa các thành viên chưa đồng bộ</em>).</li>
+<li><strong>Câu b) Giải pháp trên vai trò Trưởng nhóm (gắn với slide <code>03-SE-Project Management.pdf</code>):</strong><ul>
+<li>Nếu do <strong>thay đổi yêu cầu:</strong> Áp dụng quy trình <strong>Change Management</strong> (đánh giá phạm vi ảnh hưởng đến <code>Scope–Time–Budget</code>, giữ các <code>buffer</code> cho tác vụ quan trọng) và tăng cường kiểm nghiệm yêu cầu ngay từ đầu.</li>
+<li>Nếu do <strong>khó khăn công nghệ:</strong> Tổ chức huấn luyện công nghệ trước (<code>Risk Plan</code>) và chia nhỏ đầu việc theo <code>Weekly plan</code> để hỗ trợ lẫn nhau.</li>
+<li>Nếu do <strong>tiến độ / phối hợp:</strong> Thiết lập rõ <strong>Working rules</strong> (họp định kỳ, xử lý xung đột), sử dụng <strong>Tracking 3-W</strong> (<code>WHERE are we?, WHAT difficulties?, WHY have problems?</code>) và báo cáo tuần (<code>Weekly reports</code>) để kịp thời điều chỉnh nhân sự.</li>
+</ul>
+</li>
+</ul>
+</div></article><div id="e2desc"><h2>Mô tả hệ thống: Ứng dụng hỗ trợ tổ chức &amp; khám phá tri thức</h2>
+<p>Trong thời đại công nghệ phát triển vượt bậc, các hệ thống chatbot dựa trên mô hình ngôn ngữ lớn (LLM) đang ngày càng khẳng định vai trò quan trọng trong việc hỗ trợ con người xử lý và khám phá thông tin. Đối với sinh viên, vốn là nhóm đối tượng luôn cần tiếp cận tri thức một cách nhanh chóng và chính xác, việc sử dụng các hệ thống chatbot đã trở thành nhu cầu thiết yếu để nâng cao hiệu quả học tập, mở rộng kiến thức và giải quyết các vấn đề học thuật một cách toàn diện. Là trưởng nhóm phát triển ứng dụng hỗ trợ khám phá tri thức, bạn cần xây dựng 01 ứng dụng hoạt động trên nền tảng <strong>Web</strong>, cho phép người dùng <strong>quản lý nguồn tri thức</strong>, các tài liệu liên quan dưới dạng một <strong>sổ tay điện tử (notebook)</strong> và thực hiện <strong>truy vấn thông tin</strong> trên sổ tay này một cách trực quan và hiệu quả. Người dùng cũng có thể mời bạn bè tham gia <strong>đóng góp</strong> vào các nguồn tài liệu và truy vấn thông tin từ sổ tay điện tử của mình.</p>
+<p>Để bắt đầu sử dụng, người dùng cần <strong>tạo một tài khoản</strong>, thực hiện <strong>đăng nhập</strong> vào ứng dụng và thực hiện <strong>tạo mới một sổ tay điện tử (notebook)</strong>. Đầu tiên, người dùng phải cung cấp <strong>tên gọi</strong> cho sổ tay này. Sau đó, người dùng lần lượt cung cấp các <strong>nguồn tri thức</strong> hoặc các <strong>tài liệu</strong> cần thiết vào sổ tay. Ứng dụng cho phép người dùng sử dụng các nguồn tri thức từ mạng Internet như <strong>địa chỉ web</strong>, <strong>địa chỉ video YouTube</strong>; các dạng tài liệu phổ biến như <strong>pdf, doc từ máy tính của người dùng</strong>; hoặc một <strong>đoạn văn bản</strong> chứa tri thức. Sau khi người dùng hoàn tất quá trình cung cấp nguồn tri thức, ứng dụng tự động <strong>kết nối hệ thống LLM của Google</strong> để thực hiện <strong>tóm tắt nhanh</strong> nội dung của các nguồn tri thức và <strong>lưu trữ lại</strong> nội dung tóm tắt vào sổ tay.</p>
+<p>Người dùng có thể truy cập vào từng sổ tay để thực hiện <strong>hỏi đáp, tìm kiếm các câu trả lời</strong> cho những vấn đề mà bản thân quan tâm liên quan đến các nguồn tri thức mà sổ tay đang có thông qua một giao diện chat đơn giản. Đối với mỗi câu hỏi của người dùng, ứng dụng sẽ tra cứu thông tin liên quan trong các nguồn tri thức và tạo ra phản hồi phù hợp. Người dùng cũng có thể thực hiện <strong>đánh giá</strong> các phản hồi này hoặc <strong>lưu trữ lại</strong> các phản hồi để sử dụng lại về sau. Đối với những phản hồi đã được lưu lại, người dùng có thể <strong>loại bỏ</strong> hoặc <strong>chia sẻ với bạn bè mình thông qua mạng xã hội</strong>.</p>
+<p>Ứng dụng cũng hỗ trợ người dùng <strong>mời bạn bè mình</strong> cùng tham gia quá trình tổ chức và khám phá tri thức. Những người dùng được mời sẽ nhận được yêu cầu xác nhận trong thời hạn <strong>3 ngày</strong> để có thể tham gia tổ chức và khám phá tri thức trong sổ tay điện tử. Sau khi xác nhận, người được mời có thể <strong>bổ sung thêm nguồn tri thức</strong>, <strong>thực hiện hỏi đáp</strong>, và <strong>đánh giá, lưu trữ</strong> các phản hồi của ứng dụng. Người được mời cũng có thể lựa chọn <strong>rời khỏi sổ tay</strong> để ngừng tham gia tổ chức &amp; khám phá tri thức bất kỳ lúc nào.</p>
+<p>Chủ nhân của sổ tay cũng có thể <strong>loại bỏ các nguồn tri thức không phù hợp</strong>, <strong>loại bỏ các thành viên ra khỏi sổ tay</strong>, đồng thời xem <strong>thống kê</strong> về việc <strong>đóng góp</strong> cũng như <strong>khai thác</strong> thông tin của các thành viên trong sổ tay điện tử của mình.</p>
+<a class="quick" href="#e2q3">↑ Quay lại phần thực hành</a></div></section>
+<section id="cards"><div class="row"><h1>Flashcards</h1><button id="shuffle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h3c5 0 7 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-3m4-6q2-3 4-3h3m-3-3 3 3-3 3"/></svg>Trộn thẻ</button></div>
+<div id="card" tabindex="0" role="button" aria-live="polite"></div><div class="row controls"><button id="prev">← Trước</button><button class="primary" id="flip">Lật thẻ</button><button id="next">Sau →</button></div>
+<p class="hint">Nhấn Space để lật thẻ. Dùng ← và → để chuyển thẻ.</p><div id="deck"><div data-card="0"><b>Software gồm những gì?</b> ProgramS + Data + Documents. · Chương 1</div><div data-card="1"><b>Scalability và Extensibility khác nhau thế nào?</b> Scalability thuộc Reliability của người dùng. Extensibility là khả năng cập nhật, mở rộng của nhà phát triển. · Chương 1</div><div data-card="2"><b>Một Process phase cần xác định gì?</b> WHAT, WHO, INPUT, OUTPUT. · Chương 2</div><div data-card="3"><b>Bốn góc phần tư của Spiral?</b> Objective identification → Risk evaluation → Implementation → Plan next phase. · Chương 2</div><div data-card="4"><b>3-W Plan và Tracking khác nhau ra sao?</b> Plan hỏi WHO, WHEN, WHAT. Tracking hỏi WHERE, WHAT, WHY. · Chương 3</div><div data-card="5"><b>CMM có những mức nào?</b> Initial, Managed, Defined, Quantitatively Managed, Optimizing. · Chương 3</div><div data-card="6"><b>Ba nhánh NFR?</b> Product, Organisational, External. · Chương 4</div><div data-card="7"><b>Đặc tả tốt cần bốn yếu tố nào?</b> Context, Interactions, Constraints và Testable. · Chương 4</div><div data-card="8"><b>Sáu mục Use Case Specification?</b> Use Case, Brief Descriptions, Main Flow, Alternative Flows, Pre-conditions, Special Requirements. · Chương 5</div><div data-card="9"><b>IS-A và HAS-A dùng ký hiệu gì?</b> IS-A dùng tam giác rỗng chỉ về lớp cha. HAS-A dùng hình thoi ở phía chứa. · Chương 5</div><div data-card="10"><b>Process nằm ở đâu trong 2-Tiers?</b> Thin-Client đặt xử lý ở server. Fat-Client xử lý phía client. · Chương 6</div><div data-card="11"><b>Hai tiêu chí phân rã theo tính năng?</b> User security và Shared libraries. · Chương 6</div><div data-card="12"><b>Ba bước thiết kế Class Diagram?</b> Tìm domain objects từ ERD, tìm system objects từ screenplay, rồi Class refine. · Chương 7</div><div data-card="13"><b>Kiểm tra dữ liệu đầu vào thế nào?</b> Do not trust the users. Xét Natural và Business constraints, kiểm tra sớm hoặc muộn. · Chương 7</div><div data-card="14"><b>Build the right thing?</b> Validation kiểm tra kỳ vọng thực của người dùng. · Chương 8</div><div data-card="15"><b>Dancing testing là gì?</b> Integration Testing kiểm tra sự phối hợp giữa các hàm, tương ứng Software Design. · Chương 8</div><div data-card="16"><b>Bốn nguyên lý Agile của slide?</b> Feedback, Simplicity, Communication, Welcome Changes. · Chương 9</div><div data-card="17"><b>Sáu thực hành Agile?</b> On-site customer, Small releases, Simple design, TDD, Pair programming, CI. · Chương 9</div></div></section>
+<section id="quiz"><h1>Quick Quiz</h1><div class="row score"><strong id="score" aria-live="polite"></strong><button id="retry">Làm lại</button></div>
+<article><h3>1. Thuộc tính nào quan trọng nhất với người dùng?</h3><button data-opt="0">A. Maintainability</button><button data-opt="1">B. Correctness</button><button data-opt="2">C. Extensibility</button><p hidden role="status">Người dùng ưu tiên tính đúng đắn. Hai phương án còn lại thuộc góc nhìn nhà phát triển. <a href="#c1">Chương 1</a></p></article><article><h3>2. Khi nào nên dùng Waterfall?</h3><button data-opt="0">A. Yêu cầu rõ và ổn định</button><button data-opt="1">B. Yêu cầu biến động liên tục</button><button data-opt="2">C. Chưa xác định được phạm vi</button><p hidden role="status">Các pha tuần tự và độc lập khiến Waterfall khó thích ứng thay đổi. <a href="#c2">Chương 2</a></p></article><article><h3>3. Hoạt động nào diễn ra đồng thời trong Evolutionary Model?</h3><button data-opt="0">A. Planning, Tracking</button><button data-opt="1">B. Inception, Transition</button><button data-opt="2">C. Specification, Development, Validation</button><p hidden role="status">Ba hoạt động cùng tạo và cải tiến các phiên bản. <a href="#c2">Chương 2</a></p></article><article><h3>4. Time sheet thuộc nhóm nào?</h3><button data-opt="0">A. Planning</button><button data-opt="1">B. Tracking</button><button data-opt="2">C. Initiation</button><p hidden role="status">Tracking theo dõi thời gian và lập báo cáo định kỳ. <a href="#c3">Chương 3</a></p></article><article><h3>5. Khó khăn công nghệ trong ví dụ Risk Plan có xác suất nào?</h3><button data-opt="0">A. 20%</button><button data-opt="1">B. 30%</button><button data-opt="2">C. 80%</button><p hidden role="status">30% là biến động nhân sự, 80% là thay đổi yêu cầu. <a href="#c3">Chương 3</a></p></article><article><h3>6. Privacy thuộc nhánh NFR nào?</h3><button data-opt="0">A. Product</button><button data-opt="1">B. Organisational</button><button data-opt="2">C. External</button><p hidden role="status">Privacy nằm dưới Legislative, thuộc External. <a href="#c4">Chương 4</a></p></article><article><h3>7. Ai điều phối JRD Meeting?</h3><button data-opt="0">A. Tester</button><button data-opt="1">B. Business Analyst</button><button data-opt="2">C. Developer</button><p hidden role="status">BA giúp các bên làm rõ và thương lượng yêu cầu. <a href="#c4">Chương 4</a></p></article><article><h3>8. Khung rẽ nhánh trong Sequence Diagram là gì?</h3><button data-opt="0">A. Alt</button><button data-opt="1">B. IS-A</button><button data-opt="2">C. Unary</button><p hidden role="status">Alt thể hiện các luồng theo điều kiện, ví dụ đăng nhập đúng hoặc sai. <a href="#c5">Chương 5</a></p></article><article><h3>9. Sơ đồ nào theo dõi chuyển trạng thái của một đối tượng?</h3><button data-opt="0">A. Context Diagram</button><button data-opt="1">B. ERD</button><button data-opt="2">C. State-chart Diagram</button><p hidden role="status">State-chart dùng mũi tên để chỉ chuyển đổi giữa các trạng thái. <a href="#c5">Chương 5</a></p></article><article><h3>10. Thin-Client giữ phần nào?</h3><button data-opt="0">A. UI và process</button><button data-opt="1">B. Chỉ UI</button><button data-opt="2">C. Shared data</button><p hidden role="status">Server giữ dữ liệu chung và xử lý. <a href="#c6">Chương 6</a></p></article><article><h3>11. Nguồn xác định Domain object trong thiết kế lớp?</h3><button data-opt="0">A. ERD</button><button data-opt="1">B. Gantt Chart</button><button data-opt="2">C. Time sheet</button><p hidden role="status">Mỗi thực thể của ERD tương ứng một lớp. <a href="#c7">Chương 7</a></p></article><article><h3>12. Kiểm tra số dư đủ trả cả phí Swap là gì?</h3><button data-opt="0">A. Natural constraint</button><button data-opt="1">B. Business constraint</button><button data-opt="2">C. Output control</button><p hidden role="status">Đây là quy tắc nghiệp vụ riêng của CTS. <a href="#c7">Chương 7</a></p></article><article><h3>13. Requirement Analysis ánh xạ tới cấp kiểm thử nào?</h3><button data-opt="0">A. Unit</button><button data-opt="1">B. Acceptance</button><button data-opt="2">C. System</button><p hidden role="status">System Testing kiểm tra FR và NFR trong môi trường giả lập. <a href="#c8">Chương 8</a></p></article><article><h3>14. Phát hành giới hạn trong môi trường kiểm soát là gì?</h3><button data-opt="0">A. Alpha Testing</button><button data-opt="1">B. Beta Testing</button><button data-opt="2">C. Inspection</button><p hidden role="status">Alpha dùng người được chọn. Beta mở rộng cho công chúng. <a href="#c8">Chương 8</a></p></article><article><h3>15. Mục nào là thực hành, khác với bốn nguyên lý trong slide?</h3><button data-opt="0">A. Feedback</button><button data-opt="1">B. Pair programming</button><button data-opt="2">C. Simplicity</button><p hidden role="status">Lập trình đôi là một trong sáu thực hành Agile. <a href="#c9">Chương 9</a></p></article></section>
+<div id="results" hidden></div></main></div>
+<script>const deckData=[[1,"Software gồm những gì?","ProgramS + Data + Documents."],[1,"Scalability và Extensibility khác nhau thế nào?","Scalability thuộc Reliability của người dùng. Extensibility là khả năng cập nhật, mở rộng của nhà phát triển."],[2,"Một Process phase cần xác định gì?","WHAT, WHO, INPUT, OUTPUT."],[2,"Bốn góc phần tư của Spiral?","Objective identification → Risk evaluation → Implementation → Plan next phase."],[3,"3-W Plan và Tracking khác nhau ra sao?","Plan hỏi WHO, WHEN, WHAT. Tracking hỏi WHERE, WHAT, WHY."],[3,"CMM có những mức nào?","Initial, Managed, Defined, Quantitatively Managed, Optimizing."],[4,"Ba nhánh NFR?","Product, Organisational, External."],[4,"Đặc tả tốt cần bốn yếu tố nào?","Context, Interactions, Constraints và Testable."],[5,"Sáu mục Use Case Specification?","Use Case, Brief Descriptions, Main Flow, Alternative Flows, Pre-conditions, Special Requirements."],[5,"IS-A và HAS-A dùng ký hiệu gì?","IS-A dùng tam giác rỗng chỉ về lớp cha. HAS-A dùng hình thoi ở phía chứa."],[6,"Process nằm ở đâu trong 2-Tiers?","Thin-Client đặt xử lý ở server. Fat-Client xử lý phía client."],[6,"Hai tiêu chí phân rã theo tính năng?","User security và Shared libraries."],[7,"Ba bước thiết kế Class Diagram?","Tìm domain objects từ ERD, tìm system objects từ screenplay, rồi Class refine."],[7,"Kiểm tra dữ liệu đầu vào thế nào?","Do not trust the users. Xét Natural và Business constraints, kiểm tra sớm hoặc muộn."],[8,"Build the right thing?","Validation kiểm tra kỳ vọng thực của người dùng."],[8,"Dancing testing là gì?","Integration Testing kiểm tra sự phối hợp giữa các hàm, tương ứng Software Design."],[9,"Bốn nguyên lý Agile của slide?","Feedback, Simplicity, Communication, Welcome Changes."],[9,"Sáu thực hành Agile?","On-site customer, Small releases, Simple design, TDD, Pair programming, CI."]],solutions=[1,0,2,1,0,2,1,0,2,1,0,1,2,0,1],icons=["<svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z\"/></svg>","<svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1\"/></svg>"]
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s))
+const sections=$$('main>section'),search=$('#search'),results=$('#results'),checks=$$('[data-save]')
+let current='home',showAll=false,progress={},dark=false
+try{progress=JSON.parse(localStorage.getItem('csc-progress'))||{};dark=localStorage.getItem('csc-color')==='dark'}catch{}
+function save(key,value){try{localStorage.setItem('csc-'+key,value)}catch{}}
+function theme(){
+ document.documentElement.classList.toggle('dark',dark)
+ $('#theme').innerHTML=icons[+dark]+(dark?'Chế độ sáng':'Chế độ tối')
+}
+theme()
+$('#theme').onclick=()=>{dark=!dark;theme();save('color',dark?'dark':'light')}
+$('#print').onclick=()=>{drawer(false);window.print()}
+function refresh(){
+ const keys=[...new Set(checks.map(c=>c.dataset.save))]
+ const total=keys.filter(k=>progress[k]).length,percent=Math.round(total*100/keys.length)
+ checks.forEach(c=>c.checked=!!progress[c.dataset.save])
+ $('#percent').textContent=percent+'%'
+ $('#count').textContent=total+' / '+keys.length+' mục hoàn thành'
+ $('#fill').style.width=percent+'%'
+ $$('nav a').forEach(a=>a.classList.toggle('done',!!progress[a.hash.slice(1)]))
+}
+checks.forEach(c=>c.onchange=()=>{progress[c.dataset.save]=c.checked;save('progress',JSON.stringify(progress));refresh()})
+refresh()
+function drawer(open){document.body.classList.toggle('open',open)}
+$('#menu').onclick=()=>drawer(true)
+$('#close').onclick=$('#shade').onclick=()=>{clearSearch();drawer(false)}
+function route(id){
+ let target=document.getElementById(id),sec=target?.closest('section')||$('#home')
+ current=sec.id
+ clearSearch();drawer(false)
+ sections.forEach(s=>s.hidden=!showAll&&s!==sec)
+ $$('nav a').forEach(a=>{a.classList.toggle('active',a.hash==='#'+current);if(a.classList.contains('active'))$('#crumb').textContent=current==='home'?'Tổng quan':a.innerText.split('\n')[0]})
+ $('#view span').textContent=showAll?'Lọc theo mục':'Xem tất cả'
+ if(target&&target!==sections[0]&&(target!==sec||showAll))target.scrollIntoView()
+ else window.scrollTo(0,0)
+}
+function go(id){if(location.hash!=='#'+id)history.pushState(null,'','#'+id);route(id)}
+document.addEventListener('click',e=>{
+ let a=e.target.closest('a[href^="#"]')
+ if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();go(a.hash.slice(1))}
+})
+window.onpopstate=()=>route(location.hash.slice(1))
+$('#view').onclick=()=>{showAll=!showAll;route(current)}
+function toggle(article,on){
+ article.querySelector('.answer').hidden=!on
+ let btn=article.querySelector('.toggle')
+ btn.textContent=on?'Ẩn đáp án':'Hiện đáp án';btn.setAttribute('aria-expanded',on)
+ let sec=article.closest('section')
+ sec.querySelector('.all').textContent=sec.querySelector('.answer[hidden]')?'Hiện tất cả đáp án':'Ẩn tất cả đáp án'
+}
+$$('.toggle').forEach(btn=>btn.onclick=()=>{let a=btn.closest('article');toggle(a,a.querySelector('.answer').hidden)})
+$$('.all').forEach(btn=>btn.onclick=()=>{let s=btn.closest('section'),on=!!s.querySelector('.answer[hidden]');s.querySelectorAll('article').forEach(a=>toggle(a,on))})
+let order=deckData.map((_,i)=>i),pos=0,back=false
+function renderCard(){
+ let [c,q,a]=deckData[order[pos]]
+ $('#card').classList.toggle('back',back)
+ $('#card').innerHTML='<span class="hint">Thẻ '+(pos+1)+' / 18 · '+(back?'Đáp án':'Câu hỏi')+'</span><h2>'+(back?a:q)+'</h2><span>Chương '+c+'</span>'
+}
+function step(n){pos=(pos+n+18)%18;back=false;renderCard()}
+$('#flip').onclick=$('#card').onclick=()=>{back=!back;renderCard()}
+$('#prev').onclick=()=>step(-1)
+$('#next').onclick=()=>step(1)
+$('#shuffle').onclick=()=>{for(let i=17;i>0;i--){let j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}pos=0;step(0)}
+renderCard()
+let points=0,answered=0
+function score(){$('#score').textContent='Điểm '+points+' / 15 · Đã làm '+answered+'/15'}
+const exercises=$$('#quiz article')
+exercises.forEach((a,i)=>{
+ let buttons=[...a.querySelectorAll('button')],feedback=a.querySelector('p')
+ buttons[solutions[i]].className='correct'
+ buttons.forEach((btn,j)=>btn.onclick=()=>{
+ let ok=j===solutions[i]
+ points+=Number(ok);answered++;score()
+ buttons.forEach(b=>b.disabled=true)
+ buttons[solutions[i]].classList.add('good')
+ if(!ok)btn.classList.add('bad')
+ feedback.prepend(ok?'Đúng. ':'Sai. Đáp án '+String.fromCharCode(65+solutions[i])+'. ')
+ feedback.hidden=false
+ })
+})
+$('#retry').onclick=()=>{points=answered=0;score();exercises.forEach(a=>{
+ let p=a.querySelector('p');if(!p.hidden)p.firstChild.remove();p.hidden=true
+ a.querySelectorAll('button').forEach(b=>{b.disabled=false;b.classList.remove('bad','good')})
+});go('quiz')}
+score()
+const from=$('#from'),to=$('#to'),amount=$('#amount'),modal=$('#signing'),statusBox=$('#status')
+const prices={ETH:3000,BTC:60000,USDT:1},balances={ETH:10.5,BTC:0.5,USDT:1500}
+to.value='USDT'
+const fmt=x=>Number(x.toPrecision(10)).toLocaleString('en-US',{maximumFractionDigits:12})
+const fee=()=>1.5/prices[from.value]
+const available=()=>Math.max(0,Number((balances[from.value]-fee()).toFixed(12)))
+function update(message='',bad=false){
+ let f=from.value,t=to.value,n=Number(amount.value),rate=prices[f]/prices[t],value=Math.max(0,n)*prices[f],impact=value/(1000000+value),received=Math.max(0,n)*.997*rate*(1-impact)
+ let error=n<=0||!Number.isFinite(value)?'Nhập số lượng dương hợp lệ.':n>available()?'Không đủ số dư để trả số lượng đổi và phí giao dịch.':''
+ $('#bal1').textContent='Balance: '+fmt(balances[f])+' '+f
+ $('#bal2').textContent='Balance: '+fmt(balances[t])+' '+t
+ $('#est').textContent=fmt(received)+' '+t
+ $('#rates').innerHTML=[['Exchange rate','1 '+f+' = '+fmt(rate)+' '+t],['Minimum received',fmt(received*.99)+' '+t],['Price impact',fmt(impact*100)+'%'],['Liquidity Provider Fee (0.30%)',fmt(Math.max(0,n)*.003)+' '+f],['Estimated transaction fee',fmt(fee())+' '+f]].map(([k,v])=>'<div class="row">'+k+'<b>'+v+'</b></div>').join('')
+ statusBox.textContent=message||error;statusBox.classList.toggle('bad',bad||(!message&&!!error))
+ $('#swap').disabled=!!error
+ return {f,t,n,received,error}
+}
+amount.oninput=()=>update()
+let lastFrom=from.value,lastTo=to.value
+function change(){lastFrom=from.value;lastTo=to.value;update()}
+from.onchange=()=>{if(from.value===to.value)to.value=lastFrom;change()}
+to.onchange=()=>{if(to.value===from.value)from.value=lastTo;change()}
+$('#reverse').onclick=()=>{from.value=lastTo;to.value=lastFrom;change()}
+$('#max').onclick=()=>{amount.value=available();update()}
+$('#swap').onclick=()=>{
+ let {f,t,n,received,error}=update();if(error)return
+ $('#provider').textContent=$('#wallet').value+' · Ví mô phỏng'
+ $('#summary').textContent=fmt(n)+' '+f+' → '+fmt(received)+' '+t+'. Phí mạng '+fmt(fee())+' '+f+'.'
+ $('#drop').checked=false;modal.showModal()
+}
+$('#cancel').onclick=modal.oncancel=()=>{modal.close();update('Đã hủy giao dịch. Số dư giữ nguyên.')}
+$('#sign').onclick=()=>{
+ let {f,t,n,received,error}=update();modal.close();if(error)return
+ if($('#drop').checked)return update('Giá giảm dưới Minimum received. Giao dịch đã hoàn tác.',true)
+ balances[f]=Math.max(0,Number((balances[f]-n-fee()).toFixed(12)));balances[t]+=received
+ amount.value=''
+ update('Giao dịch thành công. Số dư mới: '+fmt(balances[f])+' '+f+' · '+fmt(balances[t])+' '+t+'.')
+}
+update()
+const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d')
+const index=[]
+for(let sec of sections){
+ let title=sec.querySelector('h1').textContent
+ for(let el of sec.querySelectorAll('h1,h2,h3,p,li,tr,figcaption,text,.formula,[data-card],[data-opt],.phone,.intro .meta')){
+ if(el.closest('#card')||el.closest('tr')&&el.tagName!=='TR')continue
+ let content=el.tagName==='TR'?[...el.cells].map(c=>c.textContent).join(' · '):el.textContent
+ content=content.replace(/\s+/g,' ').trim()
+ index.push({el,sec,title,content,key:normalize(content)})
+ }
+}
+function clearSearch(){search.value='';results.hidden=true;results.replaceChildren();$('nav').hidden=false;$('.progress').hidden=false}
+function find(){
+ let q=normalize(search.value.trim())
+ if(!q){results.hidden=true;results.replaceChildren();$('nav').hidden=false;$('.progress').hidden=false;return}
+ $('nav').hidden=true;$('.progress').hidden=true;$('aside').insertBefore(results,$('footer'));results.hidden=false;results.replaceChildren()
+ let list=index.filter(x=>x.key.includes(q))
+ let heading=document.createElement('h3');heading.textContent=list.length+' kết quả';results.append(heading)
+ for(let {el,sec,title,content,key} of list){
+ let btn=document.createElement('button'),span=document.createElement('span'),mark=document.createElement('mark'),i=key.indexOf(q)
+ btn.className='result';btn.textContent=title;mark.textContent=content.slice(i,i+q.length)
+ span.append((i>35?'…':'')+content.slice(Math.max(0,i-35),i),mark,content.slice(i+q.length,i+q.length+67));btn.append(span)
+ btn.onclick=()=>{
+ let article=el.closest('article')
+ if(el.closest('.answer'))toggle(article,true)
+ go(article?.id||sec.id)
+ if(el.dataset.card!==undefined){pos=order.indexOf(+el.dataset.card);back=!normalize(deckData[order[pos]][1]).includes(q);renderCard();el=$('#card')}
+ if(el.closest('#quiz')&&el.hidden)el=article
+ el.scrollIntoView({block:'center',inline:'nearest'})
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)el.animate([{backgroundColor:'var(--tint)'},{backgroundColor:'transparent'}],1300)
+ }
+ results.append(btn)
+ }
+ results.scrollTop=0
+}
+search.oninput=find
+document.addEventListener('keydown',e=>{
+ if(modal.open)return
+ if(e.key==='Escape'){if(search.value){clearSearch();search.focus()}else{drawer(false);search.blur()}return}
+ if(e.key==='Enter'&&e.target===search){$('.result')?.click();return}
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.matches('input,select,textarea'))return
+ if(e.key==='/'){e.preventDefault();if(innerWidth<=940)drawer(true);search.focus();return}
+ if(!showAll&&current==='cards'||showAll&&$('#card').getBoundingClientRect().top<innerHeight&&$('#card').getBoundingClientRect().bottom>0){
+ if(e.code==='Space'){e.preventDefault();$('#flip').click()}
+ if(e.key==='ArrowLeft')step(-1)
+ if(e.key==='ArrowRight')step(1)
+ if(e.key==='Enter'&&e.target===$('#card'))$('#flip').click()
+ }
+})
+route(location.hash.slice(1))</script></body></html>
