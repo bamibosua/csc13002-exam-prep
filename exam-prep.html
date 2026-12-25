@@ -1319,6 +1319,45 @@
       color: var(--text);
     }
 
+    .page-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      margin-top: 0.8rem;
+      padding: 3px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background-color: var(--bg);
+    }
+
+    .page-switch a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.36rem 0.45rem;
+      border-radius: 6px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+      transition: background-color 140ms var(--ease), color 140ms var(--ease);
+    }
+
+    .page-switch a:hover {
+      background-color: var(--surface-alt);
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .page-switch a.current {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    html.dark .page-switch a.current {
+      color: #0B1120;
+    }
+
     .flash-highlight {
       outline: 2px solid var(--accent);
       outline-offset: 6px;
@@ -1376,7 +1415,7 @@
     }
 
     @media print {
-      .sidebar, .topbar, .backdrop, .filter-bar, .section-pager, .quiz-toolbar, .quiz-actions, .check-done, .btn-util, .proc-tabs, .proc-controls {
+      .sidebar, .topbar, .backdrop, .filter-bar, .section-pager, .quiz-toolbar, .quiz-actions, .check-done, .btn-util, .proc-tabs, .proc-controls, .page-switch {
         display: none !important;
       }
 
@@ -1428,6 +1467,10 @@
             CSC13002 · Exam Prep
             <span class="brand-sub">Nhập môn CNPM · HCMUS</span>
           </div>
+        </div>
+        <div class="page-switch" role="navigation" aria-label="Chuyển đổi trang ôn tập">
+          <a href="index.html">Đề cũ</a>
+          <a class="current" href="exam-prep.html">Ôn đề mới</a>
         </div>
         <div class="search-box">
           <input type="search" id="searchInput" placeholder="Tìm nhanh khái niệm, diagram..." aria-label="Tìm kiếm toàn văn">
